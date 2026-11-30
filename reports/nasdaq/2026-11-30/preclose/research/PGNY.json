@@ -1,0 +1,29 @@
+{
+  "ticker": "PGNY",
+  "rating": "Overweight",
+  "confidence": 0.4,
+  "entry": 36.165,
+  "entry_zone": [
+    35.7,
+    36.4
+  ],
+  "stop": 34.75,
+  "target": 39.48,
+  "horizon_days": 10,
+  "expected_return": {
+    "low": -0.039,
+    "high": 0.092
+  },
+  "sector": "Healthcare",
+  "earnings_date": null,
+  "thesis": "The morning thesis is unchanged. PGNY is a post-earnings uptrend that is holding the 11-05 gap: price is above SMA20 35.07, SMA50 30.29 and SMA200 25.51, Q3 revenue grew 8.9% YoY with net income up 89%, the balance sheet is net cash (195.6M cash vs 25.9M debt), and the forward P/E is 15.06. Healthcare (XLV) is still a leading sector in a tech-led risk-off tape. The pre-market chase risk has cleared: intraday last 36.165 is inside the 35.7-36.4 zone, RSI has cooled to 67 and the extension over SMA20 to 3.1%, so R/R at the last price is about 2.3 (3.315 up to 39.48 vs 1.415 down to 34.75). It stays Overweight, not Buy, because today's rejection from 36.87 on light volume (ratio 0.80) means the breakout above 37.21 and the 37.75 mean analyst target is still unconfirmed.",
+  "invalidation": "Daily close below 34.75 (under the 34.94 10-day swing low), or a failed push above 37.21 that closes back below 35.5.",
+  "key_risks": [
+    "Risk-off regime (QQQ 21-day -10.28%, VIX 23.76, percentile 0.848) could force de-grossing back toward the 34.4 gap area",
+    "Intraday rejection from 36.87 to the 35.83-36.17 area on light volume (about 0.61M vs about 1.09M average): sellers are still defending the 37.21 52-week high",
+    "The 39.48 target is above the 37.21 52-week high and the 37.75 mean analyst target, so it needs a volume-confirmed breakout; consider taking partial profit near 37.21",
+    "Healthcare concentration: adds to an already correlated healthcare book (lesson 8)",
+    "Short interest about 9% of float; no sentiment card; next earnings date not in packet (expected around Feb 2027 per the news card)"
+  ],
+  "debate_winner": "draw"
+}

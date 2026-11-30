@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-11-30",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.00851884339902792,
+  "positions": [
+    {
+      "ticker": "CROX",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 160.5,
+      "stop": 153.4,
+      "target": 181.1,
+      "rr": 2.9,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.2604,
+      "stop_pct": 0.0442,
+      "binding": "kelly",
+      "engine_weight": 0.0117,
+      "priority": 0.15626213592233015,
+      "flags": [
+        "risk-officer reduction x0.75: Beta 1.5, about 10.5% short interest and D/E about 124 remain the highest gap-down risk in a risk-off tape (QQQ 21d -10.28%), the last price 163.10 is above the 159.0-162.0 zone (R/R about 1.86 if chased) after a light-volume rejection at the 165.32 high, and the target was raised to 181.1 while price already sits at the 164.67 mean analyst target."
+      ],
+      "amount_units": 11.7
+    },
+    {
+      "ticker": "PLMR",
+      "status": "new",
+      "sector": "Financial Services",
+      "price": 164.0,
+      "stop": 153.9,
+      "target": 184.0,
+      "rr": 1.98,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.1723,
+      "stop_pct": 0.0616,
+      "binding": "kelly",
+      "engine_weight": 0.0078,
+      "priority": 0.10335000000000007,
+      "flags": [
+        "risk-officer reduction x0.75: R/R at the 166.0 last is about 1.49, under the 1.5 floor, so the position is valid only as a limit fill inside 162.5-165.5 and should be skipped if not filled; the 2026-11-23 insider-selling headline has dropped out of the packet and remains unverified, and the stock is still extended (RSI 69.8, +21.4% in 21 days, 2% below the 52-week high)."
+      ],
+      "amount_units": 7.8
+    },
+    {
+      "ticker": "PGNY",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 36.165,
+      "stop": 34.75,
+      "target": 39.48,
+      "rr": 2.34,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "kelly": 0.1439,
+      "stop_pct": 0.0391,
+      "binding": "kelly",
+      "engine_weight": 0.0065,
+      "priority": 0.08633484162895927,
+      "flags": [
+        "risk-officer reduction x0.75: The pre-market chase risk has cleared (36.165 is inside the 35.7-36.4 zone, R/R about 2.3), but the 39.48 target still needs a breakout above the 37.21 high that rejected price at 36.87 today on light volume and sits above the 37.75 mean analyst target, the card's earnings_date is null so the blackout check relies on a news-card estimate, and confidence is only 0.40."
+      ],
+      "amount_units": 6.5
+    }
+  ],
+  "cash_weight": 0.974,
+  "rejected": []
+}

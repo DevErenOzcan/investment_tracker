@@ -1,0 +1,22 @@
+{"regime": "risk-off",
+ "confidence": 0.8,
+ "leading_sectors": ["XLP", "XLV", "XLY"],
+ "lagging_sectors": ["SMH", "XLK", "XLE"],
+ "evidence": [
+  "QQQ below both 50- and 200-day averages (above_sma50 false, above_sma200 false)",
+  "QQQ 21-day return -10.28%, past the -8% risk-off threshold; 63-day return -9.04%",
+  "VIX at 23.76 with 1-year percentile 0.848 (just under the 0.85 line), 21-day change +22.35%, 63-day change +56.32%",
+  "SMH 21-day return -22.48% and XLK -16.15%, both below 50- and 200-day averages",
+  "SPY 21-day return -5.7% and IWM -2.67%, both below 50- and 200-day averages, so weakness is broad but tech-led",
+  "Defensives and cyclical consumer hold up: XLP 21-day +6.73% (percentile 0.995), XLV +2.49% (0.932), XLY +4.02% (0.947), all above 50/200-day",
+  "Partial bounce: QQQ 5-day +0.92%, SPY +1.74%, IWM +3.62%, VIX 5-day -10.74%, but QQQ still below both averages",
+  "^TNX at 4.944, 63-day change +3.91%, above its 200-day"
+ ],
+ "watch": [
+  "Whether QQQ reclaims its 50-day average, which would end the risk-off read",
+  "VIX percentile at 0.848 is close to the 0.85 threshold; a further rise confirms stress",
+  "Semiconductors (SMH 21-day -22.48%) and XLK for signs of stabilisation",
+  "^TNX at 4.944 as a headwind for growth stocks"
+ ],
+ "summary": "Risk-off. QQQ is below its 50- and 200-day averages and its 21-day return of -10.28% breaches the -8% threshold, led lower by semiconductors (SMH -22.48%) and XLK (-16.15%). VIX is elevated (23.76, percentile 0.848). Defensive and consumer sectors (XLP, XLV, XLY) are leading, and the 5-day bounce is not enough to change the regime."
+}

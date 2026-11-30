@@ -1,0 +1,8 @@
+{"ticker": "PLMR", "rating": "Overweight", "confidence": 0.45,
+ "entry": 164.0, "entry_zone": [162.5, 165.5], "stop": 153.9, "target": 184.0, "horizon_days": 15,
+ "expected_return": {"low": -0.062, "high": 0.122},
+ "sector": "Financial Services", "earnings_date": "2027-02-11",
+ "thesis": "Morning thesis intact: a stacked uptrend (166.0 > SMA20 158.14 > SMA50 142.68 > SMA200 128.88), 63-day RS +0.33, revenue +58% YoY, forward P/E 14.2 and no earnings before 2027-02-11, in a low-beta (0.244) financial that is not directly hit by the tech-led risk-off tape. Today is a light-volume inside-range pullback (80.8k shares, vol_ratio 0.83, low 164.66 already traded inside the zone), and RSI has eased from 73.7 to 69.8, which reads as digestion, not distribution. Overweight only on a fill in 162.5-165.5: from the 164 mid R/R is 1.98, but at the 166.0 last it is about 1.49, below the 1.5 floor, so do not chase.",
+ "invalidation": "Daily close below the 154.61 10-day swing low (stop 153.9), or a close back under 160 on heavy volume after the 11/20 breakout.",
+ "key_risks": ["R/R at the 166.0 last is about 1.49 (target 184.0, stop 153.9); a chase entry breaks the 1.5 floor", "Extended: RSI14 69.8, +21.4% in 21 days, 2% below the 169.315 52-week high", "Target 184.0 is a measured-move projection above the 172.0 analyst mean target, with no overhead resistance to anchor it", "Risk-off regime (QQQ 21-day -10.28%, VIX 23.76, ^TNX 4.944) could force broad de-grossing", "Insider-selling headline from the morning card is not in the pre-close packet, so it remains unverified with unknown size and filer", "Net income growth (+27% YoY) lags revenue growth (+58% YoY)"],
+ "debate_winner": "draw"}

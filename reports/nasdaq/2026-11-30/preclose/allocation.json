@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-11-30",
+  "session": "preclose",
+  "exchange": "NASDAQ",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "regime": "risk-off",
+  "positions": [
+    {
+      "ticker": "CROX",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 160.5,
+      "weight": 0.0117,
+      "engine_weight": 0.0117,
+      "amount_units": 11.7,
+      "entry_zone": [159.0, 162.0],
+      "stop": 153.4,
+      "target": 181.1,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "action": "buy-confirm",
+      "rationale": "Engine weight kept after the risk-officer x0.75 cut: the post-earnings gap still holds above rising SMA20/50/200 in a leading XLY sector, but the 163.10 last is above the shifted 159.0-162.0 zone after a light-volume rejection at the 165.32 high, so this is confirmed only as a limit fill inside the zone (R/R about 2.9 at the 160.5 midpoint, about 1.86 if chased) and must not be chased."
+    },
+    {
+      "ticker": "PGNY",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 36.165,
+      "weight": 0.0065,
+      "engine_weight": 0.0065,
+      "amount_units": 6.5,
+      "entry_zone": [35.7, 36.4],
+      "stop": 34.75,
+      "target": 39.48,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "action": "buy-confirm",
+      "rationale": "Engine weight kept after the risk-officer x0.75 cut: the 36.165 last is now inside the 35.7-36.4 zone with R/R about 2.3, so the morning chase risk has cleared, but the 39.48 target still needs a volume-confirmed break above the 37.21 high that rejected price at 36.87 today, so size stays small and partial profit near 37.21 is reasonable."
+    },
+    {
+      "ticker": "PLMR",
+      "status": "new",
+      "sector": "Financial Services",
+      "price": 164.0,
+      "weight": 0.0078,
+      "engine_weight": 0.0078,
+      "amount_units": 7.8,
+      "entry_zone": [162.5, 165.5],
+      "stop": 153.9,
+      "target": 184.0,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "action": "buy-confirm",
+      "rationale": "Engine weight kept after the risk-officer x0.75 cut, confirmed strictly as a limit fill inside 162.5-165.5 (R/R 1.98 at the 164.0 midpoint, about 1.59 at the zone top): at the 166.0 last R/R is about 1.49, under the 1.5 floor, so the order must not be chased and lapses if unfilled by the close."
+    }
+  ],
+  "cash_weight": 0.974,
+  "vetoed": []
+}
