@@ -1,0 +1,17 @@
+{"ticker": "TGTX", "catalysts": [
+{"what": "FDA accepted sBLA for single 600 mg Day 1 Briumvi infusion initiation (replaces two-infusion start); stock +9.2% to all-time high on Nov 24; PDUFA decision expected July 2027", "date": "2026-11-24", "direction": "positive", "source": "https://finance.yahoo.com/markets/stocks/articles/tg-therapeutics-tgtx-stock-9-203057470.html"},
+{"what": "Zacks notes decision on simplified Briumvi dosing sBLA expected July 2027 (outside the 20-day window)", "date": "2026-11-25", "direction": "positive", "source": "https://finance.yahoo.com/healthcare/articles/tgtx-rises-fda-accepts-sbla-141500049.html"},
+{"what": "Q3 earnings (Nov 9) with raised 2026 guidance; Q3 revenue about 260M (+61% yoy); volume spike of about 5-6M shares on Nov 9-10", "date": "2026-11-24", "direction": "positive", "source": "https://finance.yahoo.com/markets/stocks/articles/earnings-strength-3-companies-raising-000200165.html"},
+{"what": "Analyst fair value trimmed from 77.83 to 69.43 on Briumvi competition, execution and single-product concentration; price is now at that fair value", "date": "2026-11-26", "direction": "mixed", "source": "https://finance.yahoo.com/markets/stocks/articles/tg-therapeutics-tgtx-stock-sees-091327209.html"},
+{"what": "Shareholder law firm (Halper Sadeh) announces investigation of TGTX for potential fiduciary breaches; headline only, no detail in packet", "date": "2026-11-23", "direction": "negative", "source": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOOVhEeTVIMEtiVEg5aEltMUtmU29OeWc3dDU3M2lXdHk2ekFQT2JQV2lkMzZ6RTVqeGRFb3dUdVk0eVNpaEN1Ty1Vb2FlRXlDcGJhOGozY2xqR0VLblJPSnZiWkd6dXJ5X2tQVDJ4clhReFdyWkdsWWRwbTczcmNzNWF6bnpILVhCSTFYU21TYkFmVjlwWGlxTlhGbXh5a2FuSWUwZGoyZkg1WTJGTU5lQU93QUFSYVlFZm1TSThFM0N0YUVNckFBNjgyZlhyRm05blN3RmtVZDBlSkUwTUowRnlMdmRqQjdGbHM4Q3hIODZzY1lzY1d3aVowR2xOZlFOUDB5REh0NDNoQjRaOVFRZGNwOW9xUlUybnVIUHVLdFBkbXZFenhUa2RaZXpoZw?oc=5"}
+],
+"event_risks": [
+"No S-3/424B5/8-K in the last 10 days, so no offering signal; however a stock at an all-time high with 505M cash vs 754M debt could invite a raise",
+"Valuation: price (69.46, pre-market 69.8) is at or above mean analyst target (69.43) and the trimmed fair value; limited upside to consensus",
+"Single-product (Briumvi) concentration and MS competition risk",
+"Short interest is 27% of float, so squeezes and sharp reversals are both possible (beta 1.8, ATR about 5%)",
+"Shareholder-investigation press releases (low materiality, noise)",
+"No known scheduled binary event in the next 20 business days: earnings already reported Nov 9, sBLA decision is July 2027"
+],
+"binary_event": false, "news_available": true, "score": 1,
+"notes": "The latest move came from FDA acceptance of the Briumvi single-infusion sBLA on Nov 24 (+9% to an all-time high), on top of the Nov 9 Q3 beat and raised 2026 guidance with revenue up about 61% yoy. The fundamental story of a growing launch is persistent, but the sBLA catalyst is partly priced in and its decision falls in July 2027, outside the window. The price now sits at the mean analyst target and the trimmed fair value, so further upside needs new news. No offering filings were seen, and there is no scheduled binary event in the next 20 business days. Tail risks are a dilution or convertible raise into strength, the shareholder-investigation noise and high short interest volatility."}

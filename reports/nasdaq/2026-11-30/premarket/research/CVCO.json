@@ -1,0 +1,8 @@
+{"ticker": "CVCO", "rating": "Hold", "confidence": 0.4,
+ "entry": 691.0, "entry_zone": [682.0, 700.0], "stop": 636.0, "target": 757.0, "horizon_days": 10,
+ "expected_return": {"low": -0.08, "high": 0.096},
+ "sector": "Consumer Cyclical", "earnings_date": "2027-01-28",
+ "thesis": "CVCO is a high-quality, cash-rich name in a clean uptrend (close 710.08 > SMA20 656 > SMA50 588 > SMA200 556) with accelerating revenue (+17.94% YoY) and post-earnings drift from the 10/30 gap holding, in XLY, one of the sectors leading a risk-off tape. However, the card's stop 636 and target 757 give reward/risk of only about 1.2 at the zone midpoint 691 and about 0.68 at the 708.07 pre-market indication, below the 1.5 floor. The price is 0.2% under the 52-week high, 8% above SMA20 with RSI 69.8, and within 2% of the 725.6 mean analyst target. This is a watchlist name: re-rate only if a pullback toward 682 improves reward/risk (about 1.63 at 682).",
+ "invalidation": "Daily close below 636 (under the 11/20 low of 638.63), or a close back below SMA20 (~656) on rising volume.",
+ "key_risks": ["Reward/risk below 1.5 at any fill above about 684 (0.68 at the 708.07 pre-market price)", "Extended: +33% in 21 days, RSI 69.8, 8% above SMA20, last up day on light volume (vol ratio 0.81)", "Risk-off regime (QQQ below SMA50/SMA200, 21-day -10.28%, VIX percentile 0.848), beta 1.33", "Rich valuation (trailing P/E 30.09, EV/EBITDA 20.86), price near the 725.6 mean analyst target", "Net income growth (+5.84%) lagging revenue growth (+17.94%) points to margin pressure", "No sentiment card; news flow is thin (3 items, mostly title-only)"],
+ "debate_winner": "bear"}

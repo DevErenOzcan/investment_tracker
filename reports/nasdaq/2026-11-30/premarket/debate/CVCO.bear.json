@@ -1,0 +1,16 @@
+{"ticker": "CVCO",
+ "thesis": "CVCO is a good business bought at the worst point in its move: it sits 0.2% under its 52-week high, about 8% above SMA20, with RSI 69.8 and a gain of roughly 33% in 21 days. The regime is risk-off with QQQ below both major averages, so a broken tape can drag extended winners down sharply even without company news. Valuation is rich (trailing P/E 30.09, EV/EBITDA 20.86) and the price is within about 2% of the mean analyst target, so the consensus has little upside left. Net income growth (+5.84%) lags revenue growth (+17.94%), so margins are being squeezed. The technical card itself gives only 1.2 reward/risk, and the last up day came on light volume.",
+ "evidence": [
+  "technical: reward_risk = 1.2",
+  "technical: notes = close 710.08, 0.2% below 52-week high 711.23, 8% above SMA20, RSI 69.8, +9% in 5 days, last up day vol ratio 0.81",
+  "technical: entry_zone = [682.0, 700.0] against stop 636.0 (a pullback fill is not guaranteed, and chasing at 708 gives poorer risk/reward)",
+  "fundamentals: valuation = rich (trailing P/E 30.09, forward P/E 23.93, EV/EBITDA 20.86)",
+  "fundamentals: red_flags = price within 2% of analyst mean target 725.6 (5 opinions), net income +5.84% vs revenue +17.94% YoY",
+  "fundamentals: score = 1 (capped by valuation and extension)",
+  "news: event_risks = mean analyst target 725.6 only about 2% above last close; valuation commentary says fully priced after 145.7% 3-year return",
+  "regime_view: regime = risk-off, confidence 0.8, QQQ below SMA50 and SMA200, 21-day return -10.28%, VIX percentile 0.848",
+  "regime_view: watch = ^TNX 4.944 is a headwind for growth stocks"
+ ],
+ "downside_case": {"level": 636.0, "probability": 0.35},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

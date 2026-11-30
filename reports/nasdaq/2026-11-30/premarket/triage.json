@@ -1,0 +1,31 @@
+{
+  "finalists": [
+    {"ticker": "IDXX", "why": "Healthcare (regime-leading XLV) diagnostics leader at a fresh high (dist_high -0.1%), trend 4, RSI 68.0, ext_20 4.8%, with the lowest ATR% (3.0%) among the top setups.", "watch": "Forward P/E of about 42.6 leaves little valuation cushion if the market de-rates, and the stock sits right at its high."},
+    {"ticker": "CROX", "why": "Consumer cyclical (regime-leading XLY) with a clean, un-extended setup: ext_20 2.7%, RSI 64.4, 1.4% below the 52-week high, and a strong-buy upgrade headline.", "watch": "21-day return of +35% in a risk-off tape means a sharp pullback is possible, and volume ratio is only 0.68."},
+    {"ticker": "GMAB", "why": "Large biotech in a strong uptrend (63-day return +74%, rs_63 0.83) with revenue growth of 16.1% and pipeline-driven headlines, with room under the high (-3.7%).", "watch": "RSI 70.5 and a 5-day return of +12% suggest a short-term pause is likely, and volume ratio is 0.66 on the advance."},
+    {"ticker": "TGTX", "why": "Biotech with revenue growth of 60.7%, trend 4, RSI 65.9, volume ratio 1.17 (the only accumulation signal among the biotechs), and an FDA sBLA acceptance catalyst already out.", "watch": "ATR% of 5.0% is high, and a headline cites a fair-value cut on Briumvi risks. This is the second biotech finalist, so no more should be added."},
+    {"ticker": "PGNY", "why": "Healthcare plans name with a low forward P/E (15.2), trend 4, RSI 69.2, ext_20 4.9%, and ATR% of 2.8%, so it is a lower-volatility setup.", "watch": "ret_21 of +31% came after the early-November earnings, and RSI is close to 70, so a consolidation may come before any further advance."},
+    {"ticker": "AMPH", "why": "Specialty pharma with the most moderate readings on the list (RSI 63.4, ext_20 5.2%), a forward P/E of about 9.0, and revenue growth of 8.2%.", "watch": "Dollar volume of about 15M a day is the thinnest on the list, so fills and exits may slip. There is also a company investor chat on Dec 2."},
+    {"ticker": "CVCO", "why": "Consumer cyclical (XLY) residential construction name sitting on its high (dist_high -0.2%), with trend 4 and revenue growth of 17.9%.", "watch": "ret_21 of +33% with RSI 69.8 is stretched, a headline says the stock looks fully priced, and the high share price makes a pullback to the base likely."},
+    {"ticker": "PLMR", "why": "Property and casualty insurer with revenue growth of 58%, trend 4, ext_20 6.8%, ATR% of 3.0%, and a financial exposure that adds diversification away from healthcare.", "watch": "RSI is 73.7 (near the upper limit), and headlines show insider and trust selling plus a gap down."}
+  ],
+  "dropped": [
+    {"ticker": "GDYN", "why": "Sector and industry data are missing, and ret_21 of +65% with ret_5 of +15% and RSI 70.3 is a vertical move with no base."},
+    {"ticker": "ULCC", "why": "Sector and industry data are missing, and ATR% of 7.0% is very high for a risk-off tape in a cyclical airline name."},
+    {"ticker": "SGRY", "why": "Pending buyout at $25 with merger-fairness investigations in the headlines, which is binary deal-spread risk, and RSI is 78.6 (above the limit)."},
+    {"ticker": "SLN", "why": "A PREM14A merger proxy filing signals a pending transaction (binary event risk), and RSI is 79.3 (above the limit)."},
+    {"ticker": "UPBD", "why": "ext_20 of 15.6% and RSI 76.1 breach the over-extension limits after a +71% 21-day run."},
+    {"ticker": "KOD", "why": "Biotech sub-industry is already covered by GMAB and TGTX (limit of 2), and a +196% 63-day run on thin volume (ratio 0.38) is crowded."},
+    {"ticker": "ADMA", "why": "Biotech sub-industry limit reached, and it is 21% below its 52-week high, so it is not a clean breakout."},
+    {"ticker": "MRNA", "why": "Biotech sub-industry limit reached, ATR% of 7.8% is the highest on the list, and it is 18.6% off its high."},
+    {"ticker": "SNY", "why": "RSI 74.6 and ext_20 of 11.1% after a +16% 5-day jump are stretched, so a better entry is likely."},
+    {"ticker": "AZTA", "why": "ext_20 of 11.8% with ATR% near 6% is more extended and volatile than the chosen healthcare names."},
+    {"ticker": "FLYW", "why": "Technology sector is lagging in the risk-off regime, and the stock is up 11% in 5 days."},
+    {"ticker": "VERX", "why": "Technology sector is lagging in the regime, and RSI is 72.2 after a +28% 21-day move."},
+    {"ticker": "TRUP", "why": "RSI 73.1 and ext_20 of 11.4% on thin dollar volume (about 17M), and PLMR is the stronger insurer."},
+    {"ticker": "PRCH", "why": "Forward P/E of about 60 and a +36% 21-day run, and the property and casualty sub-industry is covered by PLMR."},
+    {"ticker": "CRVL", "why": "RSI 70.9 with thin dollar volume (about 18M), and it ranks below the chosen names on risk and diversification."},
+    {"ticker": "SIBN", "why": "Lower score and a loss-making profile (negative forward P/E), and its headlines are mostly irrelevant noise."},
+    {"ticker": "IPAR", "why": "RSI 73.4 with flat revenue growth and headlines showing estimate cuts."}
+  ]
+}

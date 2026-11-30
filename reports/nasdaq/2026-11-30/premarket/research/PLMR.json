@@ -1,0 +1,8 @@
+{"ticker": "PLMR", "rating": "Overweight", "confidence": 0.45,
+ "entry": 164.0, "entry_zone": [162.5, 165.5], "stop": 153.9, "target": 184.0, "horizon_days": 15,
+ "expected_return": {"low": -0.062, "high": 0.122},
+ "sector": "Financial Services", "earnings_date": "2027-02-11",
+ "thesis": "PLMR is a high-quality P&C insurer with accelerating revenue (+58% YoY, 386.6M latest quarter), forward P/E 14.3 and a clean stacked uptrend (167.57 > SMA20 156.8 > SMA50 142.1 > SMA200 128.7), with no earnings before 2027-02-11. It is a low-beta (0.244) financial, not a tech name, so the tech-led risk-off regime is less of a direct headwind, but RSI 73.7 and 6.8% extension above SMA20 mean this is a pullback-only entry: from the 164 mid-zone R/R is 1.98, while at the 167.57 last close it is only about 1.2. Overweight conditional on a fill in 162.5-165.5; skip if price does not pull back.",
+ "invalidation": "Daily close below the 154.61 10-day swing low (stop 153.9), or a close back under 160 on heavy volume.",
+ "key_risks": ["Extended: RSI14 73.7, +23.2% in 21 days, price at the 169.3 52-week high", "Target 184.0 is a measured move well above the 172.0 analyst mean target", "Risk-off regime (QQQ 21-day -10.28%, VIX 23.76) could force broad de-grossing", "Insider-selling headline on 2026-11-23 with unknown size and filer", "Net income growth (+27% YoY) lags revenue growth (+58% YoY)", "R/R at the last close is about 1.2; a chase entry breaks the 1.5 floor"],
+ "debate_winner": "draw"}

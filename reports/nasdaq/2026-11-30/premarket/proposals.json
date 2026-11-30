@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-11-30",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.008809467704169871,
+  "positions": [
+    {
+      "ticker": "CROX",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 160.0,
+      "stop": 153.4,
+      "target": 179.5,
+      "rr": 2.95,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.2638,
+      "stop_pct": 0.0412,
+      "binding": "kelly",
+      "engine_weight": 0.0119,
+      "priority": 0.1583076923076924,
+      "flags": [
+        "risk-officer reduction x0.75: Beta 1.5, 10.5% short interest and D/E about 124 make this the highest gap-down risk in a risk-off tape (QQQ 21d -10.28%), and the 179.5 target needs a breakout above the 164.24 high that has capped price for a month and sits above the 164.67 mean analyst target."
+      ],
+      "amount_units": 11.9
+    },
+    {
+      "ticker": "PGNY",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 36.05,
+      "stop": 34.75,
+      "target": 39.48,
+      "rr": 2.64,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "kelly": 0.1726,
+      "stop_pct": 0.0361,
+      "binding": "kelly",
+      "engine_weight": 0.0078,
+      "priority": 0.10355685131195368,
+      "flags": [
+        "risk-officer reduction x0.75: Extended (RSI 69, 2.2% below the 37.21 52-week high) with pre-market 36.75 above the entry zone where R/R falls to about 1.37, under the 1.5 floor, and the 39.48 target sits above the 37.75 mean analyst target."
+      ],
+      "amount_units": 7.8
+    },
+    {
+      "ticker": "PLMR",
+      "status": "new",
+      "sector": "Financial Services",
+      "price": 164.0,
+      "stop": 153.9,
+      "target": 184.0,
+      "rr": 1.98,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.1723,
+      "stop_pct": 0.0616,
+      "binding": "kelly",
+      "engine_weight": 0.0078,
+      "priority": 0.10335000000000007,
+      "flags": [
+        "risk-officer reduction x0.75: The 2026-11-23 insider-selling headline has unknown size and filer and cannot be checked, the stock is the most extended of the three (RSI 73.7, +23.2% in 21 days, at the 52-week high), and R/R at the 167.57 last close is about 1.2, below the 1.5 floor."
+      ],
+      "amount_units": 7.8
+    }
+  ],
+  "cash_weight": 0.9725,
+  "rejected": [
+    {
+      "ticker": "AMPH",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "CVCO",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "GMAB",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "IDXX",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "TGTX",
+      "reason": "rating Hold: no new buy"
+    }
+  ]
+}

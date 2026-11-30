@@ -1,0 +1,8 @@
+{"ticker": "CROX", "rating": "Overweight", "confidence": 0.45,
+ "entry": 160.0, "entry_zone": [158.5, 161.5], "stop": 153.4, "target": 179.5, "horizon_days": 15,
+ "expected_return": {"low": -0.041, "high": 0.122},
+ "sector": "Consumer Cyclical", "earnings_date": "2027-02-11",
+ "thesis": "CROX gapped on its 10/29 earnings, held the gap and has consolidated for a month between 149 and 164.24 on fading volume, above a rising SMA20 (157.74), SMA50 and SMA200 with RS63 +0.42. The fundamentals card, which neither debater saw, supports the bull: high quality, FCF about 526M, operating margin 21.1%, forward P/E 10.12, low dilution risk and no earnings until 2027-02-11. Consumer discretionary (XLY) is a leading sector even in a risk-off tape. Entry stays at the zone midpoint (160.0) with the technical stop and target unchanged, so R/R is about 2.95 (about 2.0 if filled at the 162.02 last close).",
+ "invalidation": "A daily close below 153.4 (under the 153.92 ten-day swing low) puts price back inside the post-earnings base and voids the setup.",
+ "key_risks": ["Risk-off regime (QQQ 21d -10.28%, VIX percentile 0.848) with beta 1.5 and 10.46% short interest raises gap-down risk", "Target 179.5 needs a breakout above the 164.24 52-week high, which has capped price for a month, and is well above the 164.67 mean analyst target", "The last push came on low volume (vol_ratio 0.68, a holiday-shortened session at 436.7K shares)", "Leverage: total debt about 1.66B vs cash about 163M (D/E 123.7)", "The 'accelerating growth' label rests on revenue up only 4.65% YoY, and net income YoY (+48.65%) is flattered by a weak prior-year base"],
+ "debate_winner": "bull"}

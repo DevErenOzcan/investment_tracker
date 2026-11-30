@@ -1,0 +1,10 @@
+{
+  "vetoes": [],
+  "reductions": [
+    {"ticker": "CROX", "factor": 0.75, "reason": "Beta 1.5, 10.5% short interest and D/E about 124 make this the highest gap-down risk in a risk-off tape (QQQ 21d -10.28%), and the 179.5 target needs a breakout above the 164.24 high that has capped price for a month and sits above the 164.67 mean analyst target."},
+    {"ticker": "PGNY", "factor": 0.75, "reason": "Extended (RSI 69, 2.2% below the 37.21 52-week high) with pre-market 36.75 above the entry zone where R/R falls to about 1.37, under the 1.5 floor, and the 39.48 target sits above the 37.75 mean analyst target."},
+    {"ticker": "PLMR", "factor": 0.75, "reason": "The 2026-11-23 insider-selling headline has unknown size and filer and cannot be checked, the stock is the most extended of the three (RSI 73.7, +23.2% in 21 days, at the 52-week high), and R/R at the 167.57 last close is about 1.2, below the 1.5 floor."}
+  ],
+  "portfolio_notes": "The three new names are spread across Consumer Cyclical, Healthcare and Financial Services, with no hidden thematic overlap and no exposure to the weak semiconductor and tech complex. They do share one factor: all three are post-earnings gap-and-hold momentum setups trading near 52-week highs with targets above the analyst means, so a de-grossing day in this risk-off regime could hit them together. None has a binary event, offering filing or earnings inside the window, but news coverage is thin for all three. PGNY and PLMR are valid only on a pullback fill inside their entry zones and should not be chased at the last close or pre-market prices; gross exposure stays small (about 3.6% before these reductions).",
+  "held_alerts": []
+}

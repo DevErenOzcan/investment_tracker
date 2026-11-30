@@ -1,0 +1,17 @@
+{"ticker": "GMAB",
+ "thesis": "GMAB is extended after a roughly 74% run in 63 days, with RSI near 70 and the price just under the 59.97 52-week high. The market regime is risk-off with QQQ below both major averages and VIX elevated, so a crowded, stretched momentum name is vulnerable to a sharp mean-reversion if the tape weakens. The re-rating came from earlier events the packet cannot explain, the last week's news is only commentary, and a 6-K filed on 2026-11-24 is unread. Reward/risk of about 1.8 is only moderate, and the latest bounce came on thin volume (ratio 0.66). The long-term Darzalex royalty cliff caps how much of the new multiple is durable.",
+ "evidence": [
+  "technical card: trend = up, close 57.75 vs SMA20 53.83 (stretched), 52-week high 59.97 about 3.7% above",
+  "technical card: RSI = 70.5, up 74% over 63 days; notes call a chase unattractive",
+  "technical card: reward_risk = 1.8, setup = pullback, entry_zone = [55.8, 57.0] is below the current close, stop 51.1",
+  "technical card: last bounce volume ratio = 0.66 (weak participation)",
+  "news card: event_risks = extension after run-up and prone to pullbacks; 6-K filed 2026-11-24 with unknown content",
+  "news card: big spikes on 10-05, 10-23, 10-28 (+28%) unexplained in the packet; last 7 days commentary only, no hard catalyst",
+  "news card: analyst consensus strong buy, mean target 66.1 about 14% above price (crowded positioning, equals the card target)",
+  "news card: Darzalex royalty cliff is a long-term headwind",
+  "regime_view: regime = risk-off, confidence = 0.8; QQQ below SMA50 and SMA200, 21-day return -10.28%",
+  "regime_view: VIX 23.76, percentile 0.848, 63-day change +56.32%; ^TNX 4.944 is a growth headwind"
+ ],
+ "downside_case": {"level": 51.1, "probability": 0.3},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

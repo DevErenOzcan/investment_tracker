@@ -1,0 +1,22 @@
+{"ticker": "CVCO",
+ "thesis": "CVCO is in a clean uptrend at a 52-week high, backed by accelerating revenue and a cash-rich, low-dilution balance sheet, and it is holding up in a risk-off tape as a consumer-cyclical name (XLY is a leading sector). Post-earnings drift from the 10/30 gap-up is persisting and no earnings or offering event falls in the window. The setup is only marginal, though. The stock is extended, valuation is rich, and the measured-move reward/risk is thin. The long case works only as a pullback entry in the 682-700 zone, not as a chase, and conviction should stay modest given the risk-off regime.",
+ "evidence": [
+  "technical: trend = up",
+  "technical: setup = trend-continuation",
+  "technical: entry_zone = [682.0, 700.0]",
+  "technical: stop = 636.0",
+  "technical: target = 757.0",
+  "technical: reward_risk = 1.2",
+  "technical: notes = close 710.08 > SMA20 656 > SMA50 588 > SMA200 556, RS vs benchmark positive, 0.2% below 52-week high",
+  "fundamentals: growth = accelerating",
+  "fundamentals: quality = high",
+  "fundamentals: dilution_risk = low",
+  "fundamentals: notes = latest quarter revenue +17.94% YoY vs about 9.5% prior quarter; total cash 289.1M vs total debt 40.2M; free cash flow 156.9M",
+  "fundamentals: earnings_date = 2027-01-28",
+  "news: binary_event = false",
+  "news: event_risks = no S-3, 424B5 or 8-K in the last 10 days; no scheduled catalyst in the window",
+  "news: notes = post-earnings drift has held; analyst mean rating 1.2",
+  "regime_view: leading_sectors = XLP, XLV, XLY"
+ ],
+ "upside_case": {"target": 757, "probability": 0.4},
+ "rebuttal_to_bear": null}

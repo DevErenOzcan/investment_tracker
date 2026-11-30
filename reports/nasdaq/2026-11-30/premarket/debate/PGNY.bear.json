@@ -1,0 +1,15 @@
+{"ticker": "PGNY",
+ "thesis": "The post-earnings gap-up is mature and the stock is extended into a risk-off tape. The close is 2.2% below the 52-week high, RSI is 69, and price is 4.9% above SMA20. The mean analyst target of 37.75 is only about 4% above the close, so little upside is left. Volume is fading (ratio 0.85), so a breakout above 37.21 lacks confirmation. QQQ is below both its 50- and 200-day averages with VIX elevated, and a high-beta growth name that has just run is vulnerable to a de-grossing move back toward the 34.75 stop and the 34.4 gap area.",
+ "evidence": [
+  "technical card: RSI = 69, extension over SMA20 = 4.9%, close 36.41 vs 52w high 37.21",
+  "technical card: volume ratio = 0.85, last session 506k vs about 1.09M average",
+  "technical card: resistance at 37.21 is close, and the card itself says not to chase",
+  "news card: mean analyst target 37.75, only about 4% above the close",
+  "news card: catalyst mostly priced in, with the Q3 gap from 30.1 to 34.4 on 2026-11-05 in the past",
+  "news card: short interest about 9% of float, and the only fresh item is a Zacks momentum screen, which is not a fundamental event",
+  "regime_view: regime = risk-off, confidence = 0.8, QQQ 21-day return -10.28%, below SMA50 and SMA200",
+  "regime_view: VIX 23.76 at percentile 0.848, ^TNX 4.944 as a growth headwind"
+ ],
+ "downside_case": {"level": 34.75, "probability": 0.35},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

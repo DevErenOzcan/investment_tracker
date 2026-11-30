@@ -1,0 +1,16 @@
+{"ticker": "PLMR",
+ "thesis": "PLMR is extended in a risk-off tape: RSI near 74, about 7% above SMA20, 1% under the 52-week high after a 23% run in 21 days, while QQQ is below its 50- and 200-day averages and VIX is elevated. Consensus target sits barely above the last close, so upside to analyst value is thin and reward/risk is only about 2 from a pullback entry that has not yet occurred. An unexplained insider-selling headline adds a negative, and the rally is not explained by the news in the packet. Rates (TNX 4.94) are a headwind, and a regime-driven de-grossing could drag even strong names back toward the SMA20/swing-low area near 155.",
+ "evidence": [
+  "technical card: setup = pullback, close 167.57, entry_zone = [162.5, 165.5] (no pullback yet; chasing is poor)",
+  "technical card: RSI14 = 73.7, price 6.8% above SMA20 156.8",
+  "technical card: reward_risk = 1.98, stop = 153.9, target = 184.0",
+  "fundamentals card: analyst mean target 172.0 is about 2.6% above the 167.57 close",
+  "fundamentals card: net income growth +27.0% YoY lags revenue growth +58.0% YoY",
+  "fundamentals card: red_flags includes +23.2% in 21 days and insider selling headline (2026-11-23)",
+  "news card: insider selling headline, size and filer unknown; price move not explained by news in the packet",
+  "regime_view: regime = risk-off, confidence = 0.8; QQQ 21-day return -10.28%, below SMA50 and SMA200",
+  "regime_view: VIX 23.76, percentile 0.848; ^TNX 4.944 above its 200-day"
+ ],
+ "downside_case": {"level": 154.61, "probability": 0.35},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

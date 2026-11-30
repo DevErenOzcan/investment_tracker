@@ -1,0 +1,8 @@
+{"ticker": "IDXX", "rating": "Hold", "confidence": 0.42,
+ "entry": 708.5, "entry_zone": [703.0, 714.0], "stop": 669.5, "target": 765.0, "horizon_days": 10,
+ "expected_return": {"low": -0.055, "high": 0.08},
+ "sector": "Healthcare", "earnings_date": null,
+ "thesis": "IDXX is a high-quality healthcare name (Q3 revenue +9.86% YoY, net income +15.49% YoY per SEC data) that has held its Nov 2 earnings gap through four weeks of consolidation between 672.72 and 720.11, in XLV, a sector that leads the risk-off tape. However, the last close of 719.23 sits above the 703-714 entry zone, so reward/risk from the last price is only about 0.9 ((765-719.23)/(719.23-669.5)), and even from the zone mid of 708.5 it is 1.45. That fails the 1.5 bar, and lesson 4 says to downgrade to Hold. Hold for now: an upgrade to Overweight is reasonable on a dip toward 703, where reward/risk is about 1.85, or on a high-volume close above 720.11. Fundamentals card read directly here because the debaters missed it: profile valuation, margin and balance-sheet data are all null, so valuation after the +27.8% 21-day run cannot be verified.",
+ "invalidation": "A daily close below 672.72 (Nov 20 swing low) breaks the post-earnings base and voids the long setup.",
+ "key_risks": ["Extended: RSI 68, 4.8% above SMA20 686.57, +27.8% over 21 days, with the breakout attempt on 0.89x volume", "Risk-off regime (QQQ 21-day -10.28%, VIX 23.76) could trigger gap-fill selling toward 650", "Valuation unverifiable: P/E, margins, cash and debt are null in the profile", "Healthcare concentration: lesson 8 calls for a combined healthcare weight cap", "Earnings date not in packet (likely early Feb 2027, unconfirmed)"],
+ "debate_winner": "bear"}

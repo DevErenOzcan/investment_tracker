@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-11-30",
+  "session": "premarket",
+  "exchange": "NASDAQ",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "regime": "risk-off",
+  "positions": [
+    {
+      "ticker": "CROX",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 160.0,
+      "weight": 0.0119,
+      "engine_weight": 0.0119,
+      "amount_units": 11.9,
+      "entry_zone": [158.5, 161.5],
+      "stop": 153.4,
+      "target": 179.5,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "action": "buy",
+      "rationale": "Engine weight kept unchanged after the risk-officer x0.75 cut: post-earnings gap held for a month above rising averages with strong fundamentals (forward P/E 10.1, 21% operating margin) in a leading XLY sector, but beta 1.5, 10.5% short interest and a target above the 164.24 high justify the small size in a risk-off tape; fill only inside 158.5-161.5."
+    },
+    {
+      "ticker": "PGNY",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 36.05,
+      "weight": 0.0078,
+      "engine_weight": 0.0078,
+      "amount_units": 7.8,
+      "entry_zone": [35.7, 36.4],
+      "stop": 34.75,
+      "target": 39.48,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "action": "buy",
+      "rationale": "Engine weight kept unchanged: net-cash healthcare name holding its post-earnings gap at forward P/E 15.2, but it is extended (RSI 69) and pre-market 36.75 is above the zone where R/R drops to about 1.37, so this is a pullback-only order inside 35.7-36.4 and must not be chased."
+    },
+    {
+      "ticker": "PLMR",
+      "status": "new",
+      "sector": "Financial Services",
+      "price": 164.0,
+      "weight": 0.0078,
+      "engine_weight": 0.0078,
+      "amount_units": 7.8,
+      "entry_zone": [162.5, 165.5],
+      "stop": 153.9,
+      "target": 184.0,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "action": "buy",
+      "rationale": "Engine weight kept unchanged: low-beta P&C insurer with +58% revenue growth and a clean stacked uptrend, but RSI 73.7, an unverified insider-selling headline and R/R of about 1.2 at the 167.57 close make it a pullback-only entry inside 162.5-165.5; skip if price does not come back."
+    }
+  ],
+  "cash_weight": 0.9725,
+  "vetoed": []
+}
