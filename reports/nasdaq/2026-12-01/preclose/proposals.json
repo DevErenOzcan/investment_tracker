@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-01",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.007304183115010473,
+  "positions": [
+    {
+      "ticker": "GMAB",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 56.5,
+      "stop": 53.4,
+      "target": 64.0,
+      "rr": 2.42,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "kelly": 0.1803,
+      "stop_pct": 0.0549,
+      "binding": "kelly",
+      "engine_weight": 0.0087,
+      "priority": 0.1081599999999999,
+      "flags": [
+        "risk-officer reduction x0.8: The morning chase problem has eased (last 57.17 is now inside the 55.8-57.2 zone at the top, RSI14 67.6, R/R about 1.81 at last), but confidence 0.42 is still generous: the 29.3M-share 10-28 gap remains unexplained and could be M&A (pinned price), the advance is on fading volume (vol_ratio 0.62), and the 64.0 target needs a break of the 59.97 high only about 1.1R away, so size down slightly and fill only inside the zone, preferably near 56."
+      ],
+      "amount_units": 8.7
+    },
+    {
+      "ticker": "IDXX",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 704.0,
+      "stop": 670.0,
+      "target": 795.5,
+      "rr": 2.69,
+      "rating": "Overweight",
+      "confidence": 0.38,
+      "kelly": 0.1496,
+      "stop_pct": 0.0483,
+      "binding": "kelly",
+      "engine_weight": 0.0072,
+      "priority": 0.0897704918032787,
+      "flags": [
+        "risk-officer reduction x0.8: Beta 1.536 fights the risk-off regime, the Nov 30 heavy-volume reversal from 734.13 (about 2x average volume) is unresolved by today's inside session, and last 711.23 sits above the 698-710 zone and at the 717.17 mean analyst target, which lessons.md item 10 treats as neutral at best, so the 795.5 target relies on a breakout the evidence does not yet support."
+      ],
+      "amount_units": 7.2
+    }
+  ],
+  "cash_weight": 0.9841,
+  "rejected": []
+}

@@ -1,0 +1,22 @@
+{"regime": "risk-off",
+ "confidence": 0.62,
+ "leading_sectors": ["XLY", "XLP", "XLV", "XLC"],
+ "lagging_sectors": ["XLK", "SMH", "XLE"],
+ "evidence": [
+  "QQQ below both its 50- and 200-day averages (last 658.15, 1y percentile 0.314)",
+  "QQQ ret_21 -7.99%, ret_63 -8.08%, just short of the -8% risk-off line",
+  "SMH ret_21 -20.02% and XLK ret_21 -14.25%, both below 50/200-day: tech and semis drive the weakness",
+  "Bounce underway: QQQ ret_5 +8.17%, SMH ret_5 +12.29%, VIX ret_5 -20.41%, but the bounce has not recovered the trend averages",
+  "VIX last 20.98, 1y percentile 0.782 (below the 0.85 risk-off line, above the 0.6 risk-on line); ret_63 +46.51%",
+  "IWM below 50/200-day (ret_21 -3.67%) and SPY below 50-day (ret_21 -4.74%), so breadth is poor",
+  "Defensives and consumer hold up: XLP 1y percentile 0.952 (ret_63 +8.04%), XLY 0.957, XLV 0.913, all above 50/200-day",
+  "^TNX at 5.004, 1y percentile 0.856, ret_63 +4.34%: rates are a headwind for growth"
+ ],
+ "watch": [
+  "Whether QQQ can reclaim its 50-day average after the +8.17% 5-day bounce, or the rally fades",
+  "VIX 1y percentile (0.782) moving above 0.85 would confirm stress",
+  "^TNX holding near 5.0 (percentile 0.856) as pressure on tech valuations",
+  "Data caveat: Yahoo rate-limit errors affected info/news fetches today; this view uses price data only"
+ ],
+ "summary": "QQQ is below both its 50- and 200-day averages with ret_21 of -7.99%, which meets the risk-off guideline, though a sharp 5-day bounce (+8.17%) and a falling VIX (ret_5 -20.41%) make this a fragile, lower-conviction call. Tech and semis lead the downside (XLK ret_21 -14.25%, SMH -20.02%), while consumer, staples and health care hold above their trend averages. Favor caution with new long swing entries until QQQ reclaims its trend averages."
+}

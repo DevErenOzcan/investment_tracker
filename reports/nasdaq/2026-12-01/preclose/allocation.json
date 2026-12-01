@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-01",
+  "session": "preclose",
+  "exchange": "NASDAQ",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "regime": "risk-off",
+  "positions": [
+    {
+      "ticker": "GMAB",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 57.17,
+      "weight": 0.0087,
+      "engine_weight": 0.0087,
+      "amount_units": 8.7,
+      "entry_zone": [55.8, 57.2],
+      "stop": 53.4,
+      "target": 64.0,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "action": "buy-confirm",
+      "rationale": "Engine weight kept unchanged (risk review cut x0.8, eased from the morning x0.75): intraday last 57.17 has slipped from the 57.55 pre-market quote into the top of the 55.8-57.2 zone on no news, R/R is about 1.81 at last and 2.42 at the 56.5 midpoint, so the morning buy is confirmed as a limit inside the zone only, preferably near 56; target trimmed to 64.0 from 64.15."
+    },
+    {
+      "ticker": "IDXX",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 711.23,
+      "weight": 0.0072,
+      "engine_weight": 0.0072,
+      "amount_units": 7.2,
+      "entry_zone": [698.0, 710.0],
+      "stop": 670.0,
+      "target": 795.5,
+      "rating": "Overweight",
+      "confidence": 0.38,
+      "action": "buy-confirm",
+      "rationale": "Engine weight kept unchanged (risk review cut x0.8; lower than the morning 0.0081): the inside session (702.86-717.93) did not extend the Nov 30 reversal and the thesis holds, but last 711.23 is just above the 698-710 zone at the 717.17 mean analyst target with beta 1.54 in a risk-off tape, so the buy stands only as a resting limit inside the zone, no chase."
+    }
+  ],
+  "cash_weight": 0.9841,
+  "vetoed": []
+}
