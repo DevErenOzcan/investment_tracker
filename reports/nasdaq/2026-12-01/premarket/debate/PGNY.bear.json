@@ -1,0 +1,17 @@
+{"ticker": "PGNY",
+ "thesis": "PGNY is extended after a 29.2% 21-day run, with RSI14 at 70.4 and price 1.4% below the 52-week high of 37.21, while the regime is risk-off (QQQ below its 50- and 200-day averages, ^TNX near 5.0). Consensus mean target of 37.75 is only about 3% above the 36.70 close, so there is little upside to analysts. Volume is not expanding (ratio 0.93) during a three-week consolidation, which is a weak base for a breakout, and the technical analyst itself says not to chase. A fragile market bounce that fades would likely pull a crowded momentum name back toward the SMA20 at 35.10 or the 34.80 stop, and the move rests on one inferred earnings gap with thin news coverage.",
+ "evidence": [
+  "technical: RSI14 = 70.4, close 36.70 vs 52-week high 37.21 (1.4% away), volume ratio 0.93 with no expansion",
+  "technical: entry_zone = [35.9, 36.5] is below the close of 36.70, so a buy now is a chase; the card says it would not chase",
+  "technical: SMA20 = 35.10 and swing low 34.94 sit 4% or more below the close, so there is room to fall",
+  "news: mean analyst target 37.75, only about 3% above the close; 21-day run +29%",
+  "news: the 2026-11-05 gap has no headline explanation; the driver is inferred from the filing date; Google RSS returned 429",
+  "news: the only catalyst is a Zacks momentum screen (four-week gains of 21.4% to 56.3% across the group), which points to crowded momentum",
+  "news: short interest about 9% of float, which can cause squeezes in either direction",
+  "fundamentals: Q3 revenue 341.3M vs 350.5M in Q2, a sequential dip; trailing P/E 33.7",
+  "fundamentals: red_flags list the stock as extended with little upside to consensus",
+  "regime: risk-off, confidence 0.62; QQQ below 50- and 200-day averages; summary favors caution with new long swing entries; ^TNX 5.004 at 1y percentile 0.856"
+ ],
+ "downside_case": {"level": 34.8, "probability": 0.35},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

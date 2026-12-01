@@ -1,0 +1,8 @@
+{"ticker": "TGTX", "rating": "Hold", "confidence": 0.40,
+ "entry": 67.55, "entry_zone": [66.6, 68.5], "stop": 61.0, "target": 78.2, "horizon_days": 10,
+ "expected_return": {"low": -0.097, "high": 0.158},
+ "sector": "Healthcare", "earnings_date": "2027-03-01",
+ "thesis": "TGTX is in a strong uptrend (close 68.89 above SMA20 64.16, SMA50 58.87 and SMA200 47.23) and is consolidating 3.3% under the 71.24 high after the 11/24 sBLA breakout. It has real fundamentals behind it (revenue +60.7% YoY, FCF 85.5M) and no binary event before 2027-03-01. However, reward/risk only reaches the card's 1.63 at the zone midpoint 67.55. At the 68.5 pre-market price it is (78.2-68.5)/(68.5-61.0) = 1.29, and at the 68.89 close it is 1.18, both under 1.5. Under the house rule (lessons.md #4), this is Hold until price trades into the lower half of the zone. A fill at or below 67.55 (R/R 1.63) or near the 11/30 low of 66.61 (R/R about 2.07) would justify re-rating to Overweight at the pre-close review.",
+ "invalidation": "A daily close below 61.0 (under the 10-day swing low of 61.5), or a close back below the SMA20 (about 64.2) on rising volume after failing at the 71.24 high.",
+ "key_risks": ["Risk-off regime (QQQ below 50/200-day, ret_21 -7.99%, ^TNX 5.004) with beta 1.808 and ATR 5.05% of price", "Price 68.89 already at the mean analyst target 69.43 and trailing P/E 102.8 after a 4.5x three-year run", "Short interest 27.37% of float can fade the breakout as easily as squeeze it", "Single-product (Briumvi) dependence; debt 754.4M exceeds cash 504.7M, so a later raise or convert is possible", "Healthcare concentration: adds to an already heavy correlated healthcare book (lessons.md #8)"],
+ "debate_winner": "draw"}

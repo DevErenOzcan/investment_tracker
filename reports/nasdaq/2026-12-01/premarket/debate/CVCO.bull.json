@@ -1,0 +1,15 @@
+{"ticker": "CVCO",
+ "thesis": "CVCO is a high-quality, accelerating-growth business in a clean uptrend, with fundamentals that support the move rather than a pure momentum spike. Revenue growth reached 17.9% YoY against about 9.5% the prior quarter, the balance sheet is net cash, and relative strength is strongly positive while the regime is risk-off for tech but constructive for consumer sectors. The setup is only a moderate pullback entry (reward/risk 1.4), valuation is rich, and the stock sits near the analyst mean target, so this is a measured, small-size long on a dip into the entry zone rather than a chase.",
+ "evidence": [
+  "technical: trend = up",
+  "technical: setup = pullback, entry_zone = [688.0, 701.0], stop = 638.5, target = 772.0, reward_risk = 1.4",
+  "technical: notes = close 705.67 above SMA20 660.6, SMA50 591.6, SMA200 556.7; rs_63 +0.34; gap up on 10/30 on about 2.3x average volume with higher highs since",
+  "fundamentals: quality = high, growth = accelerating, score = 1",
+  "fundamentals: notes = latest quarter revenue 656.4M, up 17.9% YoY versus about 9.5% YoY in the June quarter; operating margin 9.2%, ROE 16.6%",
+  "fundamentals: dilution_risk = low; cash 289.1M against debt 40.2M; free cash flow 156.9M; short interest 5.4% of float",
+  "fundamentals: earnings_date = 2027-01-28, outside the swing horizon",
+  "news: binary_event = false; no SEC filings in the last 10 days, so no offering signal",
+  "regime_view: leading_sectors = XLY, XLP, XLV, XLC, so consumer-related names are the area holding up while XLK and SMH lag"
+ ],
+ "upside_case": {"target": 772.0, "probability": 0.4},
+ "rebuttal_to_bear": null}

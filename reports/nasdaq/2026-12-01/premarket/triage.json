@@ -1,0 +1,31 @@
+{
+  "finalists": [
+    {"ticker": "PGNY", "why": "Healthcare Plans name in a clean uptrend (trend 4) with ext_20 4.6%, RSI 70.4 and the lowest ATR% of the group (2.8%), 1.4% below its 52-week high, in a leading sector (XLV).", "watch": "RSI is above 70 after a 29% 21-day run, so a pullback toward the 20-day average is likely before any continuation."},
+    {"ticker": "GMAB", "why": "Large-cap biotech with strong 63-day relative strength (rs_63 0.83), ext_20 7.5% and 3.5% below its high, in a leading sector (XLV).", "watch": "RSI 70.7 after a 71% three-month run, and the volume ratio is only 0.70, so the advance lacks volume confirmation."},
+    {"ticker": "IDXX", "why": "Liquid large-cap diagnostics name with ext_20 of just 2.1%, RSI 64.2 and a steady trend, in a leading sector (XLV).", "watch": "The 21-day return is already 23%, and a fall in the market-wide bounce would pressure a forward PE near 42."},
+    {"ticker": "CDNA", "why": "Diagnostics name that is barely extended (ext_20 0.5%, RSI 56.1) and has room to rise, 13% below its high, in a leading sector (XLV).", "watch": "The volume ratio is 0.69 and ATR% is 6.0%, so the setup is wide and unconfirmed; a headline mentions diagnostics under pressure."},
+    {"ticker": "COLM", "why": "Consumer cyclical apparel name in an orderly uptrend (ext_20 5.5%, RSI 66.9, ATR% 3.2%), in a leading sector (XLY).", "watch": "Revenue growth is only 2% and the 23% 21-day run may fade if consumer strength weakens."},
+    {"ticker": "CVCO", "why": "Residential construction name with a trend of 4, ext_20 6.8%, RSI 68.2 and 1.9% below its high, in a leading sector (XLY).", "watch": "Headlines call it fully priced, and rates (^TNX near 5.0) are a headwind for housing-related names."},
+    {"ticker": "TGTX", "why": "Biotech with a trend of 4, ext_20 7.4%, RSI 64.2, 3.3% below its high and a volume ratio of 1.20, in a leading sector (XLV).", "watch": "Headlines point to valuation concerns (a 4.5x run, fair value cut) and Briumvi concentration risk."},
+    {"ticker": "CRVL", "why": "Insurance broker (a non-tech, non-healthcare diversifier) in a steady uptrend with ext_20 7.3%, RSI 69.9 and 1.7% below its high.", "watch": "Dollar volume is only about 18.9M a day, so liquidity is thin, and the stock is up about 41% on its run."}
+  ],
+  "dropped": [
+    {"ticker": "XERS", "why": "RSI 81.2 is above the 78 limit and ext_20 is 14.6% after a 67% 21-day run."},
+    {"ticker": "SLN", "why": "RSI 78.6 is above the 78 limit after a 225% run."},
+    {"ticker": "KYMR", "why": "ext_20 is 25.1%, well above the 15% limit, and headlines show a $1.75B stock offering plus insider selling."},
+    {"ticker": "SGRY", "why": "Pending buyout and merger litigation notices in headlines make this a pinned, event-driven name, not a swing setup."},
+    {"ticker": "UPBD", "why": "Over-extended: RSI 73.9, ext_20 12.6% and a 43% 21-day run."},
+    {"ticker": "SNY", "why": "RSI 75.4 and ext_20 10.8% after a 15% 5-day jump, so it is stretched for a new entry."},
+    {"ticker": "MRNA", "why": "ATR% of 7.4% and a 25% 5-day spike make the risk too wide, and a forward PE of -58 shows no earnings support."},
+    {"ticker": "ROIV", "why": "RSI 71.8 and ext_20 12.2% with a 15% 5-day jump; marginal, and headlines flag it as fully valued."},
+    {"ticker": "AZTA", "why": "ext_20 12.8% with RSI 62.8 and a 55.9 forward PE; less clean than the chosen healthcare names."},
+    {"ticker": "KOD", "why": "ext_20 13.7% after a 217% 63-day run and a volume ratio of only 0.40, so there is no volume support."},
+    {"ticker": "AMPH", "why": "Clean but redundant with the other healthcare picks, and dollar volume is only about 15.1M a day."},
+    {"ticker": "ADMA", "why": "Trades 22.6% below its high, so it is not a breakout or a tight base; there is also a proposed officer sale."},
+    {"ticker": "CRCT", "why": "Repeated insider sales in headlines, dollar volume is only about 14.6M a day, and it is 8.2% below its high."},
+    {"ticker": "ULCC", "why": "Low-priced airline with an ATR% of 6.9% and short interest near 39%, which is a squeeze-prone setup, and a director sale."},
+    {"ticker": "GCT", "why": "Tech (a lagging sector in a risk-off regime) with an ATR% of 6.3% and a 16% 5-day spike."},
+    {"ticker": "FLYW", "why": "Tech (a lagging sector in a risk-off regime); the 1.49 volume ratio hints at an event-driven spike."},
+    {"ticker": "TRUP", "why": "Passable setup, but it is lower-ranked than the chosen names and has thin liquidity (about 17.5M a day) plus insider selling."}
+  ]
+}

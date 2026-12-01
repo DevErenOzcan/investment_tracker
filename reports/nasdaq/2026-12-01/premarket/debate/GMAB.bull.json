@@ -1,0 +1,17 @@
+{"ticker": "GMAB",
+ "thesis": "GMAB is in a strong, profitable uptrend that has held up while tech and semis led the market lower, and defensive health care is one of the regime's leading sectors. The pullback entry zone of 55.8 to 57.2 contains the pre-market quote of 57.55's neighborhood, with a tight 1.5 ATR stop at 53.4 and a 2.47 reward/risk to 64.15. Fundamentals are solid (30.63% operating margin, positive free cash flow, low dilution risk), no event risk falls inside the swing window, and the analyst mean target of 66.14 sits above the card target. The case is real but not pristine: the stock is extended and overbought, so the entry has to be a pullback, not a chase, and the regime calls for caution.",
+ "evidence": [
+  "technical: setup = pullback, trend = up",
+  "technical: entry_zone = [55.8, 57.2], stop = 53.4, target = 64.15, reward_risk = 2.47",
+  "technical: close 57.89 above SMA20 53.87, SMA50 45.22 and SMA200 32.66 (notes)",
+  "fundamentals: operating margin 30.63%, gross margin 92.67%, free cash flow 854,875,008 (notes)",
+  "fundamentals: dilution_risk = low",
+  "fundamentals: revenue growth 16.1% (red_flags)",
+  "fundamentals: analyst mean target 66.14, 11 opinions, mean rating 1.42 (notes)",
+  "fundamentals: earnings_date = 2027-02-10, no earnings event inside the swing window (notes)",
+  "news: binary_event = false; no SEC filings in the last 10 days, so no offering signal (event_risks)",
+  "news: RBC sees three self-commercialised drugs driving growth through the Darzalex royalty cliff (catalysts, 2026-11-25)",
+  "regime_view: XLV listed in leading_sectors; XLV 1y percentile 0.913, above 50/200-day"
+ ],
+ "upside_case": {"target": 64.15, "probability": 0.4},
+ "rebuttal_to_bear": null}

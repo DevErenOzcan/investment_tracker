@@ -1,0 +1,8 @@
+{"vetoes": [],
+ "reductions": [
+  {"ticker": "GMAB", "factor": 0.75, "reason": "Confidence 0.42 is generous for a stock that is overbought (RSI14 70.7, 7.5% above SMA20), has an unexplained 29.3M-share 10-28 gap with no confirmed fundamental floor, is quoted pre-market at 57.55 above the 55.8-57.2 zone (R/R 1.39 at the 57.89 close fails the 1.5 rule), and whose technical card wrongly says the quote is inside the zone, so size down and fill only inside the zone."},
+  {"ticker": "IDXX", "factor": 0.8, "reason": "Beta 1.536 fights the risk-off regime, the Nov 30 bar is a heavy-volume failed breakout from 734.13 (about 2x average volume) that could fill back toward the 670 stop, and price sits at the 717.17 mean analyst target, so the 795.5 target needs a breakout that the evidence does not yet support."}
+ ],
+ "portfolio_notes": "Both proposals are Healthcare (XLV leading), so the book is one correlated defensive-growth bet. At about 2.1% combined it is well inside the sector cap, but lessons.md item 8 flags healthcare as the dominant and correlated exposure in the track record, and GMAB recurs often, so the repeat risk is noted. Neither name has a binary event in the window (earnings 2027-02-10 and 2027-02-01, no S-3/424B5 or 8-K filings, news fetch ok). The regime is a fragile risk-off call (confidence 0.62) during a sharp 5-day bounce, and ^TNX near 5.0 pressures the rich multiples on both names (trailing P/E 49.48 and 47.79), so both entries should be limit orders in the zone only, and a high cash weight is appropriate.",
+ "held_alerts": []
+}

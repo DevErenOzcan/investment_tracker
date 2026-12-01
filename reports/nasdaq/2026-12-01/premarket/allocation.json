@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-01",
+  "session": "premarket",
+  "exchange": "NASDAQ",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "regime": "risk-off",
+  "positions": [
+    {
+      "ticker": "GMAB",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 56.5,
+      "weight": 0.0083,
+      "engine_weight": 0.0083,
+      "amount_units": 8.3,
+      "entry_zone": [55.8, 57.2],
+      "stop": 53.4,
+      "target": 64.15,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "action": "buy",
+      "rationale": "Engine weight kept unchanged (already cut x0.75 by risk review): profitable, leading-sector uptrend with 2.47 R/R from the zone midpoint, but overbought and quoted pre-market (57.55) above the 55.8-57.2 zone, so a limit fill inside the zone only, no chase."
+    },
+    {
+      "ticker": "IDXX",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 702.0,
+      "weight": 0.0081,
+      "engine_weight": 0.0081,
+      "amount_units": 8.1,
+      "entry_zone": [696.0, 708.0],
+      "stop": 670.0,
+      "target": 795.5,
+      "rating": "Overweight",
+      "confidence": 0.38,
+      "action": "buy",
+      "rationale": "Engine weight kept unchanged (already cut x0.8 by risk review): quality compounder holding its post-earnings gap with about 2.9 R/R from 702, but the Nov 30 heavy-volume failed breakout and beta 1.54 in a risk-off tape argue for a small limit-in-zone entry only."
+    }
+  ],
+  "cash_weight": 0.9836,
+  "vetoed": []
+}

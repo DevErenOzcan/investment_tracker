@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-12-01",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.0073606835979376445,
+  "positions": [
+    {
+      "ticker": "GMAB",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 56.5,
+      "stop": 53.4,
+      "target": 64.15,
+      "rr": 2.47,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "kelly": 0.185,
+      "stop_pct": 0.0549,
+      "binding": "kelly",
+      "engine_weight": 0.0083,
+      "priority": 0.11098039215686277,
+      "flags": [
+        "risk-officer reduction x0.75: Confidence 0.42 is generous for a stock that is overbought (RSI14 70.7, 7.5% above SMA20), has an unexplained 29.3M-share 10-28 gap with no confirmed fundamental floor, is quoted pre-market at 57.55 above the 55.8-57.2 zone (R/R 1.39 at the 57.89 close fails the 1.5 rule), and whose technical card wrongly says the quote is inside the zone, so size down and fill only inside the zone."
+      ],
+      "amount_units": 8.3
+    },
+    {
+      "ticker": "IDXX",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 702.0,
+      "stop": 670.0,
+      "target": 795.5,
+      "rr": 2.92,
+      "rating": "Overweight",
+      "confidence": 0.38,
+      "kelly": 0.1678,
+      "stop_pct": 0.0456,
+      "binding": "kelly",
+      "engine_weight": 0.0081,
+      "priority": 0.10068449197860962,
+      "flags": [
+        "risk-officer reduction x0.8: Beta 1.536 fights the risk-off regime, the Nov 30 bar is a heavy-volume failed breakout from 734.13 (about 2x average volume) that could fill back toward the 670 stop, and price sits at the 717.17 mean analyst target, so the 795.5 target needs a breakout that the evidence does not yet support."
+      ],
+      "amount_units": 8.1
+    }
+  ],
+  "cash_weight": 0.9836,
+  "rejected": [
+    {
+      "ticker": "CDNA",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "COLM",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "CRVL",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "CVCO",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "PGNY",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "TGTX",
+      "reason": "rating Hold: no new buy"
+    }
+  ]
+}

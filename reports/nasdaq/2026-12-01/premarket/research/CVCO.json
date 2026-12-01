@@ -1,0 +1,8 @@
+{"ticker": "CVCO", "rating": "Hold", "confidence": 0.42,
+ "entry": 705.67, "entry_zone": [688.0, 701.0], "stop": 638.5, "target": 772.0, "horizon_days": 10,
+ "expected_return": {"low": -0.095, "high": 0.094},
+ "sector": "Consumer Cyclical", "earnings_date": "2027-01-28",
+ "thesis": "CVCO is a high-quality name with accelerating revenue (+17.9% YoY), net cash and a clean uptrend (rs_63 +0.34, above SMA20/50/200) in a consumer sector that is holding up. However, at the last price of 705.67 the reward/risk to the 772 target against the 638.5 stop is only about 1.0, and it is still about 1.4 at the mid-zone. The stock is extended (RSI 68, 6.8% above SMA20), printed a reversal bar at the 719.55 high, trades near the 725.6 analyst mean target on rich multiples, and the regime is risk-off with guidance to avoid new long swing entries. Rate Hold and revisit if price pulls back to the lower part of the zone (near 688, where R/R is about 1.7) while the 667.35 low holds and QQQ reclaims its trend averages.",
+ "invalidation": "A daily close below 638.5 (under the 11/23 low of 641.97) breaks the late-November breakout leg and cancels the bullish view.",
+ "key_risks": ["Risk-off regime: QQQ and IWM below their 50/200-day averages, and breadth is poor", "Extended after a +28.95% 21-day run, with a reversal-type bar at the 719.55 52-week high", "Rich valuation (trailing P/E 29.9, EV/EBITDA 20.7) with price near the 725.6 analyst mean target", "Margin squeeze: net income +5.8% YoY vs revenue +17.9% YoY", "Wide stop, about 2.3 x ATR below a mid-zone entry"],
+ "debate_winner": "bear"}

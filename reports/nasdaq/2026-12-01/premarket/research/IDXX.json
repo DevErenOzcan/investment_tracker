@@ -1,0 +1,14 @@
+{"ticker": "IDXX", "rating": "Overweight", "confidence": 0.38,
+ "entry": 702.0, "entry_zone": [696.0, 708.0], "stop": 670.0, "target": 795.5, "horizon_days": 10,
+ "expected_return": {"low": -0.046, "high": 0.133},
+ "sector": "Healthcare", "earnings_date": "2027-02-01",
+ "thesis": "High-quality health care compounder (operating margin 32.5%, net income +15.5% YoY against revenue +9.86%) in a confirmed uptrend: close 709.24 is above SMA20 694.47, SMA50 599.57 and SMA200 575.18, and the Nov 2 post-earnings gap has held, in a sector (XLV) the regime view lists as leading. Reward/risk from the 702 mid-entry to the 795.5 measured move is about 2.9, and about 2.2 even at the 709.24 last close, with no earnings or filing event before 2027-02-01. Conviction is modest. The Nov 30 heavy-volume reversal from 734.13, a forward P/E near 42 with price at the 717.17 mean target, and a risk-off tape mean this is a small, limit-in-zone pullback entry and not a chase.",
+ "invalidation": "A daily close below 670, which is under the 672.72 10-day swing low and the post-earnings base, invalidates the setup.",
+ "key_risks": [
+  "Failed breakout: the Nov 30 bar hit a new high of 734.13 and closed at 709.24 on 1.23M shares (about 2x average), and a fill of the gap toward the 670 base is plausible",
+  "The 795.5 target needs a breakout above 734.13, which is only about 1R from the 702 entry, so take partial profits near 734.13",
+  "Rich valuation (trailing P/E 47.79, forward P/E 41.98, EV/EBITDA 33.861) with price at the 717.17 mean analyst target and ^TNX at 5.004 pressuring long-duration multiples",
+  "Risk-off regime (confidence 0.62): QQQ is below its 50- and 200-day averages, so a fading 5-day bounce could drag down even leading sectors; beta 1.536",
+  "Healthcare concentration: per state/lessons.md item 8, keep this within the combined healthcare cap"
+ ],
+ "debate_winner": "draw"}

@@ -1,0 +1,8 @@
+{"ticker": "CDNA", "rating": "Hold", "confidence": 0.45,
+ "entry": 77.25, "entry_zone": [76.0, 78.5], "stop": 68.8, "target": 90.87, "horizon_days": 10,
+ "expected_return": {"low": -0.109, "high": 0.176},
+ "sector": "Healthcare", "earnings_date": "2027-02-24",
+ "thesis": "CDNA is in a strong uptrend (close 78.83 vs SMA50 70.98 and SMA200 39.47) and is basing at the SMA20 on low volume, with a healthy balance sheet and no earnings or filing event in the window. But reward/risk is only 1.61 from the 77.25 mid-zone, 1.20 at the 78.83 last close and 0.86 at the 80.69 pre-market indication, because resistance at 90.05-90.87 is close. With a risk-off regime, a rich, decelerating valuation and beta 2.49, the setup is not worth a new position at current prices. Revisit only if price trades back into 76.0-78.5 and holds.",
+ "invalidation": "Daily close below 68.8 (under the 69.26 swing low of 2026-11-20) or a close back below the SMA50 near 70.98 on rising volume.",
+ "key_risks": ["Reward/risk below 1.5 at the last close (1.20) and pre-market (0.86); a fill in the zone is uncertain", "Risk-off regime (confidence 0.62) with QQQ below its 50- and 200-day averages and ^TNX near 5.0", "Beta 2.487 and ATR 6% of price; a stop 1.8 ATR away can be gapped through", "Rich valuation (forward P/E 50.39, EV/EBITDA 153.006) with revenue growth slowing from about 52% to 39.29% YoY", "Profitability flattered by a one-off 110,636,000 net income quarter; operating margin 1.574%", "Adds to an already heavy healthcare concentration (lesson 8)"],
+ "debate_winner": "bear"}

@@ -1,0 +1,17 @@
+{"ticker": "IDXX",
+ "thesis": "IDXX is a high-quality compounder in a confirmed uptrend, with earnings growing faster than revenue and a post-earnings re-rating that has held. It is health care, a sector the regime view says is holding above its trend averages while tech and semis weaken. The actionable setup is a pullback entry toward the SMA20 and range middle (696-708), not a chase of the Nov 30 high, with a defined stop at 670 and a measured-move target of 795.5. This is a modest-conviction long. Valuation is rich, consensus upside is thin, the Nov 30 reversal on heavy volume is a real warning, and the broad regime is risk-off, so size should be small and partial profits near 734.13 are sensible.",
+ "evidence": [
+  "technical: trend = up; close 709.24 above SMA20 694.47, SMA50 599.57 and SMA200 575.18",
+  "technical: setup = pullback; entry_zone = [696.0, 708.0]; stop = 670.0; target = 795.5; reward_risk = 2.9",
+  "technical: notes = 63-day relative strength +0.35 and RSI 64 (strong, not overbought)",
+  "technical: invalidation = daily close below 670, which would break the post-earnings base",
+  "fundamentals: quality = high; growth = stable; dilution_risk = low",
+  "fundamentals: notes = operating margin 32.5%, profit margin 25.4%, net income growth 14.7% to 15.5% YoY vs revenue growth about 9.86%",
+  "fundamentals: earnings_date = 2027-02-01, so no earnings event inside a swing window",
+  "news: binary_event = false; no SEC filings in the last 10 days, so no offering signal",
+  "news: catalysts = QQQE added IDXX (positive passive flow); cancer screening adoption lifting lab testing volumes (positive)",
+  "news: notes = the drift after the Nov 2 gap has held, so the re-rating looks fairly persistent",
+  "regime_view: leading_sectors includes XLV; XLV 1y percentile 0.913 and above its 50/200-day averages"
+ ],
+ "upside_case": {"target": 795.5, "probability": 0.3},
+ "rebuttal_to_bear": null}

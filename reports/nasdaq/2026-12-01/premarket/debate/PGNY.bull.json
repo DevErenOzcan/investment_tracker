@@ -1,0 +1,19 @@
+{"ticker": "PGNY",
+ "thesis": "PGNY is in a clean uptrend after a post-earnings re-rating. Q3 revenue growth accelerated to 8.9% YoY and net income rose 89.4% YoY, and the stock has held its gap for about 4 weeks in a tight range under the 52-week high. The company is profitable and cash generative with low dilution risk, and no earnings event falls inside the holding window. The setup is a pullback entry, not a chase, with a defined stop and 2.4 reward/risk. The weaknesses are real: RSI is stretched, the consensus target is barely above the price, and the regime is risk-off, so this is a modest, conditional long and not a high-conviction one.",
+ "evidence": [
+  "technical: trend = up",
+  "technical: setup = pullback, entry_zone = [35.9, 36.5], stop = 34.8, target = 39.48, reward_risk = 2.4",
+  "technical: notes = close 36.70 above SMA20 35.10, SMA50 30.30 and SMA200 25.51, with 63-day relative strength of +0.515",
+  "technical: notes = about 3 weeks of consolidation in a 34.94-37.21 range, 1.4% below the 52-week high of 37.21",
+  "fundamentals: growth = accelerating (Q1 about 1.4%, Q2 about 5.3%, Q3 8.9% YoY)",
+  "fundamentals: notes = Q3 net income 26.3M vs 13.9M a year earlier (+89.4% YoY)",
+  "fundamentals: quality = high, dilution_risk = low, valuation = fair",
+  "fundamentals: notes = free cash flow 195.1M, cash 195.6M, debt 25.9M, forward P/E 15.3, short interest 9.0% of float (below the 15% threshold)",
+  "fundamentals: earnings_date = 2027-02-25, outside the holding window",
+  "news: notes = the gap-up has held for about 4 weeks, which suggests the re-rating persists",
+  "news: event_risks = no S-3, 424B5 or 8-K in the last 10 days; binary_event = false",
+  "news: catalysts = Zacks momentum screen lists PGNY (2026-11-25, positive, but a screen and not a company event)",
+  "regime_view: leading_sectors = XLY, XLP, XLV, XLC, which are defensive and consumer groups that are holding up, while XLK and SMH lag"
+ ],
+ "upside_case": {"target": 39.48, "probability": 0.4},
+ "rebuttal_to_bear": null}
