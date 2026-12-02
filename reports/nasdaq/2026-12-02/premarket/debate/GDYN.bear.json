@@ -1,0 +1,20 @@
+{"ticker": "GDYN",
+ "thesis": "GDYN has re-rated about 80% in 63 days off a single earnings gap and now trades above the mean analyst target, so good news looks priced in while valuation is rich on thin margins. Dec 1 printed a high-volume reversal from the 52-week high, resistance at 14.58 sits only about 3.4% away, and a large holder (BGV) plus the CFO keep selling into strength. The regime is risk-off with QQQ below its 50- and 200-day averages, tech and semis lagging and the 10-year yield elevated, which is a poor backdrop for a small-cap growth swing long. The entry zone is a pullback to SMA20, but SMA50 is far below, so a failed range gives a long way down and the setup is only a 1-point technical score.",
+ "evidence": [
+  "fundamentals: valuation = rich",
+  "fundamentals: red_flags = Price 14.08 is above the mean analyst target of 13.33 (6 opinions)",
+  "fundamentals: red_flags = Trailing P/E 156.44 on thin margins (profit margin 0.01814, operating margin 0.03755); forward P/E 23.09",
+  "fundamentals: red_flags = Stock is up 0.7936 over 63 days after the Oct 30 earnings gap, so good news is largely priced in",
+  "technical: notes = Dec 1 high-volume (2.68M vs 1.39M avg) reversal: hit 14.58, closed down 2.7% at 14.08; resistance at 14.58 makes the first 0.5 of upside thin",
+  "technical: atr = 0.6495 (4.6% of price), score = 1",
+  "technical: notes = SMA50 10.49 and SMA200 7.56 are far below price, so the stock is extended",
+  "news: catalysts = BGV Opportunity Fund Form 144 for another proposed sale after selling 129,771 shares on Nov 10 (negative, ongoing supply overhang)",
+  "news: catalysts = CFO sold 1,000 shares at $13.88 under a 10b5-1 plan (mixed)",
+  "news: event_risks = Reversal risk is elevated after the Oct 29-30 gap; a secondary or registered sale by BGV is possible; Dec 18 options expiry may add pinning and volatility",
+  "news: score = -1",
+  "regime_view: regime = risk-off, confidence 0.6; QQQ below 50- and 200-day, XLK and SMH lagging",
+  "regime_view: evidence = ^TNX 5.056 at 0.87 1-year percentile, a headwind for long-duration growth"
+ ],
+ "downside_case": {"level": 12.4, "probability": 0.3},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

@@ -1,0 +1,16 @@
+{"ticker": "GDYN",
+ "thesis": "GDYN is in a confirmed uptrend after an earnings-driven re-rating, and it is now pulling back toward the SMA20 inside a month-long base. Revenue growth is accelerating, profits have turned positive, and the balance sheet holds far more cash than debt, so dilution risk is low. The technical card gives a defined entry zone, a stop just below the swing low and a measured-move target, for a reward/risk above 2. There is no earnings event inside the swing window. This is a modest setup, not a strong one. The risk-off regime, rich valuation and insider supply all argue for a small position and strict adherence to the stop.",
+ "evidence": [
+  "technical: trend = up (close 14.08 above SMA20 13.57, SMA50 10.49, SMA200 7.56 per notes)",
+  "technical: setup = pullback; entry_zone = [13.55, 14.05]; stop = 12.4; target = 16.7; reward_risk = 2.07",
+  "technical: notes = the stop is inside the 2.5 x ATR limit and the stock has based in a 12.46-14.58 range since the Oct 30 gap on 8.6M volume",
+  "fundamentals: growth = accelerating (YoY about 3.7% in Mar-2026, about 7.0% in Jun-2026, 9.73% in Sep-2026)",
+  "fundamentals: notes = net income recovered from -1.47M to 2.85M to 6.16M over the last three reported quarters",
+  "fundamentals: dilution_risk = low (cash 304.3M against debt 15.6M, free cash flow 36.5M)",
+  "fundamentals: earnings_date = 2027-03-04, so there is no earnings event risk in a swing window",
+  "fundamentals: notes = short interest 6.45% of float, below the 15% threshold",
+  "news: binary_event = false; the re-rating looks persistent since the price has held above 13 for a month",
+  "news: CFO sale is classed direction = mixed (1,000 shares under a pre-scheduled 10b5-1 plan, a minor signal)"
+ ],
+ "upside_case": {"target": 16.7, "probability": 0.3},
+ "rebuttal_to_bear": null}

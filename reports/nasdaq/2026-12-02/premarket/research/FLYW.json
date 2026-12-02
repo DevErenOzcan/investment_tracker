@@ -1,0 +1,8 @@
+{"ticker": "FLYW", "rating": "Overweight", "confidence": 0.42,
+ "entry": 23.25, "entry_zone": [22.9, 23.6], "stop": 21.5, "target": 27.35, "horizon_days": 10,
+ "expected_return": {"low": -0.075, "high": 0.176},
+ "sector": "Technology", "earnings_date": "2027-02-23",
+ "thesis": "FLYW is profitable with almost no debt (cash 410.2M vs debt 1.4M, FCF 130.8M), grew revenue 25% YoY, and has held and extended its Nov 4 earnings gap. It is in an uptrend above SMA20/50/200 with RS +0.35 vs the benchmark while tech sells off, and no earnings or dilution event falls in the window. Entry, stop and target are unchanged from the technical card. R/R is 2.34 from the 23.25 mid-entry but only about 1.4 at the 23.94 pre-market quote, so the position is valid only on a dip into 22.9-23.6. It is rated Overweight, not Buy, because the regime is risk-off and led by tech, the price is 7% above SMA20 just below the 24.04 high, and the 27.35 target needs a clean breakout.",
+ "invalidation": "Daily close below 21.50, or a heavy-volume close back below SMA20 (~22.0).",
+ "key_risks": ["Risk-off regime led by tech (QQQ below 50/200-day, ^TNX 5.056 at 0.87 percentile) is a headwind for growth/fintech longs", "Extended 7% above SMA20 after a ~71% YTD run; first resistance 24.04 is only ~0.8 above entry and may reject", "Price already at/above mean analyst target 23.39", "Q3 net income (74.5M) may include one-offs; prior quarter was a net loss", "Short interest ~9.85% of float amplifies moves both ways; cause of the Nov 25 +4% jump is unexplained", "No fill if price does not dip from 23.94 pre-market into the zone; do not chase above 23.6"],
+ "debate_winner": "draw"}

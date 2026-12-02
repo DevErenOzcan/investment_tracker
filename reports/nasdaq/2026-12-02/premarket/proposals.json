@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-12-02",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.011887308976437604,
+  "positions": [
+    {
+      "ticker": "PGNY",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 35.33,
+      "stop": 34.6,
+      "target": 37.21,
+      "rr": 2.58,
+      "rating": "Overweight",
+      "confidence": 0.47,
+      "kelly": 0.2642,
+      "stop_pct": 0.0207,
+      "binding": "kelly",
+      "engine_weight": 0.0119,
+      "priority": 0.15852127659574536,
+      "flags": [
+        "risk-officer reduction x0.75: Confidence of 0.47 is the highest in the book, but the evidence does not back it: the debate was a draw, upside to the 37.21 high is only ~5%, the 2% stop leaves little room, revenue fell quarter on quarter, and the 12-01 -3.2% drop on 1.8x volume has no explanation and may be distribution."
+      ],
+      "amount_units": 11.9
+    },
+    {
+      "ticker": "GMAB",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 56.5,
+      "stop": 53.3,
+      "target": 65.8,
+      "rr": 2.91,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.2608,
+      "stop_pct": 0.0566,
+      "binding": "kelly",
+      "engine_weight": 0.0117,
+      "priority": 0.15645161290322565,
+      "flags": [
+        "risk-officer reduction x0.75: Biotech up ~72% in 63 days (RSI 67.8, weak 0.65 volume ratio) whose 28% 10-28 gap is still unexplained, so clinical or deal-driven event risk cannot be checked; it is also a repeated name with overlapping windows (lessons 2-3), and pre-market 57.95 is above the entry zone."
+      ],
+      "amount_units": 11.7
+    },
+    {
+      "ticker": "IDXX",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 705.0,
+      "stop": 670.0,
+      "target": 818.0,
+      "rr": 3.23,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "kelly": 0.2404,
+      "stop_pct": 0.0496,
+      "binding": "kelly",
+      "engine_weight": 0.0115,
+      "priority": 0.14421238938053094,
+      "flags": [
+        "risk-officer reduction x0.8: Beta 1.5 works against a risk-off regime, price is already at the 717 mean analyst target, R/R is below 1 until the 734 rejection level breaks, and the analyst rating changes could not be verified (title-only RSS)."
+      ],
+      "amount_units": 11.5
+    },
+    {
+      "ticker": "FLYW",
+      "status": "new",
+      "sector": "Technology",
+      "price": 23.25,
+      "stop": 21.5,
+      "target": 27.35,
+      "rr": 2.34,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "kelly": 0.1724,
+      "stop_pct": 0.0753,
+      "binding": "kelly",
+      "engine_weight": 0.0052,
+      "priority": 0.10346341463414638,
+      "flags": [
+        "risk-officer reduction x0.5: Tech-labelled fintech long in a tech-led risk-off tape (lesson 9) with no new company catalyst; it is extended 7% above SMA20 after a ~71% YTD run, trades above the 23.39 mean analyst target, Q3 profit may include one-offs, and R/R at the 23.94 pre-market quote is about 1.4, below the 1.5 minimum."
+      ],
+      "amount_units": 5.2
+    }
+  ],
+  "cash_weight": 0.9597,
+  "rejected": [
+    {
+      "ticker": "GDYN",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "OSW",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "TRUP",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "ULCC",
+      "reason": "rating Hold: no new buy"
+    }
+  ]
+}

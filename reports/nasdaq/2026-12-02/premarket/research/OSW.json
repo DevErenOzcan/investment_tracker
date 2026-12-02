@@ -1,0 +1,12 @@
+{"ticker": "OSW", "rating": "Hold", "confidence": 0.40,
+ "entry": 32.3, "entry_zone": [32.0, 32.6], "stop": 29.95, "target": 36.5, "horizon_days": 15,
+ "expected_return": {"low": -0.073, "high": 0.13},
+ "sector": "Consumer Discretionary", "earnings_date": "2027-02-17",
+ "thesis": "OSW is a profitable, cash-generative uptrend holding its late-October raised-guidance gap, 0.5% under the 52-week high of 32.98, with no earnings or offering risk inside the swing window. However, at the 32.81 close reward/risk is only about 1.3 (36.5-32.81 vs 32.81-29.95), the stock is extended (RSI 69.5, +48% over 63 days, 5% above SMA20) and already at the 33.0 analyst mean target, valuation is rich with decelerating revenue growth, and the regime is risk-off. The bear narrowly wins, and per standing practice the call is Hold; a fill in the 32.0-32.6 zone (R/R about 1.8 from 32.3) or a volume-confirmed close above 32.98 would justify re-rating to Overweight.",
+ "invalidation": "A daily close below 30.10 (10-day swing low), with a close back under the 20-day SMA near 31.2 after a failed break of 32.98 as the early warning.",
+ "key_risks": ["Reward/risk at the 32.81 close is about 1.3, below the 1.5 threshold; only the 32.0-32.6 zone gives about 1.8",
+  "Extended: RSI 69.5, close 5% above SMA20, +48% 63-day run, breakout on 0.89x average volume lacks confirmation",
+  "Rich valuation (trailing P/E 39.53, EV/EBITDA 26.2) at the 33.0 analyst mean target with revenue growth decelerating (about 12.8% to 8.5% to 7.0%)",
+  "Risk-off regime (QQQ below 50- and 200-day, ^TNX 5.056 at 0.87 percentile), partly offset by XLY sector leadership",
+  "Only catalyst (Q3 raised guidance) is about five weeks old; unverified IBD sell-signal list mention"],
+ "debate_winner": "bear"}

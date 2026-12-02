@@ -1,0 +1,21 @@
+{"ticker": "GMAB",
+ "thesis": "The stock is extended after a roughly 72% run in 63 days, sits just under 59.97 resistance on weak volume, and trades at a rich multiple (trailing PE 48, forward PE 36) while earnings growth is negative. The market regime is risk-off with QQQ below its 200-day and yields near the top of their range, which is a poor backdrop for a crowded momentum re-rating. The cause of the 10/28 gap is unexplained in the packet, so the thesis rests on a catalyst nobody has verified. The reward to first resistance is thin, and the stop at 53.3 is a loose, adjusted level rather than a structural one. A failed breakout at 59.97 would send the stock back into the 50.24-58.04 base.",
+ "evidence": [
+  "technical: close 57.21, RSI = 67.8, close 6% above SMA20, 4.6% below 52-week high of 59.97",
+  "technical: volume ratio = 0.65, so the latest advance lacks volume confirmation",
+  "technical: first leg to resistance at 59.97 is only about 1.1 R; the full 2.9 R target needs a breakout",
+  "technical: structural stop at the 50.24 swing low was beyond the 2.5 ATR cap, so the stop was moved to 53.3",
+  "technical: pre-market 57.95 is near the highs, so chasing is the risk",
+  "fundamentals: valuation = rich, trailingPE 48.08, forwardPE 36.21, price/sales 8.21",
+  "fundamentals: earningsGrowth = -0.147 vs revenueGrowth = 0.161",
+  "fundamentals: totalDebt 5198000128 vs totalCash 1871000064, debtToEquity 82.078",
+  "fundamentals: SEC quarterly series empty, so growth acceleration cannot be verified",
+  "news: event_risks = the 2026-10-28 jump of about 28% on 29M shares is not explained by the news feed",
+  "news: price up about 140% over 126 days, exposed to profit-taking; Darzalex royalty cliff is a known headwind",
+  "news: both items are recaps (Zacks after a 71% run, RBC opinion), with no new catalyst in 7 days",
+  "regime_view: regime = risk-off, confidence 0.6, QQQ below 50- and 200-day",
+  "regime_view: ^TNX 5.056 at 0.87 percentile, a headwind for long-duration growth"
+ ],
+ "downside_case": {"level": 50.24, "probability": 0.3},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

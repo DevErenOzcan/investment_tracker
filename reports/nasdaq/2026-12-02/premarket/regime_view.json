@@ -1,0 +1,21 @@
+{"regime": "risk-off",
+ "confidence": 0.6,
+ "leading_sectors": ["XLC", "XLY", "XLI"],
+ "lagging_sectors": ["SMH", "XLK", "XLE"],
+ "evidence": [
+  "QQQ below both 50- and 200-day averages (last 670.01, ret_21 -3.0%, ret_63 -5.2%), which meets the risk-off criterion of QQQ below its 200-day",
+  "Tech leadership is weak: XLK ret_21 -7.8% and ret_63 -9.8%, SMH ret_21 -10.6% and ret_63 -14.3%, both below 50- and 200-day",
+  "Breadth is mixed: 9 of 15 sector ETFs are above their 50-day, but IWM (ret_63 -4.9%) and SPY (below 50-day) are weak",
+  "VIX 19.13 sits at 0.668 1-year percentile, below the 0.85 risk-off threshold, and has fallen 32.4% over 5 days",
+  "Short-term bounce: QQQ ret_5 +2.9%, IWM ret_5 +3.7%, but the move has not reclaimed the 50-day",
+  "^TNX at 5.056 with 0.87 1-year percentile and ret_21 +3.3%, a headwind for long-duration growth",
+  "Rotation into XLC (ret_21 +11.0%), XLY (ret_21 +5.2%, 0.986 percentile) and defensives XLP (ret_63 +6.9%) and XLV (ret_63 +5.7%)"
+ ],
+ "watch": [
+  "Whether QQQ reclaims its 50-day average after the +2.9% 5-day bounce",
+  "10-year yield (^TNX 5.056, 0.87 percentile) continuing higher",
+  "Semiconductor (SMH) stabilisation, currently ret_21 -10.6%",
+  "VIX holding below roughly the 0.85 percentile after its 5-day drop"
+ ],
+ "summary": "QQQ is below both its 50- and 200-day averages with semiconductors and tech leading the decline, which meets the risk-off guideline. Mitigating factors are a moderate VIX percentile (0.668), a sharp 5-day bounce and constructive breadth outside tech, so confidence is moderate. Favour a defensive stance on new swing longs, with selectivity in communication, consumer discretionary and industrial names."
+}

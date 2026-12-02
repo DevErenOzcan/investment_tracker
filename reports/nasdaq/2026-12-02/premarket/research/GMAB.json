@@ -1,0 +1,15 @@
+{"ticker": "GMAB", "rating": "Overweight", "confidence": 0.45,
+ "entry": 56.5, "entry_zone": [55.8, 57.2], "stop": 53.3, "target": 65.8, "horizon_days": 15,
+ "expected_return": {"low": -0.057, "high": 0.165},
+ "sector": "Healthcare", "earnings_date": "2027-02-10",
+ "thesis": "GMAB is in a clean uptrend (close 57.21 above SMA20 53.99, SMA50 45.67, SMA200 32.80), basing between 50.24 and 58.04 after the 10/28 gap, backed by high-quality, cash-generative fundamentals (operating margin 0.306, FCF positive, low dilution risk), no earnings until 2027-02-10, and healthcare acting as a defensive rotation target in a risk-off tape. Reward/risk is 2.9 from the 56.5 mid-entry to the 65.8 measured-move target, but it requires a dip into 55.8-57.2 (pre-market 57.95 is above the zone) and a breakout through 59.97, since the first leg to resistance is only about 1.1 R. Rich valuation (trailing PE 48.08), negative earnings growth (-0.147), weak volume (ratio 0.65) and an unexplained 10/28 jump keep this at Overweight with moderate confidence, not Buy.",
+ "invalidation": "Daily close below 53.3 (under the 11/24 higher low at 53.57), or a failed push through 59.97 that closes back under 58.04 on heavy volume.",
+ "key_risks": [
+  "Extended: up about 72% in 63 days, RSI 67.8, 6% above SMA20; profit-taking could send it back to the 50.24 range low",
+  "Breakout dependency: 59.97 resistance caps the first leg at about 1.1 R and the latest advance lacks volume confirmation (volume ratio 0.65)",
+  "Rich valuation (trailing PE 48.08, forward PE 36.21, P/S 8.21) with earnings growth -0.147 and 10-year yield at 5.056 (0.87 percentile)",
+  "Cause of the 2026-10-28 ~28% gap on 29.3M shares is not identified in the packet",
+  "Risk-off regime (QQQ below 50- and 200-day); healthcare concentration and repeated GMAB exposure flagged in lessons 2 and 8",
+  "Entry only valid on a fill in 55.8-57.2; pre-market 57.95 is above the zone and chasing it lowers R/R to about 1.7"
+ ],
+ "debate_winner": "draw"}

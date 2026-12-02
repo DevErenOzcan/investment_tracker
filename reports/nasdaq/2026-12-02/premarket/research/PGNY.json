@@ -1,0 +1,15 @@
+{"ticker": "PGNY", "rating": "Overweight", "confidence": 0.47,
+ "entry": 35.33, "entry_zone": [35.05, 35.6], "stop": 34.6, "target": 37.21, "horizon_days": 10,
+ "expected_return": {"low": -0.021, "high": 0.053},
+ "sector": "Healthcare", "earnings_date": "2027-02-25",
+ "thesis": "PGNY is a high-quality, accelerating-growth name (YoY revenue +1.4%/+5.3%/+8.9% over three quarters, Q3 net income +89%, FCF 195M, low dilution) that has held its 11-05 earnings gap (30.10 to 34.37) and is pulling back to the SMA20/swing-low support at 35.05-35.60, with R/R about 2.6 from the 35.33 mid-zone to the 37.21 52-week high and no earnings until 2027-02-25. The risk-off regime is tech-led, and healthcare (XLV ret_63 +5.7%) is among the defensive rotations, which softens the headwind for this name. The bear's points are real but are risk-sizing issues, not dealbreakers: the target is only about 5% away, and the 12-01 -3.2% bar on about 1.8x volume argues for a limit fill inside the zone, not a chase.",
+ "invalidation": "Daily close below 34.60, or a close back below the SMA20 (about 35.41) on rising volume, which would mark the post-earnings range as a failed breakout.",
+ "key_risks": [
+  "12-01 drop of -3.2% on 1.99M shares (about 1.8x the 20-day average) with no identified news may be distribution near the 37.21 high",
+  "Risk-off regime (QQQ below 50- and 200-day, ^TNX 5.056 at 0.87 percentile) can drag all longs",
+  "Limited upside: target 37.21 is about 4.5% above the 35.52 close and the analyst mean target 37.75 is about 6% above it",
+  "Revenue fell sequentially (350.5M to 341.3M) and gross margin is thin (0.249)",
+  "Short interest 9.0% of float; a failed breakout could reverse sharply toward the 30.10 gap base",
+  "Healthcare concentration: adds to an already healthcare-heavy book (lessons item 8)"
+ ],
+ "debate_winner": "draw"}

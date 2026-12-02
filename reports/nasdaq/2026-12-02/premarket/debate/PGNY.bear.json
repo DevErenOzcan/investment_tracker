@@ -1,0 +1,15 @@
+{"ticker": "PGNY",
+ "thesis": "The market regime is risk-off (QQQ below its 50- and 200-day averages, 10-year yield at a high percentile), and long-duration growth names are the ones being sold. PGNY has already run from the 11-05 earnings gap to within 4.5% of its 52-week high, and it trades only about 6% below the analyst mean target, so the post-earnings upside is largely priced. The latest bar was a 3.2% drop on about 1.8x average volume with no identified news, which looks like distribution at the top of the range. Revenue also fell sequentially (350.5M to 341.3M) on thin gross margin, which undercuts the 'accelerating' growth label. With 9.0% short interest, a failed breakout could reverse quickly, and the entry zone sits just above the stop.",
+ "evidence": [
+  "regime_view: regime = risk-off, confidence = 0.6; QQQ below 50- and 200-day; ^TNX 5.056 at 0.87 percentile",
+  "technical: last bar -3.2% on 1.99M shares vs ~1.1M 20-day average (mild distribution warning)",
+  "technical: close 35.52 vs SMA20 35.41, so price sits barely above the level that invalidates the setup; 52-week high 37.21 is only 4.5% away and is the target, leaving limited room",
+  "technical: stop 34.60 is just below the 10-day swing low 34.94 and the 12-01 low 35.02, so a small further drop breaks structure",
+  "fundamentals: valuation = fair; red_flags: price within 6% of analyst mean target 37.75, little valuation upside left",
+  "fundamentals: revenue fell sequentially 350.5M to 341.3M; gross margin 0.24875, net margin 0.06799",
+  "news: 12-01 drop has no identified catalyst, cause unknown; the main catalyst (11-05 earnings) is stale",
+  "news: short interest 9.0% of float, so moves can be sharp in either direction"
+ ],
+ "downside_case": {"level": 30.10, "probability": 0.25},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

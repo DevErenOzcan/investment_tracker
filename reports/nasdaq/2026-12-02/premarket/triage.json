@@ -1,0 +1,31 @@
+{
+  "finalists": [
+    {"ticker": "ULCC", "why": "Industrials (a leading sector) in a trend-4 uptrend with ext_20 3.3%, RSI 57.5 and room to the 52-week high (-7.6%), so not stretched.", "watch": "ATR 6.7% and high short interest make it volatile; a risk-off tape could hit airlines hard."},
+    {"ticker": "OSW", "why": "Consumer Cyclical (leading sector) trend-4 name pressing the 52-week high (-0.5%) with ext_20 5.1% and RSI 69.5.", "watch": "RSI near 70 and vol_ratio 0.89 means a breakout lacks volume confirmation; IBD sell-signal headline."},
+    {"ticker": "PGNY", "why": "Clean, unextended uptrend (ext_20 0.3%, RSI 60.2) with defensive healthcare exposure suited to a risk-off regime and a recent guidance raise.", "watch": "ret_5 is flat, so momentum is pausing; could consolidate before continuing."},
+    {"ticker": "IDXX", "why": "Large, liquid trend-4 name with ext_20 1.9%, RSI 64.3, vol_ratio 1.15 and defensive healthcare tilt.", "watch": "Up 29% in 21 days with forward PE 42, so it is vulnerable to a pullback if yields keep rising."},
+    {"ticker": "GMAB", "why": "Large-cap biotech with a trend-4 uptrend, ext_20 6.0%, RSI 67.8 and a 21-day pause (ret_21 0.3%) after a strong 63-day run, which is a tight-base setup.", "watch": "Low volume (vol_ratio 0.65) and pipeline-driven; ADR carries event risk on trial readouts."},
+    {"ticker": "TRUP", "why": "Trend-4 uptrend with ext_20 5.7%, RSI 65.7 and 4.6% below the high; uncorrelated with tech weakness.", "watch": "Smaller, thinner name (about 17M dollar volume) with recurring insider selling."},
+    {"ticker": "GDYN", "why": "Trend-4 uptrend with ext_20 3.8%, RSI 65.3 and 3.4% below the high after a flat month, so a tight base.", "watch": "Technology is a lagging sector and there is Form 144 insider selling, including by a major fund holder."},
+    {"ticker": "FLYW", "why": "Trend-4 uptrend with ext_20 7.2%, RSI 66.5, 1.9% below the high and the strongest volume confirmation in the list (vol_ratio 1.6).", "watch": "Technology sector is in the regime's lagging group, so it is vulnerable to a tech/yield-driven selloff."}
+  ],
+  "dropped": [
+    {"ticker": "NTSK", "why": "Earnings are today (2026-12-02) and ext_20 is 16.5%, above the 15% limit."},
+    {"ticker": "SGRY", "why": "Trades near the $25 proposed buyout price, so it is merger-arb event risk with shareholder-investigation alerts, not a swing setup."},
+    {"ticker": "LIND", "why": "Buyout-deal headline, ext_20 19%, 3.6x volume spike and ret_5 24%: binary event risk and over-extended."},
+    {"ticker": "XERS", "why": "RSI 83.6 and ext_20 16% are over-extended."},
+    {"ticker": "VRDN", "why": "ext_20 20.6% and RSI 76.5 are over-extended."},
+    {"ticker": "REPL", "why": "ext_20 17.8% and RSI 73.3 after a 21% 5-day jump, plus director share sales and binary biotech risk."},
+    {"ticker": "KOD", "why": "ext_20 13.8% after a 223% 63-day run on very thin volume (vol_ratio 0.38); binary biotech risk."},
+    {"ticker": "XNCR", "why": "ret_5 17%, RSI 72.4 and ext_20 12.5% make it stretched, and biotech is capped to limit sub-industry concentration."},
+    {"ticker": "SNY", "why": "RSI 76.3 and a 16% 5-day move make it extended, and the Insmed buyout financing adds event risk."},
+    {"ticker": "AMPL", "why": "ext_20 13.2%, RSI 70.2 and a stretched-valuation headline in a lagging tech sector."},
+    {"ticker": "CRCT", "why": "RSI 71.3 after a 53% 21-day run, with repeated insider sales by officers."},
+    {"ticker": "UPBD", "why": "RSI 71.5 after a 36% 21-day run, in the lagging technology group, and negative revenue growth."},
+    {"ticker": "VCEL", "why": "RSI 72.0 after a 50% 21-day run; biotech slot used by GMAB."},
+    {"ticker": "GCT", "why": "ext_20 11% at an all-time high with ATR 6%; ranked below the chosen technology name, FLYW."},
+    {"ticker": "AZTA", "why": "Solid setup, but healthcare already has 3 finalists and it has weak volume (vol_ratio 0.76)."},
+    {"ticker": "ASO", "why": "Trend 3 only, flat momentum, and earnings on 2026-12-08 fall inside the holding window."},
+    {"ticker": "MRNA", "why": "ATR 7.5% and 15% below the 52-week high; not a clean base and headline-driven."}
+  ]
+}

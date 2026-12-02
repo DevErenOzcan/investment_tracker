@@ -1,0 +1,17 @@
+{"ticker": "PGNY",
+ "thesis": "PGNY is a quality, accelerating-growth name in a clean uptrend that is pulling back to support after a durable post-earnings gap. Revenue growth has accelerated for three quarters and net income is up strongly, with low dilution risk and no earnings event for about 61 weekdays. The entry zone sits on SMA20 and the prior swing low with a tight stop, giving about 2.6 reward/risk to the 52-week high. The setup is modest, not compelling: the target is only about 4.5% away, the market regime is risk-off, and the last bar showed heavy-volume selling. This supports a small, disciplined long that waits for the zone to hold, not a high-conviction one.",
+ "evidence": [
+  "technical: setup = pullback, trend = up",
+  "technical: entry_zone = [35.05, 35.6], stop = 34.6, target = 37.21, reward_risk = 2.6",
+  "technical: notes = close 35.52 above SMA20 (35.41), SMA50 (30.47), SMA200 (25.59); RS63 +0.44; RSI14 60",
+  "fundamentals: quality = high, growth = accelerating, dilution_risk = low",
+  "fundamentals: notes = YoY revenue growth about +1.4% (Q1), +5.3% (Q2), +8.9% (Q3); Q3 net income 26.3M vs 13.9M (+89%); free cash flow 195M; cash 195.6M vs debt 25.9M",
+  "fundamentals: notes = short interest 9.0% of float, below the 15% squeeze threshold",
+  "fundamentals: earnings_date = 2027-02-25, so no near-term earnings gap risk",
+  "news: catalysts = Q3 2026 results with raised guidance midpoint on 2026-11-05, gap from 30.10 to 34.37 on about 2.2x volume",
+  "news: notes = price held the gap and made new highs near 37 in the following weeks; no S-3, 424B5 or 8-K in the last 10 days",
+  "news: binary_event = false",
+  "regime_view: regime = risk-off, confidence = 0.6 (a headwind, acknowledged)"
+ ],
+ "upside_case": {"target": 37.21, "probability": 0.45},
+ "rebuttal_to_bear": null}

@@ -1,0 +1,20 @@
+{"ticker": "IDXX",
+ "thesis": "IDXX is an extended, richly valued stock bought after the good news is already in the price. It is up about 29% in 21 days, trades near the mean analyst target, and carries a 42x forward P/E. The 11-30 reversal from the 734.13 high shows supply at resistance. Reward/risk is below 1 until a breakout, because the first resistance is only about 4% above entry. The regime is risk-off: QQQ is below its 50- and 200-day averages and yields are high. A beta of 1.5 stock that just ran hard is a natural candidate to give back gains if the market rolls over. There is no scheduled catalyst before 2027-02-01 to refresh the story.",
+ "evidence": [
+  "fundamentals: valuation = rich (trailing P/E 47.83, forward P/E 42.02, P/S 12.0, EV/EBITDA 33.89)",
+  "fundamentals: price 709.84 vs mean analyst target 717.17 (12 opinions), little upside to consensus",
+  "fundamentals: growth = stable, revenue +9.86% YoY, below the March quarter's roughly 14%; does not justify further multiple expansion",
+  "fundamentals: beta = 1.536",
+  "technical: up 29% in 21 days, 3.3% below 52-week high 734.13, RSI 64",
+  "technical: 11-30 reversal (high 734.13, close 709.24) shows supply near the high",
+  "technical: first resistance 734.13 is about 4% above entry, so reward/risk is below 1 until a breakout; the 3.2 R/R depends on a measured-move target of 818",
+  "technical: invalidation = close below 672.72 or below SMA20 (about 696) on volume above 1.5x average; the entry zone 698-710 sits right on that SMA20 line",
+  "news: upside from the catalyst looks largely priced in; post-earnings gains may partially fade",
+  "news: S&P 500 fell 3.1% in November; analyst rating changes could not be verified (title-only RSS items)",
+  "news: no fresh company catalyst; QQQE inclusion is minor passive flow and the Zacks piece is generic",
+  "regime_view: risk-off, confidence 0.6; QQQ below 50- and 200-day averages",
+  "regime_view: ^TNX 5.056 at 0.87 1-year percentile, a headwind for long-duration growth"
+ ],
+ "downside_case": {"level": 670.0, "probability": 0.35},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

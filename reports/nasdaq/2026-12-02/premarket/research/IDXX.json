@@ -1,0 +1,8 @@
+{"ticker": "IDXX", "rating": "Overweight", "confidence": 0.42,
+ "entry": 705.0, "entry_zone": [698.0, 710.0], "stop": 670.0, "target": 818.0, "horizon_days": 20,
+ "expected_return": {"low": -0.05, "high": 0.16},
+ "sector": "Healthcare", "earnings_date": "2027-02-01",
+ "thesis": "IDXX is a high-quality healthcare compounder (operating margin 32.5%, ROE 68.9%, low dilution risk) whose 11-02 earnings re-rating has held for a month in a tight 672-734 base above a rising SMA20/50/200, in a sector (XLV ret_63 +5.7%) that the risk-off regime is rotating toward. The 698-710 entry buys the SMA20 pullback with a 670 stop under the 672.72 swing low and the card's 818 measured-move target (R/R about 3.2 from 705, about 2.7 from the 709.84 last close). It is Overweight rather than Buy because valuation is rich (forward P/E 42), price sits at the 717.17 mean analyst target, 734.13 resistance has already rejected once, and the broad tape is risk-off with beta 1.5.",
+ "invalidation": "A daily close below 672.72, or a close back under the SMA20 (about 696) on volume above 1.5x average.",
+ "key_risks": ["Supply at the 734.13 high (11-30 reversal); reward/risk is below 1 until that level breaks, so scale out near 734 and add only on a volume breakout", "Rich valuation (trailing P/E 47.83, forward P/E 42.02) with price at the 717.17 mean analyst target leaves little consensus upside", "Risk-off regime (QQQ below 50/200-day, ^TNX 5.056 at 0.87 percentile) with beta 1.536 could make the post-earnings gain fade", "Correlated healthcare exposure; apply the combined healthcare weight cap (lessons item 8)", "Analyst rating changes unverified (title-only RSS items); no sentiment card available"],
+ "debate_winner": "draw"}

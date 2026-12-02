@@ -1,0 +1,21 @@
+{"ticker": "FLYW", "thesis": "FLYW is a good business bought at a bad moment. The stock is up about 71% YTD, sits 7% above its SMA20 and about 2% under the 52-week high, and trades at or above the mean analyst target. The regime is risk-off (QQQ below its 50- and 200-day, 10-year yield at a 0.87 percentile), which is a poor backdrop for a long-duration growth name after a vertical run. The Q3 re-rating rests on a lumpy net income print that may include one-offs, and the cause of the Nov 25 jump is unexplained. The nearest resistance is only about 0.8 above entry, so the first test of 24.04 is where late buyers get shaken out. Nearly 10% short interest adds squeeze volatility in both directions.",
+"evidence": [
+"technical: notes = close 23.59 is 7% above SMA20 22.01, RSI 66, price 1.9% under 52-week high 24.04",
+"technical: notes = first resistance only 0.8 above entry; target 27.35 needs a clean break of 24.04",
+"technical: stop = 21.5 vs entry_zone 22.9-23.6, so a stop of about 1.4 to 2.1 sits below entry (ATR 0.9088)",
+"technical: invalidation = close below SMA20 (~22.0) on heavy volume",
+"fundamentals: red_flags = price 23.59 is at or above mean analyst target 23.39",
+"fundamentals: red_flags = net loss in the quarter ended 2026-06-30 versus a large profit in the quarter ended 2026-09-30",
+"fundamentals: red_flags = trailing P/E 38.67, EV/EBITDA 28.2, with no sector benchmark",
+"fundamentals: growth = stable, notes say mildly cooling YoY versus the quarter ended 2026-03-31",
+"news: event_risks = cause of the 2026-11-25 jump (+4%) is not in the packet",
+"news: catalysts = only commentary (Simply Wall St, up about 71% YTD); no company-specific event in 7 days",
+"news: notes = net income of 74.5M may include one-offs, which the packet cannot confirm",
+"fundamentals: notes = short interest 9.85% of float",
+"regime_view: regime = risk-off, confidence 0.6; QQQ below 50- and 200-day",
+"regime_view: evidence = ^TNX 5.056 at 0.87 1-year percentile, a headwind for long-duration growth",
+"regime_view: summary = favour a defensive stance on new swing longs"
+],
+"downside_case": {"level": 21.5, "probability": 0.3},
+"rebuttal_to_bull": null,
+"dealbreaker": false}

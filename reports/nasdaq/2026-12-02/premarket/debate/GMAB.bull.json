@@ -1,0 +1,23 @@
+{"ticker": "GMAB",
+ "thesis": "GMAB is in a clean, high-quality uptrend: price is above SMA20, SMA50 and SMA200, it has based after the 10/28 gap and is pressing the top of its range. The business is profitable and cash generative with low dilution risk, there is no earnings event in the swing window, and the analyst mean target sits above the last close. The setup offers reward/risk of about 2.9 only if entered on a dip into 55.8-57.2 and only if 59.97 breaks. This is a conditional, moderate-conviction long, not a chase. The risk-off regime, rich valuation, weak volume and an unexplained jump cap conviction.",
+ "evidence": [
+  "technical: setup = trend-continuation",
+  "technical: trend = up",
+  "technical: entry_zone = [55.8, 57.2]",
+  "technical: stop = 53.3",
+  "technical: target = 65.8",
+  "technical: reward_risk = 2.9",
+  "technical: notes = close 57.21 above SMA20 53.99, SMA50 45.67 and SMA200 32.80, based between 50.24 and 58.04, RSI 67.8",
+  "fundamentals: quality = high",
+  "fundamentals: dilution_risk = low",
+  "fundamentals: notes = operating margin 0.30633, gross margin 0.92667997, free cash flow 854875008, revenueGrowth 0.161",
+  "fundamentals: notes = mean analyst target 66.15 against last close 57.21; short interest 1.45% of float",
+  "fundamentals: earnings_date = 2027-02-10, outside the swing window",
+  "news: catalysts = RBC (2026-11-25) says three self-commercialised drugs can drive growth through the Darzalex royalty cliff",
+  "news: catalysts = Zacks (2026-11-27) cites late-stage cancer trial results and rising Epkinly sales",
+  "news: binary_event = false",
+  "news: event_risks = no S-3, 424B5 or 8-K filings in the last 10 days, so no offering risk is visible",
+  "regime_view: summary = risk-off, but mitigating factors include VIX percentile 0.668 and constructive breadth outside tech; healthcare (XLV ret_63 +5.7%) is one of the defensives being rotated into"
+ ],
+ "upside_case": {"target": 65.8, "probability": 0.3},
+ "rebuttal_to_bear": null}

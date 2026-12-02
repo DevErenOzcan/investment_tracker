@@ -1,0 +1,20 @@
+{"ticker": "TRUP",
+ "thesis": "TRUP has run from about 31 to 37.5 in a month with no identified catalyst, and it was rejected at the 52-week high of 39.36 on 11-30. It now trades above the mean analyst target, on thin margins and a trailing P/E of 61.5 that relies on a large forward earnings jump. The regime is risk-off, with QQQ below its 50- and 200-day averages and the 10-year yield at a high percentile, which is a poor backdrop for a beta 1.3 stock. The first resistance at 39.36 gives only about 0.9R, so the 1.7R headline needs a breakout that has just failed once. An EVP sold shares into the strength and short interest is 11.3% of float, so a reversal could be sharp.",
+ "evidence": [
+  "technical: close 37.53, 52-week high 39.36 rejected 11-30 (close 37.61)",
+  "technical: reward_risk = 1.7, but first resistance 39.36 offers only about 0.9R",
+  "technical: beta 1.3, ATR 4.3% of price, notes say to size conservatively",
+  "technical: score = 1 (weak edge)",
+  "fundamentals: red_flags = price 37.53 above analyst mean target 36.75 (4 opinions)",
+  "fundamentals: trailing P/E 61.5 vs forward P/E 8.59, net margin 0.017, operating margin 0.0186",
+  "fundamentals: SEC net income series empty, so the earnings trend cannot be verified",
+  "fundamentals: growth = stable, revenue_yoy 0.1054, not accelerating; valuation = unknown; score = 0",
+  "news: no identified catalyst for the rally from about 31 to 37.5; score = 0",
+  "news: EVP Steve Weinrauch sold 7,510 shares on 2026-12-01 (negative)",
+  "news: short interest about 11% of float",
+  "regime_view: regime = risk-off, confidence 0.6, QQQ below 50- and 200-day",
+  "regime_view: ^TNX 5.056 at 0.87 percentile; summary favours a defensive stance on new swing longs"
+ ],
+ "downside_case": {"level": 33.95, "probability": 0.35},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}
