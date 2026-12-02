@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-02",
+  "session": "preclose",
+  "exchange": "NASDAQ",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "regime": "risk-off",
+  "positions": [
+    {
+      "ticker": "IDXX",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 710.0,
+      "weight": 0.012,
+      "engine_weight": 0.012,
+      "amount_units": 12.0,
+      "entry_zone": [706.0, 714.0],
+      "stop": 671.5,
+      "target": 818.0,
+      "rating": "Overweight",
+      "confidence": 0.41,
+      "action": "buy-confirm",
+      "rationale": "Engine weight kept unchanged; the thesis holds but price drifted to 721.67 above the zone, so this stays a resting limit at 706-714 only (R/R about 2.8 there vs about 1.9 at last), with the stop raised to 671.5 under the 672.72 swing low."
+    },
+    {
+      "ticker": "FLYW",
+      "status": "new",
+      "sector": "Technology",
+      "price": 23.425,
+      "weight": 0.0042,
+      "engine_weight": 0.0042,
+      "amount_units": 4.2,
+      "entry_zone": [23.2, 23.65],
+      "stop": 21.5,
+      "target": 27.4,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "action": "buy-confirm",
+      "rationale": "Engine weight kept after the risk officer's x0.5 cut; starter-size tech long valid only as a limit fill in 23.2-23.65 (R/R 2.06 from mid-zone vs 1.61 at the 23.76 last), never chased at the 24.065 52-week high."
+    }
+  ],
+  "cash_weight": 0.9838,
+  "vetoed": [
+    {"ticker": "PGNY", "reason": "Cancel: downgraded to Hold after price ran to 36.58 above the morning 35.05-35.60 zone; R/R fell to about 1.47 from the new 35.78 mid-zone and about 0.35 at last, with the 37.21 target at the 52-week high."},
+    {"ticker": "GMAB", "reason": "Cancel: downgraded to Hold after price ran to 59.49, about 4% over the morning 55.8-57.2 zone on thin volume (RSI 72); R/R at last is about 1.0, below the 1.5 minimum."}
+  ]
+}

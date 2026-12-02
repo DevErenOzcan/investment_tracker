@@ -1,0 +1,15 @@
+{"ticker": "PGNY", "rating": "Hold", "confidence": 0.45,
+ "entry": 35.78, "entry_zone": [35.55, 36.0], "stop": 34.8, "target": 37.21, "horizon_days": 10,
+ "expected_return": {"low": -0.027, "high": 0.04},
+ "sector": "Healthcare", "earnings_date": "2027-02-25",
+ "thesis": "The fundamental thesis is intact: PGNY still holds the 11-05 earnings gap (30.10 to 34.37), the trend is up (close 36.58 above SMA20 35.78, SMA50 30.68, SMA200 25.67, rs_63 +0.45), the bounce recovered the 12-01 flush to 35.02, and no new filings or events have appeared. What changed is the trade economics. Price ran 0.98 above the morning zone (35.05-35.60), and the technical card moved the zone up to 35.55-36.00 and the stop up to 34.80 (from 34.60) while keeping the 37.21 target. R/R is now about 1.47 from the 35.78 mid-zone, down from about 2.6 this morning, and about 0.35 at the 36.58 last price, so I downgrade one notch from Overweight (0.47) to Hold (per lessons item 4) in a risk-off tape. The bull/bear debate was skipped for this pre-close review, and the morning debate was a draw with no dealbreaker. News and SEC feeds were available.",
+ "invalidation": "Daily close below 34.80, or a close below the SMA20 (about 35.78) on rising volume. A close above 37.21 on at least 1.2x average volume turns this into a breakout (measured move about 39.48) and needs a fresh assessment, not an upgrade of this card.",
+ "key_risks": [
+  "Chasing risk: at 36.58 the stop at 34.80 is 1.78 away against 0.63 of room to 37.21, so R/R is about 0.35",
+  "Target 37.21 is both the 20-day and 52-week high and sits near the 37.75 analyst mean target, so headroom is limited and a rejection there is plausible",
+  "Risk-off regime (QQQ below its 50- and 200-day averages, ^TNX 5.056 at the 0.87 percentile) can drag all longs",
+  "Neither the 12-01 drop (-3.2% on about 1.8x volume) nor today's +3.0% rebound has an identified catalyst, so both look like flow-driven moves; today's volume is from a partial session",
+  "Short interest of 9.0% of float can make moves sharp in either direction",
+  "Healthcare concentration in the book (lessons item 8)"
+ ],
+ "debate_winner": "skipped"}

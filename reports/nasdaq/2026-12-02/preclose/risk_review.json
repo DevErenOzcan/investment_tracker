@@ -1,0 +1,12 @@
+{
+  "vetoes": [],
+  "reductions": [
+    {
+      "ticker": "FLYW",
+      "factor": 0.5,
+      "reason": "A Technology-labelled fintech long goes against a tech-led risk-off tape (XLK ret_21 -7.8%, ^TNX at the 0.87 percentile), and lessons item 9 asks for a stronger case than this one: no new evidence, price extended 6.8% above SMA20 at the 24.065 52-week high, above the 23.39 mean analyst target, an unexplained 11/25 jump, 9.9% short interest, and a 27.4 target that needs about +17% in 10 days."
+    }
+  ],
+  "portfolio_notes": "The book is flat, and the proposal adds only about 2% gross across two names with no apparent shared theme (a veterinary diagnostics name in Healthcare and a payments/fintech name), so there is no hidden concentration. The healthcare cap in lessons item 8 is not under pressure because GMAB and PGNY were rejected and IDXX is the only healthcare name, but the cap should be re-checked if either is re-rated. IDXX passes without change: it fits the defensive rotation, has no binary event or filing signal, and earnings (2027-02-01) fall outside the window. Its FOMC (Dec 8-9) exposure with beta about 1.5 and a trailing P/E of about 49 is a macro risk, not a company-specific one, and the 1.2% weight is already small. Both entries are resting limit orders below the last price (IDXX 706-714 vs 721.67, FLYW 23.2-23.65 vs 23.76) and must not be chased or turned into breakout buys without a new entry and stop; analyst rating changes for IDXX could not be verified because those news items were title-only.",
+  "held_alerts": []
+}

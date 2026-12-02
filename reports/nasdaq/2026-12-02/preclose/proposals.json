@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-02",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.006833364777859339,
+  "positions": [
+    {
+      "ticker": "IDXX",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 710.0,
+      "stop": 671.5,
+      "target": 818.0,
+      "rr": 2.81,
+      "rating": "Overweight",
+      "confidence": 0.41,
+      "kelly": 0.1997,
+      "stop_pct": 0.0542,
+      "binding": "kelly",
+      "engine_weight": 0.012,
+      "priority": 0.11980555555555551,
+      "flags": [],
+      "amount_units": 12.0
+    },
+    {
+      "ticker": "FLYW",
+      "status": "new",
+      "sector": "Technology",
+      "price": 23.425,
+      "stop": 21.5,
+      "target": 27.4,
+      "rr": 2.06,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "kelly": 0.1391,
+      "stop_pct": 0.0822,
+      "binding": "kelly",
+      "engine_weight": 0.0042,
+      "priority": 0.08347169811320734,
+      "flags": [
+        "risk-officer reduction x0.5: A Technology-labelled fintech long goes against a tech-led risk-off tape (XLK ret_21 -7.8%, ^TNX at the 0.87 percentile), and lessons item 9 asks for a stronger case than this one: no new evidence, price extended 6.8% above SMA20 at the 24.065 52-week high, above the 23.39 mean analyst target, an unexplained 11/25 jump, 9.9% short interest, and a 27.4 target that needs about +17% in 10 days."
+      ],
+      "amount_units": 4.2
+    }
+  ],
+  "cash_weight": 0.9838,
+  "rejected": [
+    {
+      "ticker": "GMAB",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "PGNY",
+      "reason": "rating Hold: no new buy"
+    }
+  ]
+}
