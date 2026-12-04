@@ -1,0 +1,19 @@
+{"ticker": "PGNY",
+ "thesis": "PGNY is a +38% 63-day run sitting at its 52-week high (37.21), about 2.6% below the mean analyst target, so upside to consensus is thin while the stock has been rejected repeatedly near 37.2 for three weeks. The regime is risk-off with QQQ below its 50- and 200-day averages and the 10-year yield at a 0.865 percentile, which is a headwind for a re-rated growth name. The only fresh catalyst is a Zacks Rank #1 momentum mention, which is a crowded-factor signal and not a company event. Gross margin is thin, Q3 revenue fell sequentially, and the 14% earnings gap has no confirmed cause in the news packet. A 2.4 reward/risk drops to about 1.9 if filled at the top of the entry zone, and a failed breakout would put price back under the 20-day SMA.",
+ "evidence": [
+  "technical: trend = up, 63-day return +38%, RSI14 66, close 36.78 vs 52w high 37.21",
+  "technical: reward_risk = 2.4 from midpoint, about 1.9 at top of zone; notes cite repeated rejections near 37.2",
+  "technical: invalidation = daily close below 34.85, or close under 20-day SMA (~36.1) failing to recover in 2-3 sessions",
+  "fundamentals: red_flags = price within 1.2% of 52w high, analyst mean target 37.75 about 2.6% above close",
+  "fundamentals: red_flags = gross margin 0.24875, earnings sensitive to utilization/cost surprises",
+  "fundamentals: Q3 revenue 341.3M dipped sequentially from 350.5M in Q2",
+  "fundamentals: trailing P/E 33.7, valuation = fair (no peer comparison available)",
+  "news: catalysts = Zacks Rank #1 momentum inclusion, not a company event, likely to fade",
+  "news: notes = thin coverage (Google RSS 429), cause of 11/05 gap is an inference",
+  "news: event_risks = short interest 9% of float adds reversal volatility",
+  "regime_view: regime = risk-off, confidence 0.6, QQQ below 50- and 200-day averages",
+  "regime_view: ^TNX 5.072, 1-year percentile 0.865, headwind for growth"
+ ],
+ "downside_case": {"level": 34.85, "probability": 0.35},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

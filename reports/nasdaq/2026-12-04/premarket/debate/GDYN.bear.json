@@ -1,0 +1,19 @@
+{"ticker": "GDYN",
+ "thesis": "GDYN has roughly doubled off its base after a one-day earnings gap, and it is now extended (RSI 69.4, 7.6% above the 20-day mean) and priced above the analyst mean target, with a 163x trailing P/E on thin margins. The 12/3 tag of the 52-week high on 2.4x volume followed by a close off the high is a mild rejection and looks like a potential blow-off. A holder (BGV) is actively selling and has proposed more, which caps rallies. The regime is risk-off with QQQ below its 50- and 200-day averages, tech lagging and the 10-year yield at a high percentile, which hurts a small-cap growth/IT-services name. Most of the upside from the earnings re-rating is already paid, and the next catalyst is outside the swing window, so there is nothing to carry the stock higher while gap-fill risk is large.",
+ "evidence": [
+  "technical card: trend/setup = up / pullback, RSI14 = 69.4, close 14.72 is 7.6% above SMA20 (13.68)",
+  "technical card: 12/3 high 15.26 on 3.39M shares (about 2.4x average) but close 14.72 = mild rejection",
+  "technical card: SMA50 = 10.77 and SMA200 = 7.64, far below price, so mean-reversion room is large",
+  "technical card: stop 13.85 sits only about 1 ATR below entry and above the 14.01 and 14.06 recent lows; a normal daily range can trigger it",
+  "fundamentals card: valuation = rich, forward P/E 24.14, EV/EBITDA 23.72, trailing P/E 163.56",
+  "fundamentals card: red flag, price 14.72 above analyst mean target 13.33",
+  "fundamentals card: net income volatile (-1.473M, 2.852M, 6.164M), operating margin 0.03755",
+  "fundamentals card: stock up 0.7951 over 63 days after gap from about 8.75 to 13.36",
+  "news card: BGV Opportunity Fund sold 129,771 shares on Nov 10 and proposes another sale (holder overhang)",
+  "news card: Simply Wall St says the stock looks fully priced (about +65% YTD); the gap cause is not sourced in the packet",
+  "news card: Dec 18 option expiry may pin or add volatility around 15",
+  "regime_view: regime = risk-off, QQQ below 50- and 200-day averages, XLK ret_63 -10.05%, ^TNX 5.072 at 1-year percentile 0.865"
+ ],
+ "downside_case": {"level": 12.46, "probability": 0.3},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

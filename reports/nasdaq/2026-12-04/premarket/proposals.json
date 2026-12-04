@@ -1,0 +1,140 @@
+{
+  "as_of": "2026-12-04",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.016132657445148055,
+  "positions": [
+    {
+      "ticker": "GDYN",
+      "status": "new",
+      "sector": "Technology",
+      "price": 14.5,
+      "stop": 13.85,
+      "target": 16.9,
+      "rr": 3.69,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "kelly": 0.2375,
+      "stop_pct": 0.0448,
+      "binding": "kelly",
+      "engine_weight": 0.0085,
+      "priority": 0.1424999999999999,
+      "flags": [
+        "risk-officer reduction x0.6: IT-services/tech long in a risk-off tape where XLK (ret_63 -10.05%) and SMH lag (lesson 9 asks for a stronger case), confidence is only 0.40, price is above the 13.33 mean analyst target with BGV holder selling under a fresh Form 144, yet a 3.69 midpoint R/R makes it the largest proposed weight (0.0142)."
+      ],
+      "amount_units": 8.5
+    },
+    {
+      "ticker": "PGNY",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 36.35,
+      "stop": 34.85,
+      "target": 40.0,
+      "rr": 2.43,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.224,
+      "stop_pct": 0.0413,
+      "binding": "kelly",
+      "engine_weight": 0.0134,
+      "priority": 0.13438356164383555,
+      "flags": [],
+      "amount_units": 13.4
+    },
+    {
+      "ticker": "CRCT",
+      "status": "new",
+      "sector": "Technology",
+      "price": 9.03,
+      "stop": 8.04,
+      "target": 11.31,
+      "rr": 2.3,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "kelly": 0.1682,
+      "stop_pct": 0.1096,
+      "binding": "kelly",
+      "engine_weight": 0.0076,
+      "priority": 0.10089473684210527,
+      "flags": [
+        "risk-officer reduction x0.75: Heavy ongoing insider supply (420,000-share 10b5-1 Form 144 after repeated November sales) on a thinly traded name trading about 2x the 4.73 mean analyst target leaves gap-reversion and downgrade risk that the wide 11% stop does not fully price."
+      ],
+      "amount_units": 7.6
+    },
+    {
+      "ticker": "OSW",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 32.15,
+      "stop": 29.95,
+      "target": 36.18,
+      "rr": 1.83,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.1498,
+      "stop_pct": 0.0684,
+      "binding": "kelly",
+      "engine_weight": 0.009,
+      "priority": 0.08985111662531027,
+      "flags": [],
+      "amount_units": 9.0
+    },
+    {
+      "ticker": "XNCR",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 40.15,
+      "stop": 36.2,
+      "target": 48.4,
+      "rr": 2.09,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "kelly": 0.1127,
+      "stop_pct": 0.0984,
+      "binding": "kelly",
+      "engine_weight": 0.0034,
+      "priority": 0.06763636363636384,
+      "flags": [
+        "risk-officer reduction x0.5: Biotech with lumpy collaboration revenue, an unexplained 10-26 gap, 22% short interest and a stated medium risk of a follow-on equity raise after a ~4x run carries unscheduled binary/dilution risk that no filing check can rule out."
+      ],
+      "amount_units": 3.4
+    },
+    {
+      "ticker": "AZTA",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 48.3,
+      "stop": 43.9,
+      "target": 55.5,
+      "rr": 1.64,
+      "rating": "Overweight",
+      "confidence": 0.44,
+      "kelly": 0.0978,
+      "stop_pct": 0.0911,
+      "binding": "kelly",
+      "engine_weight": 0.0029,
+      "priority": 0.05866666666666681,
+      "flags": [
+        "risk-officer reduction x0.5: News feed failed, so the +20% and +11% gaps are unexplained and the 2026-11-24 8-K Item 5.02 (officer/director change) is unread, on a beta-1.35, 19.6%-short-interest name in a risk-off tape with only 1.64 R/R at the best fill."
+      ],
+      "amount_units": 2.9
+    }
+  ],
+  "cash_weight": 0.9552,
+  "rejected": [
+    {
+      "ticker": "CDNA",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "ULCC",
+      "reason": "rating Hold: no new buy"
+    }
+  ]
+}

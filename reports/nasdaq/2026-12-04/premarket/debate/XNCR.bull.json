@@ -1,0 +1,23 @@
+{"ticker": "XNCR",
+ "thesis": "XNCR is in a strong, confirmed uptrend (close above SMA20, SMA50 and SMA200, +54% over 63 days after a high-volume gap) and is offering a defined pullback entry at 39.4-40.9 after a one-day reversal on below-average volume. Fundamentals are improving: Q3 revenue rose sharply year on year, net income turned positive, and cash comfortably covers the burn, so there is multi-year runway. Analyst consensus is strongly positive (mean rating 1.5). There is no earnings event inside the swing window, and 22% short interest adds squeeze potential if 43.29 breaks. The setup is only moderate: it is extended, the regime is risk-off, valuation is rich, and the target depends on a breakout, so this is a pullback-only entry, not a chase.",
+ "evidence": [
+  "technical: setup = pullback",
+  "technical: trend = up",
+  "technical: entry_zone = [39.4, 40.9]",
+  "technical: stop = 36.2",
+  "technical: target = 48.4",
+  "technical: reward_risk = 2.1",
+  "technical: notes = close 40.94 above SMA20 37.5, SMA50 30.7, SMA200 19.8; up 54% over 63 days after the 10-26 gap on 8.9M shares",
+  "technical: notes = yesterday's reversal candle came on below-average volume (ratio 0.94); 11-30 close 39.98 and 12-01 low 39.75 mark nearby support",
+  "technical: notes = next earnings 2027-02-24, outside the holding window",
+  "fundamentals: growth = accelerating",
+  "fundamentals: notes = revenue 116,520,000 vs 20,999,000 a year earlier; net income turned positive at 39,436,000",
+  "fundamentals: notes = cash 405,079,000 vs free cash flow -96,220,752 gives multi-year runway",
+  "fundamentals: notes = analyst mean rating 1.5 across 12 opinions",
+  "fundamentals: red_flags = short interest 22.15% of float, squeeze potential",
+  "news: event_risks = no SEC filings in the last 10 days, so no S-3/424B5 offering filing is visible",
+  "news: binary_event = false",
+  "regime_view: leading_sectors = XLC, XLY, XLP, so the regime is risk-off with confidence 0.6 (a headwind I acknowledge, not a support)"
+ ],
+ "upside_case": {"target": 48.4, "probability": 0.3},
+ "rebuttal_to_bear": null}

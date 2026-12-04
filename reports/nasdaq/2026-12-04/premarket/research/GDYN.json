@@ -1,0 +1,15 @@
+{"ticker": "GDYN", "rating": "Overweight", "confidence": 0.40,
+ "entry": 14.50, "entry_zone": [14.30, 14.70], "stop": 13.85, "target": 16.90, "horizon_days": 10,
+ "expected_return": {"low": -0.045, "high": 0.166},
+ "sector": "Technology", "earnings_date": "2027-03-04",
+ "thesis": "GDYN has held its late-October earnings gap (about 8.75 to 13.36), built a 12.46-14.1 base and is making higher lows above SMA20 13.68, with revenue rising (104.1M, 108.2M, 114.3M), net cash (304.3M vs 15.6M debt) and no earnings or offering event inside the swing window. The pullback entry 14.30-14.70 against a 13.85 stop gives reward/risk of about 3.7 from the 14.50 midpoint (about 2.5 from the 14.72 close), so the payoff is positive even at a below-50% hit rate. The bear case is valid but not a dealbreaker: the stock is extended (RSI 69.4, above the 13.33 mean analyst target), the tape is risk-off with tech lagging, and BGV is selling, so this is a modest tactical Overweight rather than a Buy.",
+ "invalidation": "Daily close below 13.85 (under the 14.01 Dec 1 and 14.06 Nov 30 lows), or a close back under the 20-day SMA near 13.68 after a failed push through 15.26.",
+ "key_risks": [
+  "Risk-off regime: QQQ below its 50- and 200-day averages, XLK ret_63 -10.05%, ^TNX 5.072 at the 0.865 percentile; lesson 9 asks for a stronger case on tech longs in this tape",
+  "Extended after the move: RSI14 69.4, close 7.6% above SMA20, up 0.7951 over 63 days, and the 12/3 tag of 15.26 on about 2.4x volume closed off the high at 14.72",
+  "Holder overhang: BGV Opportunity Fund sold 129,771 shares on Nov 10 and filed a further Form 144 sale proposal on 2026-11-30",
+  "Rich valuation on thin margins: trailing P/E 163.56, forward P/E 24.14, operating margin 0.03755, price above the 13.33 mean analyst target",
+  "Tight stop: 13.85 is only about 1 ATR (0.6554) below the 14.50 midpoint, so a normal daily range can trigger it; first resistance at 15.26 caps the near-term move (take partial profits there)",
+  "Gap-fill risk toward the 12.46 base low if the re-rating unwinds; Dec 18 option expiry may pin the price near 15"
+ ],
+ "debate_winner": "draw"}

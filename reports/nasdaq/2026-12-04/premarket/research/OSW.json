@@ -1,0 +1,8 @@
+{"ticker": "OSW", "rating": "Overweight", "confidence": 0.45,
+ "entry": 32.15, "entry_zone": [31.8, 32.5], "stop": 29.95, "target": 36.18, "horizon_days": 15,
+ "expected_return": {"low": -0.068, "high": 0.125},
+ "sector": "Consumer Cyclical", "earnings_date": "2027-02-17",
+ "thesis": "OSW re-rated on a heavy-volume gap after the Q3 report and raised guidance, and has held it in a 30.1-33.14 base of higher lows, above its SMA20 (31.41), SMA50 (27.44) and SMA200 (25.02). It is a profitable, cash-generative name with low dilution risk, no earnings until 2027-02-17, and it sits in the consumer group that leads a risk-off tape. Decelerating growth, a rich multiple, a mean analyst target of 33.0 and unconfirmed volume (about 1.1x) cap conviction, so this is a tactical trend-continuation position, filled only on a pullback into 31.8-32.5.",
+ "invalidation": "Daily close below 30.10 (20-day swing low), or a failed breakout that closes back under 31.4 (SMA20) after a push through 33.14 on weak volume.",
+ "key_risks": ["Resistance at the 33.14 52-week high is about 1 point above entry, and the breakout lacks volume confirmation (ratio about 1.1)", "Revenue growth slowing for three quarters (12.7% -> 8.5% -> 7.0% YoY) against trailing P/E 38.8 and EV/EBITDA 26.0", "Mean analyst target 33.0 is roughly at price after a +46.5% 63-day run", "Risk-off regime (QQQ below 50- and 200-day averages) with ^TNX at 5.072 (percentile 0.865), a headwind for stretched multiples", "R/R at the 32.56 last close is only about 1.39 (below 1.5), so the trade does not work if chased above the 32.5 zone top"],
+ "debate_winner": "draw"}

@@ -1,0 +1,31 @@
+{
+  "finalists": [
+    {"ticker": "OSW", "why": "Leisure name in a regime-leading consumer area, trend 4, ext_20 3.7%, RSI 66.1, 1.8% below the 52-week high, with raised guidance in the headlines.", "watch": "Consumer-cyclical beta if the risk-off tape worsens; ret_21 is only 8.6%, so momentum is less strong than the other finalists."},
+    {"ticker": "PGNY", "why": "Tightest setup on the list: ext_20 1.8%, RSI 65.9, 1.2% below the 52-week high, trend 4, forward PE 15.3.", "watch": "Volume ratio is only about 1.0, so a breakout lacks confirmation; the sector is not regime-leading."},
+    {"ticker": "CRCT", "why": "Consumer-facing hardware with trend 4, ext_20 4.7%, RSI 68.7, 5.2% below the 52-week high and no earnings until March.", "watch": "ret_21 is +54%, which is a steep run-up with recent insider selling in the headlines; liquidity is modest at about 12M dollar volume."},
+    {"ticker": "ULCC", "why": "Airline in a cyclical/consumer area with ext_20 7.4%, RSI 62.1 and 1.7% below the 52-week high, so it is not stretched.", "watch": "ATR is 6.2% and short interest is reported at 38.7%, so moves can be sharp in both directions; airlines are sensitive to the 10-year yield."},
+    {"ticker": "AZTA", "why": "Life-science tools name with ext_20 7.5%, RSI 60.9 (lowest of the group) and a fresh 52-week high, giving room before it gets stretched.", "watch": "Volume ratio is 0.70, so the new high lacks volume confirmation; ATR is 5.5%."},
+    {"ticker": "GDYN", "why": "IT services name with trend 4, ext_20 7.6%, RSI 69.4, 3.5% below the 52-week high and a volume ratio of 1.28.", "watch": "Technology is a lagging sector in the risk-off regime, and ret_63 is +80%, so it is prone to pullbacks."},
+    {"ticker": "XNCR", "why": "Biotech with trend 4, ext_20 9.2%, RSI 66.7 and 5.4% below the 52-week high, so it has room to rise; there is no event risk in the headlines.", "watch": "Pipeline and data-readout risk is typical of biotech; ATR is 5.1% and the headlines are mostly options and forecast pages."},
+    {"ticker": "CDNA", "why": "Diagnostics name with ext_20 8.6%, RSI 61.5, raised 2026 guidance and revenue growth of 39%; it is the only one of the eight in a pullback phase, 6.8% below the high.", "watch": "ret_21 is -4.3%, so the short-term trend is not yet confirmed; officer share sales are noted in the headlines."}
+  ],
+  "dropped": [
+    {"ticker": "LIND", "why": "Pinned near a $41 cash buyout offer (closing price 40.41), so upside is capped and deal risk is binary; ext_20 is 16.7%."},
+    {"ticker": "REPL", "why": "ext_20 16.7% and RSI 74.1, too extended for a clean entry."},
+    {"ticker": "VRDN", "why": "ext_20 17.0% and RSI 76.2, over-extended, with a pending regulatory filing as a binary event."},
+    {"ticker": "XERS", "why": "RSI 80.6 is above the 78 limit after a 79% 21-day run."},
+    {"ticker": "UPBD", "why": "RSI 75.3 and ext_20 12.9% are near the limits, revenue is shrinking, and 3 stronger setups were available."},
+    {"ticker": "VCEL", "why": "Valid setup but cut for diversification (biotech already represented); first alternate, with RSI 73.4 and a director sale."},
+    {"ticker": "KOD", "why": "Volume ratio of 0.32 on a +233% 63-day run, ext_20 12.9%; a thin, parabolic biotech."},
+    {"ticker": "SGRY", "why": "Headlines point to a shareholder-rights investigation and fair-deal review, which suggests takeover event risk."},
+    {"ticker": "NTSK", "why": "ext_20 is 49.2% and RSI 80.5 after an earnings-driven surge; far too extended."},
+    {"ticker": "GMAB", "why": "Valid setup but cut for diversification (healthcare is already heavy); RSI 72.8 and a recent small capital raise."},
+    {"ticker": "CHA", "why": "ext_20 14.9% is at the limit after a +20.7% 5-day jump, and it is a foreign ADR; the entry is chasing."},
+    {"ticker": "RPD", "why": "ext_20 16.8% and the tech sector is lagging in this regime."},
+    {"ticker": "MRNA", "why": "Binary event risk from the kidney-cancer data ahead, an analyst warning of 31% downside, and it is 12.4% below its high."},
+    {"ticker": "KYMR", "why": "ext_20 23.0% and RSI 76.5, over-extended."},
+    {"ticker": "ROIV", "why": "RSI 77.2 and ext_20 14.6% are both at the limits, and there was a large insider sale."},
+    {"ticker": "AMPL", "why": "Tech is a lagging sector, headlines call the stock stretched, and an insider is planning a sale; it was the weakest of the tech names."},
+    {"ticker": "IRWD", "why": "RSI 84.2 and ext_20 21.7%, over-extended."}
+  ]
+}

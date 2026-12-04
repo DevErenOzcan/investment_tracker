@@ -1,0 +1,22 @@
+{"ticker": "OSW",
+ "thesis": "OSW is in a clean uptrend, above its SMA20, SMA50 and SMA200 and just under its 52-week high. It re-rated on a heavy-volume gap after the Q3 report and raised guidance, and it has held that gain through a base of higher lows. The company is profitable and cash generative with low dilution risk and no earnings event until 2027-02-17, so a pullback entry near SMA20 has a defined stop and a measured-move target. The setup is only moderate. Growth is decelerating, the multiple is rich, the analyst target is barely above price, and the regime is risk-off, so this is a tactical trend-continuation trade and not a high-conviction long.",
+ "evidence": [
+  "technical: setup = trend-continuation",
+  "technical: trend = up",
+  "technical: entry_zone = [31.8, 32.5]",
+  "technical: stop = 29.95",
+  "technical: target = 36.18",
+  "technical: reward_risk = 1.83",
+  "technical: score = 1.0",
+  "technical: notes = close 32.56 above SMA20 (31.41), SMA50 (27.44) and SMA200 (25.02), 1.75% below the 52-week high of 33.14, RSI 66 'firm but not overbought', base of higher lows between 30.1 and 33.14",
+  "fundamentals: quality = medium",
+  "fundamentals: dilution_risk = low",
+  "fundamentals: notes = profitable (profit margin 8.3%, ROE 15.1%), free cash flow 69.6M, net income +16.0% YoY, short interest 6.27% of float, below the 15% squeeze threshold",
+  "fundamentals: earnings_date = 2027-02-17",
+  "news: binary_event = false",
+  "news: event_risks = no S-3/424B5 or other SEC filings in the last 10 days, so no offering signal; next earnings outside the 20-business-day window",
+  "news: catalysts = Q3 10-Q filed 2026-10-29 with raised guidance, and a DCF piece suggesting a ~15% discount to fair value at US$31.35 (valuation commentary only)",
+  "regime_view: leading_sectors = XLC, XLY, XLP (consumer leadership is the only part of the tape that is strong)"
+ ],
+ "upside_case": {"target": 36.18, "probability": 0.35},
+ "rebuttal_to_bear": null}

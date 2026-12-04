@@ -1,0 +1,20 @@
+{"ticker": "XNCR",
+ "thesis": "XNCR is a ~4x run in a cash-burning biotech, entered in a risk-off tape where QQQ is below its 50- and 200-day averages and the 10-year yield is rising. Yesterday's bearish reversal at the 52-week high leaves price extended (RSI 66.7, 9% above SMA20), and the 43.29 high is only about 0.8R away. Analyst mean target (43.8) is barely above price, so upside is capped. The recent earnings jump looks lumpy and milestone-driven, the 10-26 gap is unexplained, and 22% short interest means reversals can be violent. Dilution risk after this run-up is a real tail, and no catalyst falls inside the window.",
+ "evidence": [
+  "technical: setup = pullback, close 40.94 vs entry_zone [39.4, 40.9]; price is at the top of the zone, not at a discount",
+  "technical: RSI 66.7 and price 9% above SMA20 37.5 (extended); up 54% over 63 days",
+  "technical: 12-03 bearish reversal candle, open 43.01, high 43.29 (52w high), close 40.94, -4.5%",
+  "technical: the 48.4 target is a half measured move that depends on a breakout above 43.29, only ~0.8R away",
+  "technical: stop 36.2, reward_risk = 2.1 (relies on the breakout target)",
+  "technical: short interest 22% of float, volatility in both directions",
+  "news: catalysts = [] and no scheduled event in the window; next earnings 2027-02-24",
+  "news: event_risks, after a ~4x run from the 52w low a follow-on raise is a general risk for a cash-burning biotech",
+  "news: 10-26 gap (25.18 to 29.18, 8.9M shares) unexplained in the packet",
+  "news: Q3 revenue 116.5M looks collaboration or milestone driven, so it may not repeat",
+  "news: analyst target 43.8 vs price 40.94, limited upside",
+  "regime_view: regime = risk-off, confidence 0.6; QQQ below 50d and 200d, ret_63 -6.24%",
+  "regime_view: ^TNX 5.072, 1-year percentile 0.865, a headwind for growth"
+ ],
+ "downside_case": {"level": 33.12, "probability": 0.3},
+ "rebuttal_to_bull": null,
+ "dealbreaker": false}

@@ -1,0 +1,16 @@
+{"ticker": "ULCC", "rating": "Hold", "confidence": 0.38,
+ "entry": 8.28, "entry_zone": [8.15, 8.40], "stop": 7.4, "target": 9.8, "horizon_days": 10,
+ "expected_return": {"low": -0.106, "high": 0.184},
+ "sector": "Industrials",
+ "earnings_date": "2027-02-11",
+ "thesis": "ULCC has a clean uptrend (close 8.58 above SMA20 7.99, SMA50 6.67, SMA200 5.71) and accelerating revenue (+52.9% YoY), but the stock is extended 7.4% above SMA20, sits just under a 52-week high of 8.73 that has been rejected repeatedly, and trades above the 7.5 mean analyst target with no fresh catalyst. At the last close of 8.58 the reward/risk to the 9.80 target over the 7.40 stop is only about 1.03 (about 1.09 at the 8.55 pre-market print), well under 1.5. The setup is only valid on a pullback to 8.15-8.40 (about 1.74 R/R from mid 8.28). Add to that a risk-off regime, beta about 2.6, heavy leverage and high dilution risk, and this is a watchlist Hold, not a new position today.",
+ "invalidation": "A daily close below 7.44 (10-day swing low, under SMA20 7.99) voids the higher-low structure and removes the name from the watchlist.",
+ "key_risks": [
+  "Equity or debt raise into strength: total debt about 5.05B vs cash 976M, net losses 7 straight quarters, dilution_risk high",
+  "Beta about 2.6 and ATR about 6% of price in a risk-off regime with QQQ below its 50- and 200-day averages",
+  "Overhead supply at the 52-week high 8.73 (tested 8.53, 8.73, 8.67 since Nov 9); price above mean analyst target 7.5",
+  "Short interest 38.7% of float makes gaps violent in both directions",
+  "10-year yield 5.072 (1-year percentile 0.865) is a headwind for levered names; fuel and holiday-travel headlines",
+  "Last-price R/R about 1.03 is below the 1.5 floor; the setup needs a pullback fill to work"
+ ],
+ "debate_winner": "bear"}

@@ -1,0 +1,16 @@
+{"ticker": "XNCR", "rating": "Overweight", "confidence": 0.40,
+ "entry": 40.15, "entry_zone": [39.4, 40.9], "stop": 36.2, "target": 48.4, "horizon_days": 15,
+ "expected_return": {"low": -0.098, "high": 0.205},
+ "sector": "Healthcare", "earnings_date": "2027-02-24",
+ "thesis": "XNCR is in a confirmed uptrend (close 40.94 above SMA20 37.5, SMA50 30.7 and SMA200 19.8) and offers a pullback entry at 39.4-40.9 after a reversal from the 43.29 high on below-average volume (ratio 0.94). Q3 revenue of 116.5M and positive net income, with cash of 405M against debt of 160M, support the move, and no earnings event falls inside the window. Reward/risk is 2.1 from the 40.15 midpoint and about 1.57 at the 40.94 last close, but the 48.4 target needs a breakout above 43.29 in a risk-off tape, so this is Overweight on a pullback only, not a Buy or a chase.",
+ "invalidation": "Daily close below 36.2, or a close below 39.75 on rising volume that does not reclaim 40.9 within 3 sessions.",
+ "key_risks": [
+  "Target 48.4 needs a breakout above the 43.29 52-week high, which is only about 0.8R from entry; analyst mean target 43.83 sits near that level",
+  "Risk-off regime (confidence 0.6): QQQ below its 50-day and 200-day averages, ^TNX 5.072 rising",
+  "Extended: RSI 66.7, price 9% above SMA20, up 54% over 63 days, with a bearish reversal candle on 12-03",
+  "Lumpy collaboration-type revenue (4.5M in Q1 vs 116.5M in Q3), so the profitable quarter may not repeat",
+  "Follow-on equity raise possible after a ~4x run from the 52-week low (dilution risk medium)",
+  "22% short interest: sharp moves both ways; 10-26 gap cause unexplained in the packet",
+  "Healthcare concentration: keep within the combined healthcare cap (lessons item 8)"
+ ],
+ "debate_winner": "draw"}

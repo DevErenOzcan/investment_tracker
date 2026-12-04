@@ -1,0 +1,8 @@
+{"ticker": "PGNY", "rating": "Overweight", "confidence": 0.45,
+ "entry": 36.35, "entry_zone": [35.9, 36.8], "stop": 34.85, "target": 40.0, "horizon_days": 15,
+ "expected_return": {"low": -0.041, "high": 0.100},
+ "sector": "Healthcare", "earnings_date": "2027-02-25",
+ "thesis": "Clean trend-continuation: close 36.78 above rising SMA20 36.12, SMA50 30.90 and SMA200 25.75, with a 3-week light-volume base under the 52-week high of 37.21 that has held the 11/05 post-earnings gap. Fundamentals support the move (accelerating revenue growth to +8.9% y/y, net income +89% y/y, low dilution risk), and there is no earnings event until 2027-02-25. R/R is 2.43 from the zone midpoint 36.35 and 1.64 at the top of the zone. The 37.10 pre-market print is above the zone and gives only 1.29, so this is a limit-in-zone entry only and must not be chased. News coverage was incomplete (Google RSS 429).",
+ "invalidation": "Daily close below 34.85, or a close under the 20-day SMA (~36.1) that fails to recover within 2-3 sessions on rising volume.",
+ "key_risks": ["Risk-off regime: QQQ below its 50- and 200-day averages and ^TNX at 5.072 (0.865 percentile)", "Repeated rejections near 37.21; the analyst mean target of 37.75 leaves little upside to consensus", "Thin gross margin (0.249) and a sequential Q3 revenue dip (341.3M vs 350.5M); the cause of the 11/05 gap is unconfirmed", "Short interest 9% of float adds reversal volatility; Zacks momentum inclusion is a crowded-factor signal", "Adds to correlated healthcare exposure (lessons item 8)"],
+ "debate_winner": "draw"}

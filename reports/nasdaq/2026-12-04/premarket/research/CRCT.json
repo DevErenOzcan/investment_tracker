@@ -1,0 +1,8 @@
+{"ticker": "CRCT", "rating": "Overweight", "confidence": 0.42,
+ "entry": 9.03, "entry_zone": [8.9, 9.15], "stop": 8.04, "target": 11.31, "horizon_days": 15,
+ "expected_return": {"low": -0.110, "high": 0.252},
+ "sector": "Technology", "earnings_date": "2027-03-02",
+ "thesis": "CRCT held its Nov 4 earnings gap (5.97 to 8.88) and is consolidating in an 8.09-9.70 base on declining volume, above rising SMA20/50/200. It is backed by real profitability (net margin 13.4%, FCF 69.3M, cash 272.7M vs debt 9.4M) and a Q3 growth inflection, and no earnings fall inside the horizon. R/R is 2.3 from the 9.03 mid-zone (1.8 at the 9.20 close), but heavy insider supply, extension above the thin 4.73 analyst target and a risk-off tape keep this a modest Overweight, not a Buy.",
+ "invalidation": "Daily close below 8.04, or a failed breakout that closes back below 8.74 after a push above 9.70 on fading volume.",
+ "key_risks": ["Ongoing insider selling incl. a 10b5-1 Form 144 for 420,000 shares on a thinly traded name", "Price about double the 3-analyst mean target of 4.73, so target-reset or downgrade risk and mean reversion of the Nov 4 gap", "Breakout must clear the 9.70 high only about 0.67 above entry; ATR 0.44 (4.7%) makes a stop-out from noise plausible", "Risk-off regime: QQQ below its 50- and 200-day averages, ^TNX 5.072; tech/hardware classification sits in a lagging group", "Forward P/E 32.1 above trailing 20.9 and lumpy revenue (two down quarters before +10.7%); weak hardware demand and tariff cost pressure"],
+ "debate_winner": "draw"}
