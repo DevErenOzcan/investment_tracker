@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-12-04",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.010735431602835493,
+  "positions": [
+    {
+      "ticker": "PGNY",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 36.65,
+      "stop": 34.9,
+      "target": 41.1,
+      "rr": 2.54,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.2337,
+      "stop_pct": 0.0477,
+      "binding": "kelly",
+      "engine_weight": 0.014,
+      "priority": 0.14022471910112366,
+      "flags": [],
+      "amount_units": 14.0
+    },
+    {
+      "ticker": "GDYN",
+      "status": "new",
+      "sector": "Technology",
+      "price": 14.45,
+      "stop": 13.6,
+      "target": 16.65,
+      "rr": 2.59,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "kelly": 0.1682,
+      "stop_pct": 0.0588,
+      "binding": "kelly",
+      "engine_weight": 0.0061,
+      "priority": 0.10090909090909093,
+      "flags": [
+        "risk-officer reduction x0.6: IT-services tech long in a risk-off tape with XLK (ret_63 -10.05%) and SMH lagging (lesson 9 asks for a stronger case), confidence only 0.40, price 14.79 above the 13.33 mean analyst target, an unconfirmed 15.26 breakout and ongoing BGV holder selling under a fresh sale notice; nothing in the pre-close card changes the morning case for a cut."
+      ],
+      "amount_units": 6.1
+    },
+    {
+      "ticker": "XNCR",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 40.1,
+      "stop": 37.5,
+      "target": 46.4,
+      "rr": 2.42,
+      "rating": "Overweight",
+      "confidence": 0.4,
+      "kelly": 0.1524,
+      "stop_pct": 0.0648,
+      "binding": "kelly",
+      "engine_weight": 0.0046,
+      "priority": 0.0914285714285713,
+      "flags": [
+        "risk-officer reduction x0.5: Biotech with lumpy collaboration revenue, an unexplained 10-26 gap, 22% short interest and a standing follow-on offering risk after a ~2.4x run, and the news feed is aggregator titles only, so a clinical readout or raise inside the window cannot be ruled out."
+      ],
+      "amount_units": 4.6
+    },
+    {
+      "ticker": "OSW",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 32.2,
+      "stop": 29.95,
+      "target": 36.3,
+      "rr": 1.82,
+      "rating": "Overweight",
+      "confidence": 0.45,
+      "kelly": 0.1482,
+      "stop_pct": 0.0699,
+      "binding": "kelly",
+      "engine_weight": 0.0089,
+      "priority": 0.08890243902438968,
+      "flags": [],
+      "amount_units": 8.9
+    },
+    {
+      "ticker": "AZTA",
+      "status": "new",
+      "sector": "Healthcare",
+      "price": 48.3,
+      "stop": 43.9,
+      "target": 55.5,
+      "rr": 1.64,
+      "rating": "Overweight",
+      "confidence": 0.43,
+      "kelly": 0.0817,
+      "stop_pct": 0.0911,
+      "binding": "kelly",
+      "engine_weight": 0.0025,
+      "priority": 0.049000000000000134,
+      "flags": [
+        "risk-officer reduction x0.5: The 2026-11-24 8-K Item 5.02 (officer/director change) is still unread and the 10-02 and 11-11 gaps are still unexplained by the titles-only news feed, on a beta-1.35, 19.6%-short-interest name in a risk-off tape with only 1.64 R/R at the 48.3 cap and last price 49.10 above the zone."
+      ],
+      "amount_units": 2.5
+    }
+  ],
+  "cash_weight": 0.9639,
+  "rejected": [
+    {
+      "ticker": "CRCT",
+      "reason": "rating Hold: no new buy"
+    }
+  ]
+}

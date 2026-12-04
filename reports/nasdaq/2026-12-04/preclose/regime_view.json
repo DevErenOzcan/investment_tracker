@@ -1,0 +1,19 @@
+{"regime": "risk-off",
+ "confidence": 0.6,
+ "leading_sectors": ["XLC", "XLY", "XLP"],
+ "lagging_sectors": ["SMH", "XLK", "XLE"],
+ "evidence": [
+  "QQQ below both 50- and 200-day averages (last 672.16, ret_21 -1.91%, ret_63 -6.24%)",
+  "QQQ has bounced short term (ret_5 +6.03%) but remains in a 1-year percentile rank of 0.353",
+  "SPY below 50-day but above 200-day (ret_21 -2.01%); IWM below 200-day (ret_63 -6.02%)",
+  "VIX 19.92 at 1-year percentile 0.749, below the 0.85 stress threshold, and down 29.31% over 21 days",
+  "Semis and tech weak: SMH ret_63 -15.1% and XLK ret_63 -10.05%, both below 50- and 200-day",
+  "Defensives and consumer strong: XLP ret_63 +8.26% (percentile 0.966), XLY ret_21 +2.93% (percentile 0.957), XLC ret_21 +7.09%",
+  "10-year yield ^TNX at 5.072, ret_63 +6.02%, 1-year percentile 0.865"
+ ],
+ "watch": [
+  "Whether QQQ reclaims its 50-day and 200-day averages after the +6.03% 5-day bounce",
+  "Whether VIX stays below the 0.85 percentile threshold (currently 0.749)",
+  "Rising ^TNX (5.072, percentile 0.865) as a headwind for growth and tech"
+ ],
+ "summary": "QQQ is below both its 50- and 200-day averages, which meets the risk-off criterion, although the VIX percentile (0.749) is below the stress level and QQQ has bounced 6.03% over 5 days. Leadership is defensive and consumer (XLP, XLY, XLC) while semis and tech lag, so the regime is risk-off with moderate confidence."}

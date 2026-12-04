@@ -1,0 +1,15 @@
+{"ticker": "GDYN", "rating": "Overweight", "confidence": 0.40,
+ "entry": 14.45, "entry_zone": [14.25, 14.65], "stop": 13.60, "target": 16.65, "horizon_days": 10,
+ "expected_return": {"low": -0.059, "high": 0.152},
+ "sector": "Technology", "earnings_date": "2027-03-04",
+ "thesis": "Unchanged rating vs the morning (Overweight, confidence 0.40): the thesis is intact, with intraday last 14.79 above the 14.72 prior close, the trend stacked up (SMA20 13.74 > SMA50 10.91 > SMA200 7.68), revenue rising (104.1M, 108.2M, 114.3M), net cash (304.3M vs 15.6M debt), no earnings before 2027-03-04 and no new negative news beyond the BGV selling already known this morning. The levels move to the fresh technical card: the pullback zone shifts to 14.25-14.65, the stop widens from 13.85 to 13.60 (under the 11/25 low of 13.70, about 1.3 ATR) and the target drops from 16.90 to 16.65 (half the 12.46-15.26 measured move from 15.26), giving reward/risk of about 2.6 at the 14.45 midpoint but only about 1.56 at the 14.79 last, so this remains a pullback-only tactical long, not a chase. No fresh debate ran this session (pre-close rule), so the morning draw stands: the stock is extended (RSI 69.8, 7.6% above SMA20, above the 13.33 mean analyst target), 15.26 has not broken on confirmed volume, and the tape is risk-off with tech lagging (lesson 9), which keeps it at Overweight rather than Buy.",
+ "invalidation": "Daily close below 13.60 (under the 11/25 swing low and the higher-low sequence), or a close back under the 20-day SMA near 13.74 on rising volume.",
+ "key_risks": [
+  "Risk-off regime: QQQ below its 50- and 200-day averages, XLK ret_63 -10.05%, ^TNX 5.072 at the 0.865 percentile; lesson 9 asks for a stronger case on tech longs",
+  "Extended: RSI 69.8, last 14.79 is 7.6% above SMA20 13.74 and up about 84% in 63 days; R/R at the last price is only about 1.56, so a fill above the 14.65 zone top weakens the payoff",
+  "Unconfirmed breakout: 12/3 rejection from the 15.26 52-week high on 3.4M shares, and today's partial volume of 0.73M gives no volume breakout yet; a failed break of 15.26 with a close under 14.0 weakens the setup",
+  "Holder overhang: BGV Opportunity Fund sold 129,771 shares on Nov 10 and filed a further sale notice reported 2026-11-30",
+  "Rich valuation on thin margins: trailing P/E 163.56, forward P/E 24.14, operating margin 0.03755, price above the 13.33 mean analyst target",
+  "Gap-fill risk toward the 12.46 base low if the re-rating unwinds; Dec 18 option expiry may pin or whipsaw price near 15"
+ ],
+ "debate_winner": "draw"}

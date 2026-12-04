@@ -1,0 +1,16 @@
+{"ticker": "XNCR", "rating": "Overweight", "confidence": 0.40,
+ "entry": 40.1, "entry_zone": [39.6, 40.6], "stop": 37.5, "target": 46.4, "horizon_days": 15,
+ "expected_return": {"low": -0.065, "high": 0.157},
+ "sector": "Healthcare", "earnings_date": "2027-02-24",
+ "thesis": "Unchanged at Overweight with confidence 0.40 versus the morning. The thesis held: price eased to 40.565 (inside the fresh 39.6-40.6 zone) on light volume (ratio 0.89) with no news, still above SMA20 37.82, SMA50 30.99 and SMA200 19.92, and it never tested the morning's 39.75 support. Levels were updated from the fresh technical card: the stop moves up from 36.2 to 37.5 (under the 11/27 higher low of 37.75) and the target comes down from 48.4 to 46.4 (43.29 plus 1.5 ATR). That gives reward/risk of 2.4 from the 40.1 midpoint and about 1.9 at the 40.565 last price, but the target still needs a breakout above 43.29 in a risk-off tape, so this stays a pullback-only Overweight and not a Buy.",
+ "invalidation": "Daily close below 37.5, which would break the higher-low sequence and put price back toward SMA20 37.82, or a breakout close above 43.29 on weak volume that then reverses back below it.",
+ "key_risks": [
+  "The target of 46.4 depends on a breakout above the 43.29 52-week high (rejected on 12/03), which is only about 1.2R from the 40.1 entry; the analyst mean target of 43.83 sits near that level",
+  "The tighter stop (37.5, about 1.3 ATR from entry with ATR 2.06, about 5% of price) raises the chance of a stop-out on normal noise in a high-volatility name",
+  "Risk-off regime (confidence 0.6): QQQ is below its 50-day and 200-day averages and ^TNX is at 5.072, percentile 0.865",
+  "Revenue is lumpy and collaboration-type (4.5M in Q1 versus 116.5M in Q3), and the trailing numbers are still loss-making (free cash flow -96.2M), so the profitable quarter may not repeat",
+  "The stock is up about 2.4x over 126 days and near its high, so an opportunistic equity raise is a standing risk (dilution risk medium, no S-3/424B5 seen in 10 days)",
+  "22% short interest and an unexplained 10/26 gap: moves can be sharp in both directions. News came from aggregator titles only, so a clinical readout inside the window cannot be ruled out",
+  "Healthcare concentration: keep within the combined healthcare cap (lessons item 8)"
+ ],
+ "debate_winner": "draw"}

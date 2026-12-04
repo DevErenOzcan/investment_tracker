@@ -1,0 +1,785 @@
+{
+  "ticker": "GDYN",
+  "exchange": "NASDAQ",
+  "as_of": "2026-12-04T19:53:20.557656+00:00",
+  "data_note": "In the pre-market session the last price is the previous close; in the pre-close session it is ~15 min delayed.",
+  "technical": {
+    "indicators": {
+      "symbol": "GDYN",
+      "date": "2026-12-04",
+      "close": 14.79,
+      "ret_5": 0.0257,
+      "ret_21": 0.0756,
+      "ret_63": 0.835,
+      "ret_126": 1.258,
+      "rs_63": 0.9201,
+      "sma20": 13.7425,
+      "sma50": 10.9116,
+      "sma200": 7.6752,
+      "trend": 4,
+      "atr": 0.6451,
+      "atr_pct": 0.0436,
+      "rsi14": 69.8223,
+      "dist_high": -0.0308,
+      "vol_ratio": 1.3043,
+      "ext_20": 0.0762,
+      "vol_20": 0.4957,
+      "dollar_volume_20": 23085994.6744,
+      "low_20": 12.46,
+      "high_20": 15.26
+    },
+    "levels": {
+      "swing_low_10": 12.510000228881836,
+      "swing_low_20": 12.460000038146973,
+      "swing_high_20": 15.260000228881836,
+      "high_52w": 15.260000228881836,
+      "low_52w": 5.110000133514404
+    },
+    "last_60_days": [
+      {
+        "d": "2026-09-11",
+        "o": 7.91,
+        "h": 8.0,
+        "l": 7.87,
+        "c": 7.98,
+        "v": 591000
+      },
+      {
+        "d": "2026-09-14",
+        "o": 8.09,
+        "h": 8.43,
+        "l": 8.09,
+        "c": 8.23,
+        "v": 1432500
+      },
+      {
+        "d": "2026-09-15",
+        "o": 8.12,
+        "h": 8.33,
+        "l": 8.08,
+        "c": 8.13,
+        "v": 765300
+      },
+      {
+        "d": "2026-09-16",
+        "o": 8.01,
+        "h": 8.18,
+        "l": 7.98,
+        "c": 8.02,
+        "v": 1040800
+      },
+      {
+        "d": "2026-09-17",
+        "o": 8.02,
+        "h": 8.25,
+        "l": 8.0,
+        "c": 8.08,
+        "v": 1113500
+      },
+      {
+        "d": "2026-09-18",
+        "o": 8.07,
+        "h": 8.07,
+        "l": 7.55,
+        "c": 7.59,
+        "v": 1716900
+      },
+      {
+        "d": "2026-09-21",
+        "o": 7.65,
+        "h": 7.9,
+        "l": 7.65,
+        "c": 7.7,
+        "v": 891600
+      },
+      {
+        "d": "2026-09-22",
+        "o": 7.86,
+        "h": 7.9,
+        "l": 7.69,
+        "c": 7.78,
+        "v": 896200
+      },
+      {
+        "d": "2026-09-23",
+        "o": 7.86,
+        "h": 7.89,
+        "l": 7.69,
+        "c": 7.7,
+        "v": 697500
+      },
+      {
+        "d": "2026-09-24",
+        "o": 7.71,
+        "h": 7.76,
+        "l": 7.51,
+        "c": 7.71,
+        "v": 648300
+      },
+      {
+        "d": "2026-09-25",
+        "o": 7.73,
+        "h": 7.77,
+        "l": 7.66,
+        "c": 7.75,
+        "v": 565300
+      },
+      {
+        "d": "2026-09-28",
+        "o": 7.56,
+        "h": 7.74,
+        "l": 7.55,
+        "c": 7.59,
+        "v": 574800
+      },
+      {
+        "d": "2026-09-29",
+        "o": 7.56,
+        "h": 7.68,
+        "l": 7.45,
+        "c": 7.64,
+        "v": 493900
+      },
+      {
+        "d": "2026-09-30",
+        "o": 7.71,
+        "h": 7.91,
+        "l": 7.64,
+        "c": 7.88,
+        "v": 618600
+      },
+      {
+        "d": "2026-10-01",
+        "o": 8.23,
+        "h": 8.72,
+        "l": 8.23,
+        "c": 8.38,
+        "v": 1429000
+      },
+      {
+        "d": "2026-10-02",
+        "o": 8.46,
+        "h": 8.46,
+        "l": 7.98,
+        "c": 8.02,
+        "v": 921400
+      },
+      {
+        "d": "2026-10-05",
+        "o": 8.0,
+        "h": 8.06,
+        "l": 7.77,
+        "c": 7.84,
+        "v": 757200
+      },
+      {
+        "d": "2026-10-06",
+        "o": 7.87,
+        "h": 7.89,
+        "l": 7.69,
+        "c": 7.82,
+        "v": 797600
+      },
+      {
+        "d": "2026-10-07",
+        "o": 7.71,
+        "h": 7.85,
+        "l": 7.65,
+        "c": 7.67,
+        "v": 530600
+      },
+      {
+        "d": "2026-10-08",
+        "o": 7.68,
+        "h": 8.02,
+        "l": 7.59,
+        "c": 8.01,
+        "v": 1028900
+      },
+      {
+        "d": "2026-10-09",
+        "o": 8.07,
+        "h": 8.13,
+        "l": 7.93,
+        "c": 7.95,
+        "v": 627700
+      },
+      {
+        "d": "2026-10-12",
+        "o": 8.0,
+        "h": 8.15,
+        "l": 7.81,
+        "c": 7.84,
+        "v": 600900
+      },
+      {
+        "d": "2026-10-13",
+        "o": 7.89,
+        "h": 8.15,
+        "l": 7.76,
+        "c": 7.78,
+        "v": 782500
+      },
+      {
+        "d": "2026-10-14",
+        "o": 7.7,
+        "h": 7.86,
+        "l": 7.58,
+        "c": 7.67,
+        "v": 866600
+      },
+      {
+        "d": "2026-10-15",
+        "o": 7.62,
+        "h": 8.04,
+        "l": 7.62,
+        "c": 8.01,
+        "v": 645300
+      },
+      {
+        "d": "2026-10-16",
+        "o": 8.06,
+        "h": 8.19,
+        "l": 7.74,
+        "c": 7.79,
+        "v": 676500
+      },
+      {
+        "d": "2026-10-19",
+        "o": 7.83,
+        "h": 8.15,
+        "l": 7.72,
+        "c": 8.09,
+        "v": 737000
+      },
+      {
+        "d": "2026-10-20",
+        "o": 8.1,
+        "h": 8.31,
+        "l": 8.06,
+        "c": 8.22,
+        "v": 914700
+      },
+      {
+        "d": "2026-10-21",
+        "o": 8.17,
+        "h": 8.41,
+        "l": 8.15,
+        "c": 8.35,
+        "v": 912400
+      },
+      {
+        "d": "2026-10-22",
+        "o": 8.29,
+        "h": 8.57,
+        "l": 8.29,
+        "c": 8.56,
+        "v": 876100
+      },
+      {
+        "d": "2026-10-23",
+        "o": 8.4,
+        "h": 8.66,
+        "l": 8.26,
+        "c": 8.65,
+        "v": 1037400
+      },
+      {
+        "d": "2026-10-26",
+        "o": 8.62,
+        "h": 8.69,
+        "l": 8.5,
+        "c": 8.61,
+        "v": 1068900
+      },
+      {
+        "d": "2026-10-27",
+        "o": 8.61,
+        "h": 8.79,
+        "l": 8.5,
+        "c": 8.66,
+        "v": 1577600
+      },
+      {
+        "d": "2026-10-28",
+        "o": 8.55,
+        "h": 8.76,
+        "l": 8.44,
+        "c": 8.75,
+        "v": 1334300
+      },
+      {
+        "d": "2026-10-29",
+        "o": 8.49,
+        "h": 9.63,
+        "l": 8.48,
+        "c": 9.49,
+        "v": 4389400
+      },
+      {
+        "d": "2026-10-30",
+        "o": 10.47,
+        "h": 13.39,
+        "l": 10.3,
+        "c": 13.36,
+        "v": 8582400
+      },
+      {
+        "d": "2026-11-02",
+        "o": 13.25,
+        "h": 14.02,
+        "l": 12.88,
+        "c": 13.69,
+        "v": 4507200
+      },
+      {
+        "d": "2026-11-03",
+        "o": 13.55,
+        "h": 13.68,
+        "l": 13.0,
+        "c": 13.37,
+        "v": 2018100
+      },
+      {
+        "d": "2026-11-04",
+        "o": 13.58,
+        "h": 13.77,
+        "l": 13.34,
+        "c": 13.75,
+        "v": 1855500
+      },
+      {
+        "d": "2026-11-05",
+        "o": 13.68,
+        "h": 13.87,
+        "l": 13.24,
+        "c": 13.54,
+        "v": 1731200
+      },
+      {
+        "d": "2026-11-06",
+        "o": 13.3,
+        "h": 13.58,
+        "l": 13.02,
+        "c": 13.1,
+        "v": 1586600
+      },
+      {
+        "d": "2026-11-09",
+        "o": 13.1,
+        "h": 13.37,
+        "l": 12.82,
+        "c": 13.3,
+        "v": 1348600
+      },
+      {
+        "d": "2026-11-10",
+        "o": 13.1,
+        "h": 14.07,
+        "l": 13.04,
+        "c": 14.06,
+        "v": 2633500
+      },
+      {
+        "d": "2026-11-11",
+        "o": 13.91,
+        "h": 14.14,
+        "l": 13.64,
+        "c": 13.83,
+        "v": 1363200
+      },
+      {
+        "d": "2026-11-12",
+        "o": 13.9,
+        "h": 13.9,
+        "l": 13.31,
+        "c": 13.38,
+        "v": 1245000
+      },
+      {
+        "d": "2026-11-13",
+        "o": 13.45,
+        "h": 13.46,
+        "l": 13.04,
+        "c": 13.21,
+        "v": 1218800
+      },
+      {
+        "d": "2026-11-16",
+        "o": 13.25,
+        "h": 13.77,
+        "l": 13.1,
+        "c": 13.59,
+        "v": 1781500
+      },
+      {
+        "d": "2026-11-17",
+        "o": 13.34,
+        "h": 14.03,
+        "l": 13.14,
+        "c": 13.68,
+        "v": 1809400
+      },
+      {
+        "d": "2026-11-18",
+        "o": 13.68,
+        "h": 13.78,
+        "l": 12.94,
+        "c": 13.01,
+        "v": 2367600
+      },
+      {
+        "d": "2026-11-19",
+        "o": 13.01,
+        "h": 13.31,
+        "l": 12.46,
+        "c": 12.49,
+        "v": 2152200
+      },
+      {
+        "d": "2026-11-20",
+        "o": 12.55,
+        "h": 13.04,
+        "l": 12.51,
+        "c": 12.66,
+        "v": 1497000
+      },
+      {
+        "d": "2026-11-23",
+        "o": 13.16,
+        "h": 13.49,
+        "l": 12.76,
+        "c": 13.46,
+        "v": 1165700
+      },
+      {
+        "d": "2026-11-24",
+        "o": 13.45,
+        "h": 14.29,
+        "l": 13.41,
+        "c": 13.88,
+        "v": 1518800
+      },
+      {
+        "d": "2026-11-25",
+        "o": 13.93,
+        "h": 14.32,
+        "l": 13.7,
+        "c": 14.12,
+        "v": 1317000
+      },
+      {
+        "d": "2026-11-27",
+        "o": 14.27,
+        "h": 14.5,
+        "l": 14.21,
+        "c": 14.42,
+        "v": 534200
+      },
+      {
+        "d": "2026-11-30",
+        "o": 14.32,
+        "h": 14.56,
+        "l": 14.06,
+        "c": 14.47,
+        "v": 1417300
+      },
+      {
+        "d": "2026-12-01",
+        "o": 14.33,
+        "h": 14.58,
+        "l": 14.01,
+        "c": 14.08,
+        "v": 2678800
+      },
+      {
+        "d": "2026-12-02",
+        "o": 14.15,
+        "h": 14.7,
+        "l": 14.1,
+        "c": 14.6,
+        "v": 1835900
+      },
+      {
+        "d": "2026-12-03",
+        "o": 14.8,
+        "h": 15.26,
+        "l": 14.5,
+        "c": 14.72,
+        "v": 3391100
+      },
+      {
+        "d": "2026-12-04",
+        "o": 14.94,
+        "h": 15.23,
+        "l": 14.73,
+        "c": 14.79,
+        "v": 726467
+      }
+    ],
+    "weekly_closes_26": [
+      6.32,
+      5.66,
+      5.47,
+      6.09,
+      5.87,
+      5.79,
+      5.69,
+      6.89,
+      7.58,
+      7.75,
+      8.0,
+      7.97,
+      8.06,
+      7.98,
+      7.59,
+      7.75,
+      8.02,
+      7.95,
+      7.79,
+      8.65,
+      13.36,
+      13.1,
+      13.21,
+      12.66,
+      14.42,
+      14.79
+    ]
+  },
+  "profile": {
+    "symbol": "GDYN",
+    "shortName": "Grid Dynamics Holdings, Inc.",
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "marketCap": 1188684800,
+    "trailingPE": 164.33333,
+    "forwardPE": 24.254648,
+    "priceToSalesTrailing12Months": 2.7470577,
+    "enterpriseToEbitda": 23.719,
+    "profitMargins": 0.01814,
+    "operatingMargins": 0.037550002,
+    "grossMargins": 0.3653,
+    "revenueGrowth": 0.097,
+    "earningsGrowth": 6.636,
+    "returnOnEquity": 0.014789999,
+    "debtToEquity": 2.974,
+    "freeCashflow": 36521000,
+    "totalCash": 304287008,
+    "totalDebt": 15576000,
+    "beta": 0.899,
+    "shortPercentOfFloat": 0.0645,
+    "heldPercentInstitutions": 0.77327,
+    "recommendationMean": 1.57143,
+    "numberOfAnalystOpinions": 6,
+    "targetMeanPrice": 13.33333,
+    "fiftyTwoWeekHigh": 15.26,
+    "fiftyTwoWeekLow": 5.11,
+    "averageVolume": 1441296,
+    "preMarketPrice": null,
+    "regularMarketPrice": 14.79,
+    "regularMarketPreviousClose": 14.72,
+    "earnings_date": "2027-03-04"
+  },
+  "sec_fundamentals": {
+    "available": true,
+    "cik": 1743725,
+    "revenue_q": [
+      {
+        "end": "2024-06-30",
+        "val": 83037000,
+        "filed": "2025-07-31"
+      },
+      {
+        "end": "2024-09-30",
+        "val": 87435000,
+        "filed": "2025-10-30"
+      },
+      {
+        "end": "2025-03-31",
+        "val": 100415000,
+        "filed": "2026-04-30"
+      },
+      {
+        "end": "2025-06-30",
+        "val": 101095000,
+        "filed": "2026-07-30"
+      },
+      {
+        "end": "2025-09-30",
+        "val": 104163000,
+        "filed": "2026-10-30"
+      },
+      {
+        "end": "2026-03-31",
+        "val": 104100000,
+        "filed": "2026-04-30"
+      },
+      {
+        "end": "2026-06-30",
+        "val": 108164000,
+        "filed": "2026-07-30"
+      },
+      {
+        "end": "2026-09-30",
+        "val": 114294000,
+        "filed": "2026-10-30"
+      }
+    ],
+    "net_income_q": [
+      {
+        "end": "2024-06-30",
+        "val": -817000,
+        "filed": "2025-10-30"
+      },
+      {
+        "end": "2024-09-30",
+        "val": 4282000,
+        "filed": "2025-10-30"
+      },
+      {
+        "end": "2025-03-31",
+        "val": 2912000,
+        "filed": "2026-10-30"
+      },
+      {
+        "end": "2025-06-30",
+        "val": 5273000,
+        "filed": "2026-10-30"
+      },
+      {
+        "end": "2025-09-30",
+        "val": 1177000,
+        "filed": "2026-10-30"
+      },
+      {
+        "end": "2026-03-31",
+        "val": -1473000,
+        "filed": "2026-10-30"
+      },
+      {
+        "end": "2026-06-30",
+        "val": 2852000,
+        "filed": "2026-10-30"
+      },
+      {
+        "end": "2026-09-30",
+        "val": 6164000,
+        "filed": "2026-10-30"
+      }
+    ],
+    "stale_warning": null,
+    "revenue_yoy": 0.0973,
+    "net_income_yoy": 4.237
+  },
+  "sec_filings_10d": [],
+  "news_status": {
+    "status": "ok",
+    "source": "yahoo+google_rss",
+    "errors": []
+  },
+  "news_7d": [
+    {
+      "title": "Science Applications International Corporation (SAIC) Hit a 52 Week High, Can the Run Continue?",
+      "publisher": "Zacks",
+      "published": "2026-12-04T13:15:03+00:00",
+      "summary": "SAIC (SAIC) is at a 52-week high, but can investors hope for more gains in the future? We take a look at the company's fundamentals for clues.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/science-applications-international-corporation-saic-131503645.html"
+    },
+    {
+      "title": "Grid Dynamics (GDYN) Stock Looks Fully Priced On Cash Flow",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-03T22:13:36+00:00",
+      "summary": "Grid Dynamics Holdings has delivered a sharp share price climb this year, which naturally puts attention on whether the current valuation lines up with the cash the business can produce over time. With the stock now trading at US$14.60, the central question is how that market price stacks up against what its cash flows can reasonably support. The share price is up 65.3% year to date, which raises ",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/grid-dynamics-gdyn-stock-looks-221336566.html"
+    },
+    {
+      "title": "Grid Dynamics Holdings, Inc. (GDYN) Hits Fresh High: Is There Still Room to Run?",
+      "publisher": "Zacks",
+      "published": "2026-12-02T13:15:04+00:00",
+      "summary": "Grid Dynamics (GDYN) is at a 52-week high, but can investors hope for more gains in the future? We take a look at the company's fundamentals for clues.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/grid-dynamics-holdings-inc-gdyn-131504032.html"
+    },
+    {
+      "title": "Grid Dynamics Holdings Stock Price Forecast. Should You Buy GDYN? - StockInvest.us",
+      "publisher": "StockInvest.us",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SSlJ0Z0NDa3NmUGVJMVhjN3hLTG5YRlVCemNZZnZKRW5QN1JHOEtfWFdTWW5vQWJKR2NDa3h6MlpfRHR2YUJ0bQ?oc=5"
+    },
+    {
+      "title": "GDYN Dec 2026 12.500 put (GDYN261218P00012500) stock price, news, quote and history - Yahoo Finance UK",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-02T06:10:27+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQjBEeUxLOV9RTTh4YlA1bHk3cmpjSl85aTlycHJDdFlCRk5iRXB3Sk1TOGIxTUE2bDFBWWhJY0JMV0lpNkQwcWI0MklqaXlwUkt5T1BnTXVPRGFRb3JMNVRYTnVhZw?oc=5"
+    },
+    {
+      "title": "GDYN261218C00025000 interactive stock chart | GDYN Dec 2026 25.000 call stock - Yahoo Finance Australia",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-02T01:38:43+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5U1FsTjBaYTNNbEpOT2FnbWJROVd6U1lZMHZXcDBoTGNfM29IOE9TTDE1VXZtMk1jb1pxaklYVGsyRjNhb09NekhqQy1fTl8yd0JYWkMxOG5jZHpfbGNBQVlfcjQ?oc=5"
+    },
+    {
+      "title": "GDYN261218P00015000 interactive stock chart | GDYN Dec 2026 15.000 put stock - Yahoo Finance Australia",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-02T01:35:53+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoOG56Xy1UNmJjYjl3R2NJYnNKcGk3YXU0WkRycFZ5c2ExUkJvZW8tTHdwblVlRHo0R09sSzN2cWpDc1h4WUdKeS01enliY3puTUE2WFg4V0RtU2F6ZmlJWkt4STA?oc=5"
+    },
+    {
+      "title": "GDYN Dec 2026 15.000 put (GDYN261218P00015000) stock price, news, quote and history - Yahoo Finance Australia",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-02T01:32:59+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xNkpyY1hvZlhJd2o0RzQwNXl1Q3pUbXpabktPVm9ObDl0dWNPUl8xMHhxcDdaSkg5a2tSRnNLM2ZUUjFmclpWR1g1X2xFbFpyNllmSlZ3QkxOQXdFcnNMR3F2RWJRZw?oc=5"
+    },
+    {
+      "title": "GDYN Dec 2026 17.500 call (GDYN261218C00017500) interactive stock chart - Yahoo Finance UK",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-02T00:43:24+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aVGFKdnJtZFJKRVZkajkyLTg1RDdYV29wbXhFcEQ4RkcxRFhoYnRvNGVlLUhaVlNySlVVMnhPTExXdFM0ODYyd0EtZHMyWEl2RE03eUIxbFdLRnA5WWtVRmFUS3pZY2c1cmxWSkx3?oc=5"
+    },
+    {
+      "title": "GDYN Dec 2026 25.000 call (GDYN261218C00025000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-02T00:41:47+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVcmN4TEx2N2hlY2lmV0ZFZ0kweUlGVE5iMlc1Yk1mTkVFVU9DYXVzNUx1eWVqazF5WDN3a3YzdjhnQ0twMWFNdk83dkF1c0V4Wk1VcVR1amhaZXR6NzNwNkdvNk50eWRrbzM0UkFB?oc=5"
+    },
+    {
+      "title": "GDYN Dec 2026 25.000 call (GDYN261218C00025000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-02T00:17:34+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40dEh0OEY1VDZkS2RRbFZsdkV1T19fV3VuMkZDN3k5dnVVMDMtSHBtTFRtbGhNdFRsQ04zV0dlNmp3Q3dGMEtPVE9ZamxrOHFDbHdJV18zUXZPbE11MzlnanRZYklvdw?oc=5"
+    },
+    {
+      "title": "(GDYN) Movement Within Algorithmic Entry Frameworks - Stock Traders Daily",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-01T08:00:01+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3R1T0taUnBaUGxPbFFra251NGRBSGJlVVl2a3N4cVRQbHdIX0laUGFROFFraVFVSlh1dWJfckdTcEhtcmNoaExXS0xLcENJTHFaNUxNTkZweUdnLTR3RXVlUE1LUkVhSS1nTmNNMFZLX3NiOWlnaXV2YmJoM2I5ZG44Z2xVUWN2WTRIWEdDMzhRTGxpR3BxVTJGaUZId2FpNmN1c0lwUFNNaVhPa296ZjFIZWpDbmdoeDhEWG1wRS12RFQwZWpBTA?oc=5"
+    },
+    {
+      "title": "Grid Dynamics (GDYN) stock price, news and earnings - Quantisnow",
+      "publisher": "Quantisnow",
+      "published": "2026-11-30T23:16:12+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNcnBfSVltVlM4TjhmSWJsUi16VUJyTzRBR2ZlQ0NaVml4MFg1aFllX3NpYmVEUFFNbmxZQlE3Z3NmaHZsLWo0VGdaUm42VkU?oc=5"
+    },
+    {
+      "title": "After selling 129,771 Grid Dynamics (GDYN) shares on Nov. 10, BGV Opportunity Fund proposes another sale. - Stock Titan",
+      "publisher": "Stock Titan",
+      "published": "2026-11-30T21:24:33+00:00",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMFpPbzBZRzVXMllSVEc1OXBqSF9UNTBZaHo5OTVPNm1UNjRIb3FWR25iTUpwSzhnS3NsQlBJbzZ1VlE1Wm5iU3U4anJDbzZSUVpPR1h3VFE4VEdneE5uTUw0aEhtUTB5YURFbHlKeVdZZnNIWXp5d05wU0kwZ2VFT0t2cHFheno5R2xmUmFGN0tzVFpuSmt2enAydDBPVktrQmdtTktR?oc=5"
+    }
+  ],
+  "intraday": {
+    "last": 14.789999961853027,
+    "prev_close_in_history": 14.789999961853027,
+    "note": "about 15 min delayed"
+  }
+}
