@@ -1,0 +1,6 @@
+{
+  "vetoes": [],
+  "reductions": [],
+  "portfolio_notes": "The engine proposes no positions (OSW rejected as Hold), so the book stays 100% cash with no current holdings, which is the right posture in a risk-off regime (QQQ below 50/200-day, VIX percentile 0.829, 10-year at 5.008) at regime_mult 0.4. I am not vetoing or reducing anything. On OSW, the Hold is warranted: confidence is 0.42, R/R at the last price is 1.32 (below the 1.5 floor), the stock is up about 48% in 63 days with revenue growth slowing to +7.0%, the price is at the mean analyst target, volume is soft, and news coverage is headline-only. If the pullback-only Overweight case (32.20-32.55, stop 30.05) comes back in a later session, size it at a reduced weight. Event risk cannot be fully checked from headline-only news, and a high-multiple momentum name fights a risk-off tape.",
+  "held_alerts": []
+}

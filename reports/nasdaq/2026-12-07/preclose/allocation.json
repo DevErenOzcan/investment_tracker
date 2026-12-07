@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-07",
+  "session": "preclose",
+  "exchange": "NASDAQ",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "regime": "risk-off",
+  "positions": [
+    {
+      "ticker": "OSW",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 32.74,
+      "weight": 0.0,
+      "engine_weight": 0.0,
+      "amount_units": 0.0,
+      "entry_zone": [32.2, 32.55],
+      "stop": 30.05,
+      "target": 36.3,
+      "rating": "Hold",
+      "confidence": 0.42,
+      "action": "cancel",
+      "rationale": "The morning pullback-only buy (0.0036 weight, zone 32.10-32.45) is cancelled because the engine weight is now 0 after the downgrade to Hold: last 32.74 gives R/R 1.32 against stop 30.05 and target 36.3, below the 1.5 floor, and the setup only comes back on a pullback into 32.20-32.55 in a later session."
+    }
+  ],
+  "cash_weight": 1.0,
+  "vetoed": []
+}

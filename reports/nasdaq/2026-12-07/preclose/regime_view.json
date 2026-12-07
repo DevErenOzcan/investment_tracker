@@ -1,0 +1,19 @@
+{"regime": "risk-off",
+ "confidence": 0.72,
+ "leading_sectors": ["XLP", "XLV", "XLU", "XLI"],
+ "lagging_sectors": ["XLK", "SMH"],
+ "evidence": [
+  "QQQ below both 50- and 200-day averages (ret_21 -5.43%, ret_63 -8.88%)",
+  "SPY and IWM also below 50- and 200-day (SPY ret_21 -5.05%, IWM ret_21 -2.89%)",
+  "VIX at 22.73 with 1-year percentile 0.829, near the 0.85 risk-off threshold, ret_63 +38.09%",
+  "XLK below 50/200-day (ret_21 -8.89%, ret_63 -14.03%); SMH ret_21 -12.59%, ret_63 -22.26%",
+  "Defensives lead: XLP ret_63 +10.23% (1y pct 0.99), XLV ret_63 +8.54% (1y pct 0.961), XLU ret_21 +1.83%",
+  "^TNX at 5.008 with ret_21 +3.54% and 1y percentile 0.841, a rate headwind for growth",
+  "Short-term bounce is weak: QQQ ret_5 +0.53%, SPY ret_5 -0.03%"
+ ],
+ "watch": [
+  "VIX percentile crossing 0.85 would deepen risk-off",
+  "^TNX holding above 5% pressures growth and tech",
+  "QQQ reclaiming its 50-day average would be the first sign of regime improvement"
+ ],
+ "summary": "QQQ is below its 50- and 200-day averages with a 21-day return of -5.43%, and semis and tech are leading the decline. VIX percentile of 0.829 and a 10-year yield of 5.008 add pressure, while defensives (XLP, XLV, XLU) and XLI hold up. This is risk-off on the below-200-day rule. Confidence is moderate because the 21-day drawdown is under -8% and VIX is under the 0.85 threshold."}
