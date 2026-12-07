@@ -1,0 +1,31 @@
+{
+  "finalists": [
+    {"ticker": "PGNY", "why": "Healthcare (a leading sector) at a fresh high with trend 4, ext_20 4.5%, RSI 70.4 and the lowest ATR% of the list, a clean continuation setup.", "watch": "Steady insider and officer sale filings, and RSI is already above 70 in a risk-off tape."},
+    {"ticker": "AZTA", "why": "Healthcare uptrend at a 52-week high with modest extension (ext_20 6.5%, RSI 61.2) and room before overbought.", "watch": "Volume ratio is only 0.68, so the breakout lacks volume confirmation, and ATR% is above 5%."},
+    {"ticker": "CDNA", "why": "Healthcare diagnostics with strong relative strength, ext_20 6.3%, RSI 59 and about 8% below its high, so it is not stretched.", "watch": "Repeated officer share sales and a big 3-month run; ATR% near 6% means wide swings."},
+    {"ticker": "KOD", "why": "Healthcare biotech in a strong uptrend, ext_20 9.5%, RSI 65.4, within about 3% of its high.", "watch": "Binary clinical and regulatory risk typical of biotech, very low volume ratio of 0.34, and ATR% above 5%."},
+    {"ticker": "XNCR", "why": "Healthcare biotech with trend 4, ext_20 7.2%, RSI 65.1 and a pullback of about 6% from its high, giving a lower-risk entry than peers.", "watch": "Biotech event risk (trial or partner news) and no clear catalyst in the headlines."},
+    {"ticker": "GDYN", "why": "Technology services with a strong trend, ext_20 7.7%, RSI 69.9, near its 52-week high on 1.4x volume, and the earnings date is months away.", "watch": "Tech is a lagging sector in this regime, and a CFO sale under a trading plan plus 'fully priced' commentary."},
+    {"ticker": "OSW", "why": "Consumer leisure at an all-time high with low extension (ext_20 4.2%), RSI 67.4 and low ATR%, a tight and orderly advance.", "watch": "Cyclical consumer exposure is vulnerable if risk-off deepens, and it is thinly traded relative to the other picks."},
+    {"ticker": "CRCT", "why": "Consumer name in a steady uptrend with ext_20 6.0%, RSI 70.2 and volume above average, with the AI tools and subscriber news as a supportive story.", "watch": "Smaller dollar volume, ATR% near 5%, and a discretionary stock in a risk-off regime."}
+  ],
+  "dropped": [
+    {"ticker": "LIND", "why": "Headlines show an agreed buyout, so the price is event-driven (binary and capped), and ext_20 is above 15%."},
+    {"ticker": "UPBD", "why": "RSI 77.0 and ext_20 14.4% are both at the limit of the criteria, so it is over-extended."},
+    {"ticker": "VRDN", "why": "ext_20 above 15% and RSI 76.0, with only options-chain headlines and clinical-stage binary risk."},
+    {"ticker": "VCEL", "why": "RSI 75.9 after a 39% 21-day run, and a healthcare slot is better used on less extended setups."},
+    {"ticker": "GMAB", "why": "Headlines report an FDA filing delay and a share drop, which is negative event risk, and it sits about 7% below its high."},
+    {"ticker": "REPL", "why": "ext_20 above 19% and RSI 76.3, with a director proposing another share sale."},
+    {"ticker": "XERS", "why": "RSI above 82 after an 81% 21-day run, so it is clearly over-extended."},
+    {"ticker": "MRNA", "why": "ATR% above 7% and headlines flag an FDA review of mRNA standards, which is regulatory event risk."},
+    {"ticker": "AMPL", "why": "Technology is a lagging sector and the headlines cite a stretched valuation, a large proposed insider sale and bearish options flow."},
+    {"ticker": "RPD", "why": "ext_20 above 18% with ATR% above 6.5%, and the headlines flag an AI warning."},
+    {"ticker": "KYMR", "why": "ext_20 above 16%, and a recent run following trial results leaves it extended."},
+    {"ticker": "NTSK", "why": "ext_20 above 44%, RSI 80.0 and an extreme forward PE, so it is over-extended in a lagging sector."},
+    {"ticker": "SGRY", "why": "Trend 4 is not met (trend 3) and a shareholder law-firm investigation headline signals litigation risk."},
+    {"ticker": "CHA", "why": "ext_20 above 15% and RSI 73 after a 24% 5-day jump on an earnings beat."},
+    {"ticker": "FROG", "why": "Technology is a lagging sector, ATR% near 6.7% and a 39% 21-day run, so it is less attractive than the picks."},
+    {"ticker": "ULCC", "why": "Airline with ATR% above 6%, very high short interest in the headlines and high sensitivity to a risk-off tape."},
+    {"ticker": "SAIC", "why": "RSI 75.4 and ext_20 13.1% are near the limits after a 12% 5-day move, so it is the weaker choice among the remaining names."}
+  ]
+}

@@ -1,0 +1,16 @@
+{"ticker": "CDNA", "catalysts": [
+{"what": "Raised 2026 guidance, strong transplant testing growth, wider margins and NavDx adoption cited as drivers of the recent rally (Zacks: +10.2% in a week). The packet does not name the specific catalyst for the 2026-12-02 spike of roughly +10%.", "date": "2026-12-03", "direction": "positive", "source": "https://finance.yahoo.com/markets/stocks/articles/cdna-jumps-10-2-week-152900619.html"},
+{"what": "Coverage notes raised 2026 guidance, product launches and the Naveris acquisition. Valuation is questioned after an roughly 8x three-year gain.", "date": "2026-12-03", "direction": "mixed", "source": "https://finance.yahoo.com/markets/stocks/articles/caredx-cdna-stock-may-bargain-131509050.html"},
+{"what": "Long-term thesis piece: software integrations and in-house billing give structural cost advantages, with new test launches in 2027. Commentary only, not a new event.", "date": "2026-12-05", "direction": "positive", "source": "https://www.fool.com/earnings/takeaways/2026/12/05/caredx-3-key-takeaways-for-long-term-investors/"},
+{"what": "Several insiders (general counsel, officers) filed or reported planned sales around 2026-11-30 to 12-01, including a trading-plan sale after option exercise.", "date": "2026-12-01", "direction": "negative", "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0JxYzVJeE9fSm9CMzJheF9hVTJqV2I4UndqSkE1bGtFbEQ1bFNBUkhlLXY3d0FpTmVOaV9RN0F2SGFYejgwMDFKaGNSTElwRWxCR2N0TzktX1cxMF9hR2hTRTFPaWd6d183MHppLUpPdzhRWHo3b3BvcDNIcWRyNkVuNDJtTEN1V1VlbWtYSW5GdTZSVFlyUVc2Q3hUcEhhVjB3VlpQRkhsamRvMVN1TkU1aEladHM?oc=5"}
+],
+"event_risks": [
+"No SEC filings in the last 10 days, so no S-3 or 424B5 offering signal. The company has a large cash balance and little debt, so near-term dilution risk looks low.",
+"Insider selling cluster (Form 144 style notices and a trading-plan sale) after the spike; mild negative signal, likely routine.",
+"High volatility: beta about 2.5, ATR about 6% of price, and past single-day swings of 10% or more. Short interest is about 13% of float.",
+"Premium valuation (forward PE above 50, price to sales near 9) leaves the stock exposed to a sharp pullback if growth slows.",
+"Reimbursement and commercialization risks for the pipeline and NavDx are flagged in coverage.",
+"Next earnings are 2027-02-24, outside the 20-business-day window. No known scheduled catalyst in the window, and no takeover bid or litigation in the packet."
+],
+"binary_event": false, "news_available": true, "score": 1,
+"notes": "News is available (yahoo+google_rss). Recent momentum looks fundamental: Q3 results on 2026-10-29 led to a gap-up of about 22% on 10-30, and raised 2026 guidance plus another roughly 10% jump on 12-02 followed. The packet does not state the trigger for the 12-02 move, so it is not attributed. Revenue growth is about 39% year over year and profitability is improving, so the effect is likely to persist, though much of it is priced in at a rich valuation. Insider selling and extreme volatility temper the view. No offering or binary event is visible and no earnings fall in the next 20 business days. Pre-market indication is above the prior close."}

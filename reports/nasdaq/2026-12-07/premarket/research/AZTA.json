@@ -1,0 +1,8 @@
+{"ticker": "AZTA", "rating": "Hold", "confidence": 0.42,
+ "entry": 48.6, "entry_zone": [48.0, 49.2], "stop": 43.95, "target": 56.6, "horizon_days": 10,
+ "expected_return": {"low": -0.096, "high": 0.165},
+ "sector": "Healthcare", "earnings_date": "2027-02-03",
+ "thesis": "AZTA is in a strong uptrend (close 49.48 above SMA20/50/200, RS +0.67), revenue growth is accelerating, FCF is positive and dilution risk is low, so the trend has real support. However, the last close of 49.48 sits above the 48.0-49.2 zone, and at that price reward/risk to the 56.6 target versus the 43.95 stop is only about 1.3. The 51.46 52-week high sits just overhead, volume is fading (ratio 0.68), and the tape is risk-off with QQQ below its 50- and 200-day averages, so the setup does not clear the bar for a new position. Re-rate on a fill inside the zone or a volume-confirmed close above 51.46.",
+ "invalidation": "A daily close below 44.18 (Nov 20 swing low) breaks the higher-low structure and ends the long case.",
+ "key_risks": ["Risk-off regime (QQQ below 50/200-day, VIX 1y percentile 0.829, 10-year yield 5.008) tends to hit crowded momentum names first", "Extended run (+118% over 126 days, +58% over 63 days) with resistance at 51.46 and fading volume", "Short interest about 19.6% of float amplifies moves in both directions", "Rich valuation (forward P/E 55.6, EV/EBITDA 50.1) with price near the mean analyst target", "Large gap days on 2026-10-02 and 2026-11-11 are unexplained by the packet"],
+ "debate_winner": "bear"}

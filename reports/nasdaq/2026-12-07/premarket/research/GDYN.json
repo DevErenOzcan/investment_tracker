@@ -1,0 +1,8 @@
+{"ticker": "GDYN", "rating": "Hold", "confidence": 0.28,
+ "entry": 14.5, "entry_zone": [14.3, 14.7], "stop": 13.95, "target": 18.06, "horizon_days": 10,
+ "expected_return": {"low": -0.038, "high": 0.246},
+ "sector": "Technology", "earnings_date": "2027-03-04",
+ "thesis": "GDYN has real relative strength: a late-October re-rating on accelerating revenue, a swing to profit and a strong balance sheet (cash 304M vs debt 15.6M), with higher lows above SMA20/50/200. But it is extended (RSI14 69.9, about 84% in 63 days, 7.7% above SMA20), priced above the 13.33 mean analyst target, and the 18.06 measured-move target is about 5.5 ATR away, beyond the 15.26 high, in a risk-off tape where XLK and SMH lead the decline. Nominal R/R from the 14.5 mid-entry is about 6.5, but R/R to the first resistance at 15.26 is only about 1.4, and the 0.85-ATR stop is prone to noise, so the chance of reaching the target before the stop is too low for a new position.",
+ "invalidation": "A Hold-to-upgrade case would need a pullback fill in 14.3-14.7 that holds 13.95 and then a confirmed daily close above 15.26 with an improving tech regime (QQQ reclaiming its 50-day); a daily close below 13.95 voids the setup toward 12.46.",
+ "key_risks": ["Risk-off regime (confidence 0.72) with tech and semis lagging and ^TNX at 5.008", "Extended after an unexplained re-rating; a gap fade toward the 12.46 range low", "Stop only about 0.85 ATR from mid-entry, so noise can stop it out", "Price above mean analyst target and rich valuation (forward P/E 24.3, trailing 164.4)", "Upside to the first resistance at 15.26 gives only about 1.4 R/R", "Upside risk to Hold: momentum breakout above 15.26 is missed"],
+ "debate_winner": "bear"}

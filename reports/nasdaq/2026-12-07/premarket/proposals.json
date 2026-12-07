@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-07",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "peak_value_units": 1000,
+  "drawdown": 0.0,
+  "regime": "risk-off",
+  "regime_mult": 0.4,
+  "risk_per_trade": 0.0075,
+  "portfolio_vol": 0.0014093946942618078,
+  "positions": [
+    {
+      "ticker": "OSW",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 32.3,
+      "stop": 29.95,
+      "target": 36.3,
+      "rr": 1.7,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "kelly": 0.0793,
+      "stop_pct": 0.0728,
+      "binding": "kelly",
+      "engine_weight": 0.0036,
+      "priority": 0.047550000000000155,
+      "flags": [
+        "risk-officer reduction x0.75: An Overweight rating at confidence 0.42 after a drawn debate is generous for a cruise-linked cyclical that is extended (RSI 67, up about 47% in 63 days, above the mean analyst target, R/R about 1.2 at the last price 32.84) in a risk-off tape with the 10-year yield above 5%, and its news evidence is headline-only."
+      ],
+      "amount_units": 3.6
+    }
+  ],
+  "cash_weight": 0.9964,
+  "rejected": [
+    {
+      "ticker": "AZTA",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "CDNA",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "CRCT",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "GDYN",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "KOD",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "PGNY",
+      "reason": "rating Hold: no new buy"
+    },
+    {
+      "ticker": "XNCR",
+      "reason": "rating Hold: no new buy"
+    }
+  ]
+}

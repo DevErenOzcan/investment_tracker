@@ -1,0 +1,18 @@
+{"ticker": "CDNA",
+ "thesis": "CDNA is a high-quality, profitable grower (YoY revenue growth 39.29%, positive free cash flow, large cash against little debt) in a clean uptrend above its SMA20, SMA50 and SMA200, with no earnings or offering event inside the swing window. The fundamental drivers (raised 2026 guidance, transplant testing, NavDx adoption) are real and the mean analyst target sits above the last close. However, the setup is weak. Reward/risk to the 52-week high is below 1, valuation is rich on every ratio, insiders are selling, beta is about 2.5, and the regime is risk-off with growth and tech lagging. The bull case only works as a small, patient entry on a deeper dip toward the SMA20 area, or on a volume breakout above the 52-week high. Chasing here is not supported.",
+ "evidence": [
+  "technical: trend = up; close 83.24 above SMA20 78.33, SMA50 73.13, SMA200 40.74",
+  "technical: setup = pullback; entry_zone = [80.8, 83.3]; stop = 71.8; target = 90.87",
+  "technical: reward_risk = 0.87 (weak, acknowledged)",
+  "fundamentals: quality = high; growth = accelerating; dilution_risk = low",
+  "fundamentals: notes = YoY revenue growth 39.29%, free cash flow 130.4M, cash 250.5M against debt 29.0M",
+  "fundamentals: notes = mean analyst target 94.43 from 7 opinions, about 13% above last close",
+  "fundamentals: earnings_date = 2027-02-24, no earnings event inside the swing window",
+  "fundamentals: valuation = rich (P/S 8.79, forward P/E 53.21), a red flag",
+  "news: catalysts = raised 2026 guidance, strong transplant testing growth, NavDx adoption (2026-12-03, positive)",
+  "news: binary_event = false; event_risks = no S-3 or 424B5 offering signal",
+  "news: catalysts = insider sale filings around 2026-11-30 to 12-01 (negative)",
+  "regime_view: regime = risk-off, confidence 0.72; growth and tech lagging, a headwind for a beta 2.5 name"
+ ],
+ "upside_case": {"target": 90.87, "probability": 0.3},
+ "rebuttal_to_bear": null}

@@ -1,0 +1,21 @@
+{"ticker": "GDYN",
+ "thesis": "GDYN is a genuine relative-strength name in a risk-off tape: a late-October re-rating on accelerating revenue and a swing to profit has held, with higher lows above SMA20, SMA50 and SMA200. Cash far exceeds debt, free cash flow is positive and dilution risk is low, so the balance sheet is not a source of risk. The constructive entry is a pullback toward the 14.3-14.7 zone, not a chase near the 52-week high. The setup is only moderate. Valuation is rich, the price sits above the mean analyst target, the stock is extended, and the regime is hostile to growth, so this is a small, disciplined pullback long and not a high-conviction one.",
+ "evidence": [
+  "technical: setup = pullback",
+  "technical: trend = up",
+  "technical: entry_zone = [14.3, 14.7]",
+  "technical: stop = 13.95",
+  "technical: target = 18.06",
+  "technical: notes = close above SMA20 (13.74), SMA50 (10.91) and SMA200 (7.68), volume ratio 1.37, 63-day relative strength very strong",
+  "fundamentals: growth = accelerating",
+  "fundamentals: notes = sequential revenue 104.1M, 108.2M, 114.3M, YoY growth 0.0973, net income 6.16M after a prior-quarter loss",
+  "fundamentals: notes = free cash flow 36.5M positive, cash 304M versus debt 15.6M",
+  "fundamentals: dilution_risk = low",
+  "fundamentals: earnings_date = 2027-03-04, outside the swing horizon",
+  "news: binary_event = false",
+  "news: notes = re-rating on 2026-10-29/30 has held and the stock made new highs, with no offering, litigation or takeover items",
+  "news: catalysts = CFO sale of 1,000 shares under a pre-arranged plan, described as small and routine",
+  "regime_view: regime = risk-off, a headwind that argues for small size and a strict stop"
+ ],
+ "upside_case": {"target": 18.06, "probability": 0.25},
+ "rebuttal_to_bear": null}

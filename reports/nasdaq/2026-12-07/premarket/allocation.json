@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-07",
+  "session": "premarket",
+  "exchange": "NASDAQ",
+  "notional_base": 1000,
+  "portfolio_value_units": 1000,
+  "regime": "risk-off",
+  "positions": [
+    {
+      "ticker": "OSW",
+      "status": "new",
+      "sector": "Consumer Cyclical",
+      "price": 32.3,
+      "weight": 0.0036,
+      "engine_weight": 0.0036,
+      "amount_units": 3.6,
+      "entry_zone": [32.1, 32.45],
+      "stop": 29.95,
+      "target": 36.3,
+      "rating": "Overweight",
+      "confidence": 0.42,
+      "action": "buy",
+      "rationale": "Engine weight kept unchanged: non-tech relative strength with no event before 2027-02-17 earns a starter, but the stock is extended in a risk-off tape, so the entry is pullback-only inside 32.10-32.45 and is not chased above 32.45, where reward/risk at the last price 32.84 is only about 1.2."
+    }
+  ],
+  "cash_weight": 0.9964,
+  "vetoed": []
+}

@@ -1,0 +1,8 @@
+{"ticker": "CDNA", "rating": "Hold", "confidence": 0.35,
+ "entry": 82.05, "entry_zone": [80.8, 83.3], "stop": 71.8, "target": 90.87, "horizon_days": 10,
+ "expected_return": {"low": -0.125, "high": 0.107},
+ "sector": "Healthcare", "earnings_date": "2027-02-24",
+ "thesis": "CDNA is a high-quality, profitable grower (YoY revenue growth 39.29%, raised 2026 guidance, low dilution risk) in an intact uptrend above SMA20 78.33, SMA50 73.13 and SMA200 40.74, with no earnings inside the window. But reward/risk to the 52-week high of 90.87 from a mid-zone entry of 82.05 with the 71.8 stop is only about 0.86, well below the 1.5 floor, the 2 Dec spike to 88.22 was rejected, insiders sold into it, and a beta-2.5 name faces a risk-off, tech-lagging tape. Both bull and bear agree the entry is not attractive here; revisit on a dip toward 78 to 79 or a volume close above 90.87.",
+ "invalidation": "A daily close below 71.8 (under the 17 Nov swing low of 72.02) voids the higher-low structure, with a close under the SMA20 near 78.3 on rising volume as an early warning.",
+ "key_risks": ["Reward/risk about 0.86 to the 90.87 target, below the 1.5 minimum", "Risk-off regime (confidence 0.72) with QQQ below its 50- and 200-day averages and the 10-year yield at 5.008", "Beta about 2.5 and ATR 4.952 (about 6% of price); the stop sits about 2 ATR below entry", "Rich valuation (P/S 8.79, forward P/E 53.21) and insider selling around 2026-11-30 to 12-01", "Short interest 13.05% of float"],
+ "debate_winner": "bear"}

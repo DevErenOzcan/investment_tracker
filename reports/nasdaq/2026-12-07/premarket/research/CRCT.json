@@ -1,0 +1,7 @@
+{"ticker": "CRCT", "rating": "Hold", "confidence": 0.4,
+ "entry": 9.10, "entry_zone": [8.95, 9.25], "stop": 8.15, "target": 10.95, "horizon_days": 10,
+ "expected_return": {"low": -0.104, "high": 0.203},
+ "sector": "Technology", "earnings_date": "2027-03-02",
+ "thesis": "CRCT is profitable and cash-rich, its revenue growth re-accelerated in the 2026-09-30 quarter, and it sits in a clean uptrend with a 8.09-9.54 post-gap base. From the 9.10 zone midpoint, reward/risk is about 1.95. At the 9.32 last price it is only about 1.39 (target 10.95, stop 8.15), which is below the 1.5 floor that lesson 4 says to keep. The target also needs a breakout through the 9.70 52-week high in a risk-off, tech-led tape, while insiders keep selling and the price sits about double the mean analyst target, so the call stays Hold until a fill in the zone restores the setup.", "invalidation": "A daily close below 8.15 breaks the post-gap 8.1-9.5 base and ends the long case.",
+ "key_risks": ["Risk-off regime (confidence 0.72): QQQ and XLK are below their 50- and 200-day averages, and ^TNX is at 5.008", "Repeated officer insider selling with another sale filed", "Price is about double the mean analyst target of 4.73 (only 3 opinions), so a valuation reset is possible", "Extended: RSI 70, close about 6% above SMA20, and the target needs a breakout above 9.70", "The cause of the 2026-11-04 gap is inferred, not confirmed by news, and lesson 12 says a gap-hold consolidation is not an edge on its own", "Weak hardware sales and tariff cost pressure"],
+ "debate_winner": "bear"}

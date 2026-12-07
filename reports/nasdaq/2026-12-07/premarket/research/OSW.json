@@ -1,0 +1,8 @@
+{"ticker": "OSW", "rating": "Overweight", "confidence": 0.42,
+ "entry": 32.3, "entry_zone": [32.1, 32.45], "stop": 29.95, "target": 36.3, "horizon_days": 15,
+ "expected_return": {"low": -0.073, "high": 0.124},
+ "sector": "Consumer Cyclical", "earnings_date": "2027-02-17",
+ "thesis": "OSW is in an earnings-driven uptrend (Q3 net income +16% YoY, margins expanding, low dilution risk) and holds above SMA20/50/200 near its all-time high while QQQ is risk-off, which is real relative strength in a non-tech name, and no earnings or filing event falls before 2027-02-17. Against that, price is extended (RSI 67, about 4% over SMA20), sits at the mean analyst target of about 33.0, valuation is rich and breakout volume is only average, so R/R at the last price 32.84 is only about 1.2. This is a pullback-only Overweight: the entry zone is the technical card's 32.1 low end capped at 32.45 so that R/R stays at or above 1.5 (about 1.7 at 32.3, 1.95 at 32.1); no chasing above that.",
+ "invalidation": "A daily close below 30.10 (20-day swing low), or a close back under the 20-day SMA near 31.5 on rising volume as an early warning.",
+ "key_risks": ["Risk-off regime (QQQ below 50/200-day, VIX percentile 0.829, 10-year yield above 5%) could drag momentum names back toward SMA20 and the swing low", "Price at or above the mean analyst target (about 33.0) with rich valuation (trailing P/E 39.57, EV/EBITDA 26.23); lessons treat this as a mild negative", "Revenue growth slowing (12.8% to 8.5% to 7.0% YoY) while the stock is up about 47% in 63 days", "Breakout near the 52-week high of 33.215 lacks volume confirmation (volume ratio 1.2)", "Pullback entry may not fill; R/R at the last price 32.84 is below 1.5, so no entry above 32.45"],
+ "debate_winner": "draw"}

@@ -1,0 +1,12 @@
+{
+  "vetoes": [],
+  "reductions": [
+    {
+      "ticker": "OSW",
+      "factor": 0.75,
+      "reason": "An Overweight rating at confidence 0.42 after a drawn debate is generous for a cruise-linked cyclical that is extended (RSI 67, up about 47% in 63 days, above the mean analyst target, R/R about 1.2 at the last price 32.84) in a risk-off tape with the 10-year yield above 5%, and its news evidence is headline-only."
+    }
+  ],
+  "portfolio_notes": "The book is effectively all cash (engine 99.52%) under a risk-off regime, which fits the regime view; the only new idea, OSW, is a non-tech Consumer Cyclical name, so it adds no hidden AI or semis concentration. OSW has no binary event (no recent S-3/424B5 or 8-K, earnings on 2027-02-17 outside the window), but its fundamentals depend on cruise passenger volumes, which are cyclical, so it does not fully hedge the defensive leadership in XLP, XLV and XLU. The entry must stay pullback-only within 32.10-32.45 and should not be chased above 32.45, and the stop at 29.95 sits just under the 30.10 thesis invalidation. All 7 rejected names were Holds, and nothing in them justifies an override.",
+  "held_alerts": []
+}

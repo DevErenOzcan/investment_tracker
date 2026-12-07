@@ -1,0 +1,8 @@
+{"ticker": "KOD", "rating": "Hold", "confidence": 0.35,
+ "entry": 116.5, "entry_zone": [115.0, 118.0], "stop": 99.9, "target": 135.0, "horizon_days": 10,
+ "expected_return": {"low": -0.1425, "high": 0.1588},
+ "sector": "Healthcare", "earnings_date": "2027-03-30",
+ "thesis": "KOD is in a strong uptrend near its 52-week high of 123.0 with a pre-market dip toward the 115-118 zone, but reward/risk from the mid-zone (116.5) to the 135.0 target over the 99.9 stop is only about 1.1, below the 1.5 Buy floor. A pre-revenue biotech with about 1.25 years of cash runway, high dilution risk after a ~3.7x re-rating, fading volume (vol_ratio 0.35), and a risk-off tape do not justify a new position; even the bull rated it a small, low-conviction idea.",
+ "invalidation": "A daily close below 100.0 (the 2026-11-23 swing low near the 99.9 stop) or a move back under the SMA50 near 98 ends the uptrend case.",
+ "key_risks": ["Reward/risk about 1.1 from the mid-zone, below the 1.5 minimum", "High dilution risk: cash 88.7M vs FCF -70.7M after a ~3.7x run-up, equity raise plausible at any time", "Binary clinical/news gap risk with beta 1.91 and short interest about 19% of float", "Risk-off regime (QQQ below 50/200-day, VIX percentile 0.829, 10-year yield above 5%)", "Target 135.0 equals the analyst mean target, limiting upside per lesson 10", "Healthcare concentration in the book (lesson 8)"],
+ "debate_winner": "bear"}

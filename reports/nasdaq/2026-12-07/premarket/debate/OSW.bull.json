@@ -1,0 +1,19 @@
+{"ticker": "OSW",
+ "thesis": "OSW is in a clean, earnings-driven uptrend at an all-time high, with price above SMA20, SMA50 and SMA200 while the broad market is weak, which is relative strength. Fundamentals are high quality with low dilution risk, expanding margins and net income growing faster than revenue, and no earnings or filing event falls inside the next 20 business days. The setup is only modest, though: valuation is rich, price sits at the analyst mean target, reward/risk is 1.5 and the risk-off regime argues for small size and a pullback entry near the low end of the zone rather than chasing.",
+ "evidence": [
+  "technical: trend = up",
+  "technical: setup = trend-continuation",
+  "technical: entry_zone = [32.1, 32.85]",
+  "technical: stop = 29.95",
+  "technical: target = 36.3",
+  "technical: reward_risk = 1.5",
+  "fundamentals: quality = high",
+  "fundamentals: dilution_risk = low",
+  "fundamentals: notes = net income up 16% YoY with margins expanding, short interest 6.3% of float, below the squeeze threshold",
+  "news: notes = Oct 27-29 re-rating coincided with the Q3 10-Q, looks earnings-driven and likely persistent",
+  "news: binary_event = false",
+  "news: event_risks = no SEC filings in the last 10 days, next earnings outside the 20-business-day window",
+  "regime_view: regime = risk-off (headwind, argues for reduced size)"
+ ],
+ "upside_case": {"target": 36.3, "probability": 0.35},
+ "rebuttal_to_bear": null}

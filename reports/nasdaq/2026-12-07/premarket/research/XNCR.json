@@ -1,0 +1,8 @@
+{"ticker": "XNCR", "rating": "Hold", "confidence": 0.38,
+ "entry": 39.9, "entry_zone": [39.2, 40.6], "stop": 37.5, "target": 46.4, "horizon_days": 10,
+ "expected_return": {"low": -0.06, "high": 0.163},
+ "sector": "Healthcare", "earnings_date": "2027-02-24",
+ "thesis": "XNCR is a strong-relative-strength uptrend (close 40.56 above SMA20 37.8, SMA50 31.0, SMA200 19.9) pulling back about 5% from the 43.29 high, with a profitable latest quarter and no earnings or binary event in the window. But the card's 46.4 target needs a breakout through the 3 Dec rejection at 43.29; reward/risk to that high is only about 1.4 from mid-entry, and above the high there are no measured levels. In a risk-off tape (QQQ below 50/200-day, 10-year at 5.008) with no identified catalyst, rich valuation (P/S 15.18) and price near the 43.83 mean analyst target, the edge is not strong enough to open a position.",
+ "invalidation": "A daily close below 37.5 (under the 27 Nov low of 37.75 and SMA20 near 37.8) breaks the pullback structure; an upgrade would need a close above 43.29 on volume in an improving tape.",
+ "key_risks": ["Risk-off regime: QQQ below 50/200-day, VIX 1y percentile 0.829, 10-year yield 5.008 pressures high-beta growth", "Target 46.4 depends on a breakout above the 43.29 rejection high; reward/risk to 43.29 alone is about 1.4", "Stop is only about 1.2 ATR (ATR 2.06, about 5%) from mid-entry, so normal noise can trigger it", "22% short interest drives sharp moves both ways", "Up about 150% over 126 days with no named catalyst; an opportunistic equity raise is plausible", "Lumpy milestone-driven revenue; trailing margins and free cash flow are still negative", "Price near the 43.83 mean analyst target leaves little valuation cushion"],
+ "debate_winner": "bear"}

@@ -1,0 +1,21 @@
+{"ticker": "KOD",
+ "thesis": "KOD is in a strong uptrend after the September gap, trading above its SMA20, SMA50 and SMA200 and about 3% below the 52-week high, with a pre-market dip toward the entry zone. Analyst consensus is strongly positive and short interest near 19% of float adds squeeze potential. The setup is weak, though. Reward/risk is only about 1.1, volume is fading, fundamentals are poor with high dilution risk, and the regime is risk-off. This is a momentum-only, small-size pullback idea at best, not a high-conviction long.",
+ "evidence": [
+  "technical: setup = pullback",
+  "technical: trend = up",
+  "technical: entry_zone = [115.0, 118.0]",
+  "technical: target = 135.0",
+  "technical: stop = 99.9",
+  "technical: reward_risk = 1.1",
+  "technical: notes = close 119.03 above SMA20 108.7, SMA50 98.0 and SMA200 52.0; RSI 65; 3% below 52-week high of 123.0",
+  "technical: notes = measured move from the 96.5-123 base would reach about 149",
+  "fundamentals: notes = analyst mean target 135.0 (6 opinions, mean rec 1.43)",
+  "fundamentals: red_flags = short interest 18.8% of float, squeeze potential",
+  "fundamentals: dilution_risk = high",
+  "fundamentals: score = -1",
+  "news: event_risks = no S-3/424B5/8-K in the last 10 days",
+  "news: score = 0",
+  "regime_view: regime = risk-off, confidence 0.72"
+ ],
+ "upside_case": {"target": 135.0, "probability": 0.3},
+ "rebuttal_to_bear": null}
